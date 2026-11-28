@@ -1799,6 +1799,31 @@
       "title": "The best Black Friday deals you can still get on AirPods, Macs, and other Apple gear",
       "url": "https://www.theverge.com/gadgets/1043935/best-black-friday-apple-deals-2026",
       "seen_at": "2026-11-28T10:32:28.360122+00:00"
+    },
+    "c6644893ef2781f576e026c32092902c13be6a579677f6451c1a2d6bda656f93": {
+      "title": "You can save $20 on Nimble’s splittable 10,000mAh power bank right now",
+      "url": "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale",
+      "seen_at": "2026-11-28T18:25:55.079949+00:00"
+    },
+    "0911cae9dbb8d9b0448d44e7d5ce0ad024215e4d56cef581dad82f24bdd9b63c": {
+      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+      "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+      "seen_at": "2026-11-28T18:25:55.079970+00:00"
+    },
+    "c4b167f7f806b55c9bd1c6063252639fd62485f18328c955db6b64e8b4ed37b8": {
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "seen_at": "2026-11-28T18:25:55.079977+00:00"
+    },
+    "1c7ad15401d2aefc42391da63be819ab6cdf6191217c8bc80c8f557432f14baa": {
+      "title": "The race is not inevitable",
+      "url": "https://ryo.lu/journal/the-race-is-not-inevitable",
+      "seen_at": "2026-11-28T18:25:55.079982+00:00"
+    },
+    "0d396ce2e309b27378e6b10bd339b3e5c6146afdf32105050b2ccee98b3b326d": {
+      "title": "Computer Disease",
+      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "seen_at": "2026-11-28T18:25:55.079989+00:00"
     }
   },
   "repositories": {
@@ -1865,22 +1890,22 @@
     "89e612f6ea9737127b9b329445444f44f7241ee688ba40ab5c7214f62a9cc874": {
       "title": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
-      "seen_at": "2026-11-14T15:17:42.054820+00:00"
+      "seen_at": "2026-11-28T18:25:55.080004+00:00"
     },
     "76ac06919f3e7bf0c69ffa8ca3ed6529efc9095e9f897ef6867c364b77e4410b": {
       "title": "ohmyzsh/ohmyzsh",
       "url": "https://github.com/ohmyzsh/ohmyzsh",
-      "seen_at": "2026-11-14T15:17:42.054823+00:00"
+      "seen_at": "2026-11-28T18:25:55.079995+00:00"
     },
     "026ca8e8b41be0709af8958de3e2130d5b8dfd9034d5ba0b6ef589f7946e816f": {
       "title": "deepseek-ai/deepseek-harness",
       "url": "https://github.com/deepseek-ai/deepseek-harness",
-      "seen_at": "2026-11-14T15:17:42.054825+00:00"
+      "seen_at": "2026-11-28T18:25:55.080009+00:00"
     },
     "48179362e46afbbceb1709afdfe5e9f495cb194cf58d31e4029b21f9a1f89d7f": {
       "title": "anthropics/claude-code",
       "url": "https://github.com/anthropics/claude-code",
-      "seen_at": "2026-11-14T15:17:42.054828+00:00"
+      "seen_at": "2026-11-28T18:25:55.080014+00:00"
     },
     "4251a228ae407247ee1d7d951021b4d440d8e0312d373e621977c69484a3c030": {
       "title": "obra/superpowers",
@@ -2058,5 +2083,5 @@
       "seen_at": "2026-11-24T03:02:30.492421+00:00"
     }
   },
-  "last_updated": "2026-11-28T10:32:28.360212+00:00"
+  "last_updated": "2026-11-28T18:25:55.080079+00:00"
 }
