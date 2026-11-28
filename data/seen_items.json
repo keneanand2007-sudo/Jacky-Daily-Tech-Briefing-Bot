@@ -1824,6 +1824,31 @@
       "title": "Computer Disease",
       "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
       "seen_at": "2026-11-28T18:25:55.079989+00:00"
+    },
+    "2b64f422fe087af0d7cc37d349431085f206750481c901d0baa9c69270823658": {
+      "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+      "url": "https://github.com/Zabaca/peat",
+      "seen_at": "2026-11-28T23:53:54.878077+00:00"
+    },
+    "70e5df92cf685643f9f34e360bb30a1d26c40508a01afbf187bdec4c3691bb58": {
+      "title": "Leaked Rosstat data reveals 500k Russian war dead",
+      "url": "https://en.zona.media/article/2026/11/23/rosstat_leaked",
+      "seen_at": "2026-11-28T23:53:54.878093+00:00"
+    },
+    "e9aeb9b51e2c5bb71aa146ac629c8f6afe2a0185d1c2bc6779289526efc3b42e": {
+      "title": "Iran reportedly used Starlink in military operations against U.S.",
+      "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "seen_at": "2026-11-28T23:53:54.878099+00:00"
+    },
+    "76cb8a6d545b0cd1fc0020af265aaeb1880534f690834b2ca541be86d7f3deec": {
+      "title": "PocketBase has moved off GitHub",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "seen_at": "2026-11-28T23:53:54.878103+00:00"
+    },
+    "59bb668ce0f0b8102a70a92ef3846d5fa5adcfdaa6fce2ce6fa47ae31eb89735": {
+      "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
+      "url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
+      "seen_at": "2026-11-28T23:53:54.878108+00:00"
     }
   },
   "repositories": {
@@ -1910,12 +1935,12 @@
     "4251a228ae407247ee1d7d951021b4d440d8e0312d373e621977c69484a3c030": {
       "title": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
-      "seen_at": "2026-11-14T19:59:08.255573+00:00"
+      "seen_at": "2026-11-28T23:53:54.878121+00:00"
     },
     "5b33eb81f40747e0b05b3a942c054f7c139259240d83c965f83ec682b7722685": {
       "title": "ultraworkers/claw-code",
       "url": "https://github.com/ultraworkers/claw-code",
-      "seen_at": "2026-11-14T19:59:08.255576+00:00"
+      "seen_at": "2026-11-28T23:53:54.878131+00:00"
     },
     "65e281143ae0892ee8e3d7958d386e784bcea205e8b5b82ad75de107994f38be": {
       "title": "msitarzewski/agency-agents",
@@ -1925,7 +1950,7 @@
     "7da69635176c3b46af22ec6ee3a7c258f22b2fb0a1b254365de81ea68fd3c754": {
       "title": "n8n-io/n8n",
       "url": "https://github.com/n8n-io/n8n",
-      "seen_at": "2026-11-14T19:59:08.255582+00:00"
+      "seen_at": "2026-11-28T23:53:54.878139+00:00"
     },
     "f2db8404c222e36c8e02f933c816d92cbef85613dfa47bc8a4656a776a601059": {
       "title": "anthropics/skills",
@@ -1935,7 +1960,7 @@
     "b4321855507efcf027be057c2ad9ba355a64be24b181bc9d0459c2c73109a26e": {
       "title": "EbookFoundation/free-programming-books",
       "url": "https://github.com/EbookFoundation/free-programming-books",
-      "seen_at": "2026-11-14T23:50:00.256383+00:00"
+      "seen_at": "2026-11-28T23:53:54.878165+00:00"
     },
     "0be0ad180714f57c00ae467ddd48aa25a2db8415265025fe88a6c4af31aa2e02": {
       "title": "freeCodeCamp/freeCodeCamp",
@@ -2083,5 +2108,5 @@
       "seen_at": "2026-11-24T03:02:30.492421+00:00"
     }
   },
-  "last_updated": "2026-11-28T18:25:55.080079+00:00"
+  "last_updated": "2026-11-28T23:53:54.878241+00:00"
 }
