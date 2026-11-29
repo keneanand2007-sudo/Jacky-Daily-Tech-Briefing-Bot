@@ -1899,6 +1899,31 @@
       "title": "Borland's DOS compilers, rebuilt from their own binaries",
       "url": "https://github.com/abedegno/borland-reborn",
       "seen_at": "2026-11-29T14:36:47.136353+00:00"
+    },
+    "ae1e2b094076044ef85ede5df34c9e6b9f6290890249bf715d534db33eb3bfcc": {
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "seen_at": "2026-11-29T21:56:16.280733+00:00"
+    },
+    "512e6210ed674ab4cd6294b96d9d4cd61c0a67745a283612028a08fec65cb2a5": {
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "seen_at": "2026-11-29T21:56:16.280756+00:00"
+    },
+    "21cf50cebbede825b78fa65ec3d84329a0b0e13f90b793e4c20959d5edcd68f8": {
+      "title": "I Fucking Hate Snaps",
+      "url": "https://ifuckinghatesnaps.com/",
+      "seen_at": "2026-11-29T21:56:16.280763+00:00"
+    },
+    "9c6bda49bb78ce9d36839f1b41abec75487304e9b12bd1c3bb27e15e99f25db1": {
+      "title": "How the US Economy Works – an interactive map",
+      "url": "https://economy.fogpier.com/",
+      "seen_at": "2026-11-29T21:56:16.280769+00:00"
+    },
+    "12566e38eab482612bb743438761a71e4e37a3a2747083e663904a66465e50e2": {
+      "title": "A curated selection of Arc-inspired browsers",
+      "url": "https://arclikes.com",
+      "seen_at": "2026-11-29T21:56:16.280774+00:00"
     }
   },
   "repositories": {
@@ -2030,7 +2055,7 @@
     "2208c416db91e3903d514ed4086daf510242a4a681efcb1a4fff7d4ff854cb2c": {
       "title": "microsoft/markitdown",
       "url": "https://github.com/microsoft/markitdown",
-      "seen_at": "2026-11-15T03:29:41.826025+00:00"
+      "seen_at": "2026-11-29T21:56:16.280786+00:00"
     },
     "fa7dc4680dc18bbd3a691939b43514d7ab83a9c46e0a6206f36553e75edf038a": {
       "title": "public-apis/public-apis",
@@ -2045,7 +2070,7 @@
     "5dcd5a46c4da9d0210220a78235796f096027755a2d0a46513679d6b18f3fe4a": {
       "title": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw",
-      "seen_at": "2026-11-15T11:26:32.785461+00:00"
+      "seen_at": "2026-11-29T21:56:16.280780+00:00"
     },
     "658041d9da6acb1a573f6a1f47de6e5fa30fbe236d2650ea38bcbd4a1ad876f0": {
       "title": "ollama/ollama",
@@ -2055,12 +2080,12 @@
     "b9a0988e7e70427ecdf9add6e3fe2db1d7412c29a831efbe1148101130dbabe3": {
       "title": "react/react",
       "url": "https://github.com/react/react",
-      "seen_at": "2026-11-15T11:26:32.785467+00:00"
+      "seen_at": "2026-11-29T21:56:16.280791+00:00"
     },
     "041970df21f04b5225fef2679183b84e5015417aaf12f158034990de34af676c": {
       "title": "clash-verge-rev/clash-verge-rev",
       "url": "https://github.com/clash-verge-rev/clash-verge-rev",
-      "seen_at": "2026-11-15T11:26:32.785470+00:00"
+      "seen_at": "2026-11-29T21:56:16.280797+00:00"
     },
     "fff8df9733e483d139b52ce7ced8a84a2d2fc2d69a4440dccbcc65930cdef3b4": {
       "title": "vinta/awesome-python",
@@ -2158,5 +2183,5 @@
       "seen_at": "2026-11-24T03:02:30.492421+00:00"
     }
   },
-  "last_updated": "2026-11-29T14:36:47.136448+00:00"
+  "last_updated": "2026-11-29T21:56:16.280868+00:00"
 }
