@@ -1874,6 +1874,31 @@
       "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
       "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
       "seen_at": "2026-11-29T05:47:17.736527+00:00"
+    },
+    "54c9a351a774b8655445a64f18afd6a13998d3545ada1eaae0ef1c9084857ae8": {
+      "title": "The tech blogger’s portable espresso grinder of choice is on sale",
+      "url": "https://www.theverge.com/gadgets/1045326/outin-fino-portable-espresso-grinder-cyber-monday-2026",
+      "seen_at": "2026-11-29T14:36:47.136317+00:00"
+    },
+    "4950e643e6debc76e90c619bc397f941acedfe25f9b61821499145b2612fb9fb": {
+      "title": "Google account banned due to Gemini usage",
+      "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+      "seen_at": "2026-11-29T14:36:47.136337+00:00"
+    },
+    "ffa66519f5ddf607f85551e89a6301b18128991ffaa6a9442c414817dd54934a": {
+      "title": "GTA VI’s Instagram clone is a time waster that’s worth your time",
+      "url": "https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests",
+      "seen_at": "2026-11-29T14:36:47.136343+00:00"
+    },
+    "3289ff63ea3c50ec85d71da863a3382acd709bf0bef6fd3efe84531c8b1ce01b": {
+      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+      "url": "https://pequalnp.com/pnp",
+      "seen_at": "2026-11-29T14:36:47.136348+00:00"
+    },
+    "fdc1d65e32e35fcae09af54dad146e11e9bcb65dffa8b723a97c4cc7bdb97cf2": {
+      "title": "Borland's DOS compilers, rebuilt from their own binaries",
+      "url": "https://github.com/abedegno/borland-reborn",
+      "seen_at": "2026-11-29T14:36:47.136353+00:00"
     }
   },
   "repositories": {
@@ -1970,7 +1995,7 @@
     "65e281143ae0892ee8e3d7958d386e784bcea205e8b5b82ad75de107994f38be": {
       "title": "msitarzewski/agency-agents",
       "url": "https://github.com/msitarzewski/agency-agents",
-      "seen_at": "2026-11-14T19:59:08.255579+00:00"
+      "seen_at": "2026-11-29T14:36:47.136358+00:00"
     },
     "7da69635176c3b46af22ec6ee3a7c258f22b2fb0a1b254365de81ea68fd3c754": {
       "title": "n8n-io/n8n",
@@ -2010,12 +2035,12 @@
     "fa7dc4680dc18bbd3a691939b43514d7ab83a9c46e0a6206f36553e75edf038a": {
       "title": "public-apis/public-apis",
       "url": "https://github.com/public-apis/public-apis",
-      "seen_at": "2026-11-15T03:29:41.826034+00:00"
+      "seen_at": "2026-11-29T14:36:47.136365+00:00"
     },
     "064fc4e4cb74eb4b552b8ab22b43827929f174aca4116a6b9af071d1da255d63": {
       "title": "anomalyco/opencode",
       "url": "https://github.com/anomalyco/opencode",
-      "seen_at": "2026-11-15T03:29:41.826044+00:00"
+      "seen_at": "2026-11-29T14:36:47.136370+00:00"
     },
     "5dcd5a46c4da9d0210220a78235796f096027755a2d0a46513679d6b18f3fe4a": {
       "title": "openclaw/openclaw",
@@ -2025,7 +2050,7 @@
     "658041d9da6acb1a573f6a1f47de6e5fa30fbe236d2650ea38bcbd4a1ad876f0": {
       "title": "ollama/ollama",
       "url": "https://github.com/ollama/ollama",
-      "seen_at": "2026-11-15T11:26:32.785464+00:00"
+      "seen_at": "2026-11-29T14:36:47.136374+00:00"
     },
     "b9a0988e7e70427ecdf9add6e3fe2db1d7412c29a831efbe1148101130dbabe3": {
       "title": "react/react",
@@ -2133,5 +2158,5 @@
       "seen_at": "2026-11-24T03:02:30.492421+00:00"
     }
   },
-  "last_updated": "2026-11-29T05:47:17.736602+00:00"
+  "last_updated": "2026-11-29T14:36:47.136448+00:00"
 }
