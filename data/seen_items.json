@@ -1849,6 +1849,31 @@
       "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
       "url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
       "seen_at": "2026-11-28T23:53:54.878108+00:00"
+    },
+    "1fc835a1c6507a66b32891380676f01ba6ed4d54a60d1738eebf8602d5adee1d": {
+      "title": "Hacker Laws",
+      "url": "https://github.com/dwmkerr/hacker-laws",
+      "seen_at": "2026-11-29T05:47:17.736500+00:00"
+    },
+    "d170094a463a0b7043f529bdf8b97494b6849109f25ea7be9260bfb64084519f": {
+      "title": "Attention Kmart shoppers – music played over the store PA",
+      "url": "https://www.attentionshoppers.net/",
+      "seen_at": "2026-11-29T05:47:17.736516+00:00"
+    },
+    "8434007ea830c4c07c19742d40e14bd230dbc94667245b3827a041c569305c04": {
+      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+      "seen_at": "2026-11-29T05:47:17.736521+00:00"
+    },
+    "53dfa59d77ebe0f6bbac2b0121b738b5319c4333b7e70dfafb8c79f90214686d": {
+      "title": "Almost every great Black Friday deal is still available",
+      "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+      "seen_at": "2026-11-29T05:47:17.736524+00:00"
+    },
+    "61ee60a9181a882f7878c160fc3e21b7b99ea8d8876a2a47b1954e67e5d3d978": {
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "seen_at": "2026-11-29T05:47:17.736527+00:00"
     }
   },
   "repositories": {
@@ -1955,7 +1980,7 @@
     "f2db8404c222e36c8e02f933c816d92cbef85613dfa47bc8a4656a776a601059": {
       "title": "anthropics/skills",
       "url": "https://github.com/anthropics/skills",
-      "seen_at": "2026-11-14T23:50:00.256376+00:00"
+      "seen_at": "2026-11-29T05:47:17.736542+00:00"
     },
     "b4321855507efcf027be057c2ad9ba355a64be24b181bc9d0459c2c73109a26e": {
       "title": "EbookFoundation/free-programming-books",
@@ -1965,17 +1990,17 @@
     "0be0ad180714f57c00ae467ddd48aa25a2db8415265025fe88a6c4af31aa2e02": {
       "title": "freeCodeCamp/freeCodeCamp",
       "url": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "seen_at": "2026-11-14T23:50:00.256390+00:00"
+      "seen_at": "2026-11-29T05:47:17.736539+00:00"
     },
     "433d69852d17cbb41380a3e7ab150b68d42a13b3bcbd53ba5e59e1de1fd91719": {
       "title": "tensorflow/tensorflow",
       "url": "https://github.com/tensorflow/tensorflow",
-      "seen_at": "2026-11-14T23:50:00.256396+00:00"
+      "seen_at": "2026-11-29T05:47:17.736535+00:00"
     },
     "686aecfdbb619ddfb6c506e230dcb1eb55961ea5332474122b36824ad5b916d0": {
       "title": "Snailclimb/JavaGuide",
       "url": "https://github.com/Snailclimb/JavaGuide",
-      "seen_at": "2026-11-15T03:29:41.826014+00:00"
+      "seen_at": "2026-11-29T05:47:17.736531+00:00"
     },
     "2208c416db91e3903d514ed4086daf510242a4a681efcb1a4fff7d4ff854cb2c": {
       "title": "microsoft/markitdown",
@@ -2108,5 +2133,5 @@
       "seen_at": "2026-11-24T03:02:30.492421+00:00"
     }
   },
-  "last_updated": "2026-11-28T23:53:54.878241+00:00"
+  "last_updated": "2026-11-29T05:47:17.736602+00:00"
 }
