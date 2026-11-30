@@ -1949,6 +1949,41 @@
       "title": "The best Cyber Monday deals you can already shop",
       "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
       "seen_at": "2026-11-30T03:16:05.869704+00:00"
+    },
+    "d4309a9250e5254278e878f519dda0c0633deec1ca49bbc5a4f66be5b7af2f48": {
+      "title": "Inside the Amazon warehouse where 4,000 robots are stress-testing your Eeros",
+      "url": "https://www.theverge.com/report/1045994/eero-enterprise-amazon-warehouse-robots-wifi",
+      "seen_at": "2026-11-30T13:59:46.870428+00:00"
+    },
+    "08fba4038b5b168c11261bf94972ff2f8c8867d8a616dae347935d5d58852e88": {
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "seen_at": "2026-11-30T13:59:46.870467+00:00"
+    },
+    "6855631a00d3def1ffe722a5483645d0413f2d69b6d2cf422571a7642adb0d17": {
+      "title": "Amazon launches AI-native Docs, Sheets and Slides to challenge Microsoft and Google",
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "seen_at": "2026-11-30T13:59:46.870479+00:00"
+    },
+    "4d1ba5efcd9b380f4ca580efe2edb7f5936b9d51b7e1396a25e78b9f3b16ac65": {
+      "title": "Valve's Proton 11.0-3 Brings 15 More Games to Linux",
+      "url": "https://www.linuxjournal.com/content/valves-proton-110-3-brings-15-more-games-linux-better-vr-controller-and-graphics-support",
+      "seen_at": "2026-11-30T13:59:46.870486+00:00"
+    },
+    "13479394e1a414281bbaf3e998bbe0b55061d4cb7fee9ef8733c9f91ad0e303e": {
+      "title": "Show HN: gh-stats – one self-hostable SVG card for a GitHub profile README",
+      "url": "https://gh-stats.com/",
+      "seen_at": "2026-11-30T13:59:46.870491+00:00"
+    },
+    "a4d39acccb23486d2735acf4cabc217b24b46510c6dd8a097c0a48af69066b66": {
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+      "url": "https://weights-as-code.pages.dev/",
+      "seen_at": "2026-11-30T13:59:46.870500+00:00"
+    },
+    "6852b0c2f6764cdd54ca8d43d88cf87ce6d73ea21323017a9b09f1d3d5d781d1": {
+      "title": "Edge AI in wonderland",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "seen_at": "2026-11-30T13:59:46.870509+00:00"
     }
   },
   "repositories": {
@@ -2000,7 +2035,7 @@
     "7eff86881cc2438fa77cc218e316cad4fe3e877b17fa6ce81b8b642b63c53a05": {
       "title": "langflow-ai/langflow",
       "url": "https://github.com/langflow-ai/langflow",
-      "seen_at": "2026-11-14T07:52:14.233558+00:00"
+      "seen_at": "2026-11-30T13:59:46.870517+00:00"
     },
     "7491830dc8888f7fb314f803e5e50904ea8995b6e33f0bd88f51848a9ad2d249": {
       "title": "firecrawl/firecrawl",
@@ -2115,7 +2150,7 @@
     "fff8df9733e483d139b52ce7ced8a84a2d2fc2d69a4440dccbcc65930cdef3b4": {
       "title": "vinta/awesome-python",
       "url": "https://github.com/vinta/awesome-python",
-      "seen_at": "2026-11-15T17:56:17.271008+00:00"
+      "seen_at": "2026-11-30T13:59:46.870524+00:00"
     },
     "13245a3ba8583b25a6f00ddc85dbcea6360ca92ee3d34f34c2eaecaf1a405226": {
       "title": "yt-dlp/yt-dlp",
@@ -2130,12 +2165,12 @@
     "a65055ef081290d92d4d04a2bdd683fa0f76fc72142e2a6df71cfd05abf06b77": {
       "title": "practical-tutorials/project-based-learning",
       "url": "https://github.com/practical-tutorials/project-based-learning",
-      "seen_at": "2026-11-15T17:56:17.271023+00:00"
+      "seen_at": "2026-11-30T13:59:46.870528+00:00"
     },
     "2fc61fe9ba00131190357f2e13332474b9f700b8189130f54bce448b8b3b8366": {
       "title": "CyC2018/CS-Notes",
       "url": "https://github.com/CyC2018/CS-Notes",
-      "seen_at": "2026-11-15T22:40:37.855953+00:00"
+      "seen_at": "2026-11-30T13:59:46.870533+00:00"
     },
     "d0d840299521ccc01e886269b3f12351a38c5f91db1392a83fb9bc1ddc243a42": {
       "title": "getify/You-Dont-Know-JS",
@@ -2208,5 +2243,5 @@
       "seen_at": "2026-11-24T03:02:30.492421+00:00"
     }
   },
-  "last_updated": "2026-11-30T03:16:05.869791+00:00"
+  "last_updated": "2026-11-30T13:59:46.870593+00:00"
 }
