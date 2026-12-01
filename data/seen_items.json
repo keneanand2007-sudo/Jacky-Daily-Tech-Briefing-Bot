@@ -1984,6 +1984,46 @@
       "title": "Edge AI in wonderland",
       "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
       "seen_at": "2026-11-30T13:59:46.870509+00:00"
+    },
+    "6e1736836ea01ebf00eef617368de3905a88c169d7bb9f611c8e80b77effe4c9": {
+      "title": "The best last-minute deals to grab before Cyber Monday ends",
+      "url": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
+      "seen_at": "2026-12-01T04:37:06.491022+00:00"
+    },
+    "7044ade6aa24cc8607320c85d237ee94af008b259e9c64ae77361a26646fce01": {
+      "title": "Bose’s latest QuietComfort Headphones are still nearly half off for Cyber Monday",
+      "url": "https://www.theverge.com/gadgets/1047576/bose-quietcomfort-headphones-gen-2-cyber-monday-2026-deal-sale",
+      "seen_at": "2026-12-01T04:37:06.491047+00:00"
+    },
+    "c9098ac47ad213215e8148ac573b09e0a665cb75e5b37d90f62ea6c7c6ed01f5": {
+      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+      "url": "https://blog.cloudflare.com/open-clairic/",
+      "seen_at": "2026-12-01T04:37:06.491055+00:00"
+    },
+    "300710d36eb10eaeb77dbd0987ed11d85dd72e25e346a04f26aa8d5e531e25f0": {
+      "title": "From one Claude Code session to a team of agents",
+      "url": "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html",
+      "seen_at": "2026-12-01T04:37:06.491063+00:00"
+    },
+    "2095bf3e0f1c4325c77833da4ac03e6edf14c446c3d0a920615049fb64e59cdc": {
+      "title": "Post-quantum cryptography is still safe",
+      "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+      "seen_at": "2026-12-01T04:37:06.491072+00:00"
+    },
+    "10d2162787d225ebcdd5949b424aae370e3e955f7ede4f8614471f9f15e23718": {
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "seen_at": "2026-12-01T04:37:06.491079+00:00"
+    },
+    "1d9c27bcf31d58dcf0ef7a5b28b4164fdad40950d405ca148b2d4fe8b06c1f10": {
+      "title": "Bringing climate risk into focus with GenFocal",
+      "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+      "seen_at": "2026-12-01T04:37:06.491083+00:00"
+    },
+    "b0781d4fb6cfd1395c8efda7836ba852b2ae784d87cc0a2ec74953a5ff2dab4e": {
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "seen_at": "2026-12-01T04:37:06.491087+00:00"
     }
   },
   "repositories": {
@@ -2155,12 +2195,12 @@
     "13245a3ba8583b25a6f00ddc85dbcea6360ca92ee3d34f34c2eaecaf1a405226": {
       "title": "yt-dlp/yt-dlp",
       "url": "https://github.com/yt-dlp/yt-dlp",
-      "seen_at": "2026-11-15T17:56:17.271014+00:00"
+      "seen_at": "2026-12-01T04:37:06.491092+00:00"
     },
     "757076ddaa5ccb8ac69a16931b6d5d968ee79c09d202cfe8eeed423b8837c7c2": {
       "title": "TheAlgorithms/Python",
       "url": "https://github.com/TheAlgorithms/Python",
-      "seen_at": "2026-11-15T17:56:17.271018+00:00"
+      "seen_at": "2026-12-01T04:37:06.491108+00:00"
     },
     "a65055ef081290d92d4d04a2bdd683fa0f76fc72142e2a6df71cfd05abf06b77": {
       "title": "practical-tutorials/project-based-learning",
@@ -2185,7 +2225,7 @@
     "04937bffe621e430d84b3c28c893300eeff1c5c3e1a7b9ee89da9fa67a601d01": {
       "title": "521xueweihan/HelloGitHub",
       "url": "https://github.com/521xueweihan/HelloGitHub",
-      "seen_at": "2026-11-15T22:40:37.855966+00:00"
+      "seen_at": "2026-12-01T04:37:06.491097+00:00"
     },
     "d5549494bcee1ca04524fe682cc1923cc841a4d77effbd56a7872cd6f63c4620": {
       "title": "codecrafters-io/build-your-own-x",
@@ -2215,7 +2255,7 @@
     "9ef50c8fb0e62ab5cf2b921603d5d858c31f57132d651a9c2ab55e256d446737": {
       "title": "awesome-selfhosted/awesome-selfhosted",
       "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
-      "seen_at": "2026-11-16T10:03:03.324098+00:00"
+      "seen_at": "2026-12-01T04:37:06.491116+00:00"
     },
     "2da286d4e0230ac2893ba69d1059f639663322761e6de862e41c56a646e6da25": {
       "title": "flutter/flutter",
@@ -2243,5 +2283,5 @@
       "seen_at": "2026-11-24T03:02:30.492421+00:00"
     }
   },
-  "last_updated": "2026-11-30T13:59:46.870593+00:00"
+  "last_updated": "2026-12-01T04:37:06.491201+00:00"
 }
