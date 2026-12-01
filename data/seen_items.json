@@ -2024,6 +2024,46 @@
       "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
       "url": "https://huggingface.co/blog/allenai/olmicro",
       "seen_at": "2026-12-01T04:37:06.491087+00:00"
+    },
+    "ebb6ea0e4017383b3a33c5620c75a401e526d8f16d6decd83dc985167b38c108": {
+      "title": "Tariffs and taxes push battery prices up, but maybe not for long",
+      "url": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/",
+      "seen_at": "2026-12-01T23:11:08.566180+00:00"
+    },
+    "952e6773a27e9434cf0942c174c64a17742db492d1815689f7cc91baaf0c3525": {
+      "title": "Congress passed a giant infrastructure bill",
+      "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
+      "seen_at": "2026-12-01T23:11:08.566199+00:00"
+    },
+    "d0e9259108e0dd67377f30fe614f5c069cff5f6b136130e9e409a6398ad27159": {
+      "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+      "seen_at": "2026-12-01T23:11:08.566207+00:00"
+    },
+    "1f282b975e7eca9219ac209185cd92a40bdf7df4e0aef13f1d17543fee280c27": {
+      "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+      "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+      "seen_at": "2026-12-01T23:11:08.566212+00:00"
+    },
+    "f5ce7335958208badea830c63e3b0481db52a67a75bce5904c99c79098d65b0e": {
+      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+      "url": "https://caveman.so/news/introducing-caveling-2-mini",
+      "seen_at": "2026-12-01T23:11:08.566217+00:00"
+    },
+    "c59498db10602ffd128ec08d0adc61035b2b813e72ba974f4631ba5e745c09c1": {
+      "title": "Jovial J73 Compiler",
+      "url": "https://github.com/Zaneham/jovial-compiler",
+      "seen_at": "2026-12-01T23:11:08.566224+00:00"
+    },
+    "d4ae0688aa18eac2150d2a0d64dba6ad706e0453a85ddb7a6f94e1f69f01820c": {
+      "title": "The cost of a story, and how it’s gone since we removed the paywall",
+      "url": "https://www.sltrib.com/annual-report-2026/",
+      "seen_at": "2026-12-01T23:11:08.566229+00:00"
+    },
+    "38c35aacca94d0ae047fbcb78b3ab2f23def2682cfb72d86f78f8f27f56d672a": {
+      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "seen_at": "2026-12-01T23:11:08.566234+00:00"
     }
   },
   "repositories": {
@@ -2220,7 +2260,7 @@
     "9019f2072ad890f9dce5cddd4091bc8a4c1f05234604633dd49f953baf39bde7": {
       "title": "massgravel/Microsoft-Activation-Scripts",
       "url": "https://github.com/massgravel/Microsoft-Activation-Scripts",
-      "seen_at": "2026-11-15T22:40:37.855962+00:00"
+      "seen_at": "2026-12-01T23:11:08.566253+00:00"
     },
     "04937bffe621e430d84b3c28c893300eeff1c5c3e1a7b9ee89da9fa67a601d01": {
       "title": "521xueweihan/HelloGitHub",
@@ -2230,12 +2270,12 @@
     "d5549494bcee1ca04524fe682cc1923cc841a4d77effbd56a7872cd6f63c4620": {
       "title": "codecrafters-io/build-your-own-x",
       "url": "https://github.com/codecrafters-io/build-your-own-x",
-      "seen_at": "2026-11-16T02:24:46.520506+00:00"
+      "seen_at": "2026-12-01T23:11:08.566247+00:00"
     },
     "6d2d5b87602bc0c67fb7209ff10f135d07dbd834bf8cd031db966014bcd21136": {
       "title": "torvalds/linux",
       "url": "https://github.com/torvalds/linux",
-      "seen_at": "2026-11-16T02:24:46.520510+00:00"
+      "seen_at": "2026-12-01T23:11:08.566240+00:00"
     },
     "89c0016ca096000258cdfcd18414387e444db75914a64b1090392706b8374daa": {
       "title": "jwasham/coding-interview-university",
@@ -2250,7 +2290,7 @@
     "b2ff2c1289cab67059674d7a6585c2c9eaaae951cc7ba8b093a760c66dcaa8ee": {
       "title": "avelino/awesome-go",
       "url": "https://github.com/avelino/awesome-go",
-      "seen_at": "2026-11-16T10:03:03.324095+00:00"
+      "seen_at": "2026-12-01T23:11:08.566258+00:00"
     },
     "9ef50c8fb0e62ab5cf2b921603d5d858c31f57132d651a9c2ab55e256d446737": {
       "title": "awesome-selfhosted/awesome-selfhosted",
@@ -2283,5 +2323,5 @@
       "seen_at": "2026-11-24T03:02:30.492421+00:00"
     }
   },
-  "last_updated": "2026-12-01T04:37:06.491201+00:00"
+  "last_updated": "2026-12-01T23:11:08.566320+00:00"
 }
