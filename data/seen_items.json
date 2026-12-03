@@ -2064,6 +2064,46 @@
       "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
       "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
       "seen_at": "2026-12-01T23:11:08.566234+00:00"
+    },
+    "e5de46e58b81fc88bd3ca1341b05bea3224f632ece79c0c90552b66c473894f7": {
+      "title": "YouTube TV’s base plan price is increasing by $7",
+      "url": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/",
+      "seen_at": "2026-12-03T19:41:35.515644+00:00"
+    },
+    "20d16fb5319a2618cf02c2aa9ce547317fdce2ec397910632bbd094a8884f42f": {
+      "title": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
+      "url": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/",
+      "seen_at": "2026-12-03T19:41:35.515666+00:00"
+    },
+    "48f8e48f10bddd2bc71959f9c7241da7465629acfbc3db4e6f6173411609ae18": {
+      "title": "Huang Says He Had Security Clearance but Did Not Report His Affair",
+      "url": "https://www.nytimes.com/2026/12/03/business/jensen-huang-security-clearance-testimony.html",
+      "seen_at": "2026-12-03T19:41:35.515676+00:00"
+    },
+    "9b601b3db57de6dc1b4878de81077d8c6a75c5b092b246d0b91ae26c3df5f179": {
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "seen_at": "2026-12-03T19:41:35.515684+00:00"
+    },
+    "5896c70632a41a4f7cbb0693fd72f6dd820276828702f54acdef2693ac53dad1": {
+      "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
+      "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+      "seen_at": "2026-12-03T19:41:35.515696+00:00"
+    },
+    "3536a8cadcdfd28c92580b7a6129cceb3eb122d07b4da373375130a946e4f76f": {
+      "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+      "seen_at": "2026-12-03T19:41:35.515704+00:00"
+    },
+    "22baa50f955c7a086247dd79b5d3df16ba5fb94a88b47acfd47fe23877cf32e4": {
+      "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "seen_at": "2026-12-03T19:41:35.515711+00:00"
+    },
+    "01df601e34740c0609b790948f6b36548e590fe94020c128b2401919b2885c4c": {
+      "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+      "seen_at": "2026-12-03T19:41:35.515718+00:00"
     }
   },
   "repositories": {
@@ -2285,7 +2325,7 @@
     "9d39a0593e6d728813642350dd2119e401978eb44d169ff4653eb1990f36e8fe": {
       "title": "microsoft/vscode",
       "url": "https://github.com/microsoft/vscode",
-      "seen_at": "2026-11-16T02:24:46.520518+00:00"
+      "seen_at": "2026-12-03T19:41:35.515733+00:00"
     },
     "b2ff2c1289cab67059674d7a6585c2c9eaaae951cc7ba8b093a760c66dcaa8ee": {
       "title": "avelino/awesome-go",
@@ -2300,12 +2340,12 @@
     "2da286d4e0230ac2893ba69d1059f639663322761e6de862e41c56a646e6da25": {
       "title": "flutter/flutter",
       "url": "https://github.com/flutter/flutter",
-      "seen_at": "2026-11-16T10:03:03.324101+00:00"
+      "seen_at": "2026-12-03T19:41:35.515740+00:00"
     },
     "50574581f1b27cd8e5753f37ff4efd8f8bccd304e6b49246eaa2c3f8e8803857": {
       "title": "twbs/bootstrap",
       "url": "https://github.com/twbs/bootstrap",
-      "seen_at": "2026-11-16T10:03:03.324104+00:00"
+      "seen_at": "2026-12-03T19:41:35.515747+00:00"
     },
     "fb5369f8f9a11b67b5eb05db4ba8e6c8ebbe506af19025f711a8703b2171bebd": {
       "title": "github/gitignore",
@@ -2321,7 +2361,12 @@
       "title": "farion1231/cc-switch",
       "url": "https://github.com/farion1231/cc-switch",
       "seen_at": "2026-11-24T03:02:30.492421+00:00"
+    },
+    "626fe46cd43b78d6c8fc23d275a90c3ab04afb2719e533597e11a2fbbd2730c7": {
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "seen_at": "2026-12-03T19:41:35.515726+00:00"
     }
   },
-  "last_updated": "2026-12-01T23:11:08.566320+00:00"
+  "last_updated": "2026-12-03T19:41:35.515817+00:00"
 }
