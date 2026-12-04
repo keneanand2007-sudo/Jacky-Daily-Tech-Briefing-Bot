@@ -2104,6 +2104,46 @@
       "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
       "seen_at": "2026-12-03T19:41:35.515718+00:00"
+    },
+    "8353aa64d63f60dcbf8b57134b37beba21e0de0a1e0a2cc5d9d4053f17a7204f": {
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+      "seen_at": "2026-12-04T10:00:21.202695+00:00"
+    },
+    "f7e2efc0d738059b551582a547fc05acdabbc1fa3080075e4355cce09e69e31d": {
+      "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+      "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+      "seen_at": "2026-12-04T10:00:21.202712+00:00"
+    },
+    "7729977605c43a2b7957daf7f8dce0297797f11a12b45d1a7dbb2bfa369edfe2": {
+      "title": "Avoiding embarrassment is getting expensive",
+      "url": "https://tornikeo.com/avoiding-embarrassment/",
+      "seen_at": "2026-12-04T10:00:21.202717+00:00"
+    },
+    "ba6e84b552ffe31772409d81656d3a0af1cccfe1b90030b5ea449cb4cff6b4ba": {
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "seen_at": "2026-12-04T10:00:21.202721+00:00"
+    },
+    "1810fbfb37b830e4fb35e6a1ff524cc8072625a6c3adea53f1f9e26cce22f9c1": {
+      "title": "T. Rowe Price raises $880M for late-stage startups",
+      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+      "seen_at": "2026-12-04T10:00:21.202725+00:00"
+    },
+    "5eca8860eaebf67e99754b5d692f9fa0676a1d4a8b5e0b43ac51ad3c20890ed3": {
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "seen_at": "2026-12-04T10:00:21.202728+00:00"
+    },
+    "bf8ca1f193d0a6c2772a27781fc06dd6f326a8838add075dec8df1e8eba51672": {
+      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+      "seen_at": "2026-12-04T10:00:21.202732+00:00"
+    },
+    "3a9595ec72d2a84a6388a55c5d68ffc8622c95b462cdcc80218f7f09c0031ecf": {
+      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+      "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+      "seen_at": "2026-12-04T10:00:21.202735+00:00"
     }
   },
   "repositories": {
@@ -2320,7 +2360,7 @@
     "89c0016ca096000258cdfcd18414387e444db75914a64b1090392706b8374daa": {
       "title": "jwasham/coding-interview-university",
       "url": "https://github.com/jwasham/coding-interview-university",
-      "seen_at": "2026-11-16T02:24:46.520514+00:00"
+      "seen_at": "2026-12-04T10:00:21.202750+00:00"
     },
     "9d39a0593e6d728813642350dd2119e401978eb44d169ff4653eb1990f36e8fe": {
       "title": "microsoft/vscode",
@@ -2350,12 +2390,12 @@
     "fb5369f8f9a11b67b5eb05db4ba8e6c8ebbe506af19025f711a8703b2171bebd": {
       "title": "github/gitignore",
       "url": "https://github.com/github/gitignore",
-      "seen_at": "2026-11-16T20:22:36.880764+00:00"
+      "seen_at": "2026-12-04T10:00:21.202739+00:00"
     },
     "a648fdb3820c13bbba55a520ffc768115566b6e35c70aa34e1c12662873cb3c2": {
       "title": "ossu/computer-science",
       "url": "https://github.com/ossu/computer-science",
-      "seen_at": "2026-11-16T20:22:36.880767+00:00"
+      "seen_at": "2026-12-04T10:00:21.202756+00:00"
     },
     "7b4c4cdfec837e96d479989858e22394c2d78a546f3e36a1a15314ca8cc5c48b": {
       "title": "farion1231/cc-switch",
@@ -2368,5 +2408,5 @@
       "seen_at": "2026-12-03T19:41:35.515726+00:00"
     }
   },
-  "last_updated": "2026-12-03T19:41:35.515817+00:00"
+  "last_updated": "2026-12-04T10:00:21.202834+00:00"
 }
