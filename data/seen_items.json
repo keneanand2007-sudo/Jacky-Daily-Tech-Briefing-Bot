@@ -2144,6 +2144,46 @@
       "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
       "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
       "seen_at": "2026-12-04T10:00:21.202735+00:00"
+    },
+    "d62c8719f3858e8cd1519689e7113004fab838678b53f6b31ac6f2274b85c154": {
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "seen_at": "2026-12-04T18:58:10.224053+00:00"
+    },
+    "215836d68b7127166b4706d2c7134ffc7a2a90fd50dbc26aa187eaaf470b46bd": {
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "seen_at": "2026-12-04T18:58:10.224072+00:00"
+    },
+    "178203a3a253c0453fcf901fdaf5767a38f4c60557e11201e341ce310435fe56": {
+      "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
+      "url": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
+      "seen_at": "2026-12-04T18:58:10.224079+00:00"
+    },
+    "1f57eeec6b6ee084c56c0581cd94101ea6caa10c3f6494d2e8ef0c797235a9b2": {
+      "title": "Our next chapter: Thunderbird Technologies Corporation",
+      "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+      "seen_at": "2026-12-04T18:58:10.224084+00:00"
+    },
+    "0c179031d1f4d108a1563459cdcd63d909fe150a21d0c303b78f563025c69339": {
+      "title": "Anthropic's Claude Still Falls for Old Jailbreak Exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "seen_at": "2026-12-04T18:58:10.224088+00:00"
+    },
+    "e7551dee97c1f93891f0a091711fd11ec46cedfda21d7af328c041a67e01a6bc": {
+      "title": "Commitment tuning: Training reasoning models without annotated rationales",
+      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+      "seen_at": "2026-12-04T18:58:10.224092+00:00"
+    },
+    "7dd96501f27b5a89d487bc23625d8032c3ca97f6a2d1010c2025a0a30e791721": {
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "seen_at": "2026-12-04T18:58:10.224096+00:00"
+    },
+    "4d233fcb8e8623e42c81533aa36e71a1b20aa163cce71afc55645dbe31423765": {
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "seen_at": "2026-12-04T18:58:10.224100+00:00"
     }
   },
   "repositories": {
@@ -2408,5 +2448,5 @@
       "seen_at": "2026-12-03T19:41:35.515726+00:00"
     }
   },
-  "last_updated": "2026-12-04T10:00:21.202834+00:00"
+  "last_updated": "2026-12-04T18:58:10.224181+00:00"
 }
