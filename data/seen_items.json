@@ -2264,6 +2264,46 @@
       "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
       "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
       "seen_at": "2026-12-05T09:49:23.012657+00:00"
+    },
+    "4dc1b7a8c0508de0bbdad860c13f64b2e30dd424ff3fdaee7d80e0bf6a255905": {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "seen_at": "2026-12-05T18:29:26.494087+00:00"
+    },
+    "1cc9a735521b676e86eac67f4b6340bf4908c0abb1caa92c29015b042e946a2d": {
+      "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
+      "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
+      "seen_at": "2026-12-05T18:29:26.494106+00:00"
+    },
+    "edb3ee960680d0c83fd2587ed774b50cd5bb24be79112c5c4079f71c434d6a47": {
+      "title": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
+      "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+      "seen_at": "2026-12-05T18:29:26.494111+00:00"
+    },
+    "d713d88d2fef15b8559f3becc1bd055d0ff6cfb6895c03abaa69fa2a8295d3a0": {
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "seen_at": "2026-12-05T18:29:26.494115+00:00"
+    },
+    "ff9b767423a0040d164e6573c9f7ddf8ea9d88e27814a1a160c12c3e1db50bae": {
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "seen_at": "2026-12-05T18:29:26.494117+00:00"
+    },
+    "4f74d0be62886077cb1d859622bdec2c22b9832b418ad52b8cde67587f0e9e4c": {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "seen_at": "2026-12-05T18:29:26.494120+00:00"
+    },
+    "0570db0b3beb70ac2e0fd1921cfc20d720c7b0d62bb8f1ea3a1acadefc24c937": {
+      "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+      "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+      "seen_at": "2026-12-05T18:29:26.494123+00:00"
+    },
+    "b29cd02dde08de0185ebe86362fc84a82688c9b09094687ddda67ea37241ce12": {
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "seen_at": "2026-12-05T18:29:26.494125+00:00"
     }
   },
   "repositories": {
@@ -2528,5 +2568,5 @@
       "seen_at": "2026-12-03T19:41:35.515726+00:00"
     }
   },
-  "last_updated": "2026-12-05T09:49:23.012724+00:00"
+  "last_updated": "2026-12-05T18:29:26.494202+00:00"
 }
