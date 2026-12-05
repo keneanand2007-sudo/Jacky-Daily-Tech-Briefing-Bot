@@ -2224,6 +2224,46 @@
       "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
       "url": "https://openai.com/business/customer-stories/intuit",
       "seen_at": "2026-12-05T01:41:40.698601+00:00"
+    },
+    "db4ff40ee9788d83f75218d6a5f119be07a134f291c4260bb77fed2178f1a4f9": {
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "seen_at": "2026-12-05T09:49:23.012608+00:00"
+    },
+    "861a5a178218dba7ccedeaa47d81e01aed99e11170ef32686d55eebd93e8bf50": {
+      "title": "NSA, NIST, and post-quantum cryptography",
+      "url": "https://blog.cr.yp.to/20220805-nsa.html",
+      "seen_at": "2026-12-05T09:49:23.012630+00:00"
+    },
+    "cef828d679c0775f80fc4d92da93539a7aff6163ba5945ea3163a333265a98b5": {
+      "title": "Pipedream Cybersecurity Incident",
+      "url": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+      "seen_at": "2026-12-05T09:49:23.012636+00:00"
+    },
+    "c8b185903fcb431976686dfeb763a7b4484ad6b357dfcd37dba806437299ad96": {
+      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "seen_at": "2026-12-05T09:49:23.012641+00:00"
+    },
+    "17eb56105b51698a464e1659ecaa03cebe0d0158bb946c7aa5e73d7c43d652c8": {
+      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+      "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+      "seen_at": "2026-12-05T09:49:23.012645+00:00"
+    },
+    "945434b71ed25cba06492454c20a04a83fa5c70b13ea6b04e232aaa014112c2d": {
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "seen_at": "2026-12-05T09:49:23.012649+00:00"
+    },
+    "3e66faa090f5761e701ab1de0943cbdccb6b2117982180393f682c6538926cf4": {
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "seen_at": "2026-12-05T09:49:23.012653+00:00"
+    },
+    "cbe7fe7c43bf2c4248c737e94fa90c21f4695aa6b51e422f582ae43b664af0f9": {
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "seen_at": "2026-12-05T09:49:23.012657+00:00"
     }
   },
   "repositories": {
@@ -2488,5 +2528,5 @@
       "seen_at": "2026-12-03T19:41:35.515726+00:00"
     }
   },
-  "last_updated": "2026-12-05T01:41:40.698681+00:00"
+  "last_updated": "2026-12-05T09:49:23.012724+00:00"
 }
