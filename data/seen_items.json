@@ -2184,6 +2184,46 @@
       "title": "Ash: a leading Physical AI model built for the edge",
       "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
       "seen_at": "2026-12-04T18:58:10.224100+00:00"
+    },
+    "39c310c23ba3fb012435f791d2740d30fa6daca79abeee53094f656072139d00": {
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "seen_at": "2026-12-05T01:41:40.698548+00:00"
+    },
+    "445447988611795612f5444265aeeaf10cc5ae31a6e13fcc06f3b5637951752f": {
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "seen_at": "2026-12-05T01:41:40.698568+00:00"
+    },
+    "8070e13f8298167de8bf94c6f474e6f5994a27c660162d3ab2642b037717a816": {
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "seen_at": "2026-12-05T01:41:40.698575+00:00"
+    },
+    "430c650960e82f9a27cab9c9c3b9991e72b895ed09195158a0a979bc86de4ea7": {
+      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+      "seen_at": "2026-12-05T01:41:40.698580+00:00"
+    },
+    "8626d592da363e8c10a03e048e3a194df08138fad54eeb52e67830f4011cb511": {
+      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+      "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+      "seen_at": "2026-12-05T01:41:40.698586+00:00"
+    },
+    "d5586bff1aad9fb6a4c5d0d16e50023b287288b574960f74080928f13381a3b8": {
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "seen_at": "2026-12-05T01:41:40.698591+00:00"
+    },
+    "c86dc9c84cf7f4909bc18a7951e0d08b15972600adc0faf2b0a3d22ca875869e": {
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "seen_at": "2026-12-05T01:41:40.698596+00:00"
+    },
+    "4cb875fa8c036c79f5f03afb81396bd8981a55c3ae73fd45c5c9816468601cdb": {
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "seen_at": "2026-12-05T01:41:40.698601+00:00"
     }
   },
   "repositories": {
@@ -2448,5 +2488,5 @@
       "seen_at": "2026-12-03T19:41:35.515726+00:00"
     }
   },
-  "last_updated": "2026-12-04T18:58:10.224181+00:00"
+  "last_updated": "2026-12-05T01:41:40.698681+00:00"
 }
