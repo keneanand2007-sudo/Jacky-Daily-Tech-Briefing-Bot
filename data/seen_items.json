@@ -2304,6 +2304,46 @@
       "title": "The demand for frontier intelligence",
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
       "seen_at": "2026-12-05T18:29:26.494125+00:00"
+    },
+    "9d0b38f8973162846bfd2e5742ff4a367eb7b44f24718f85be19d81733d0c550": {
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "seen_at": "2026-12-06T00:30:52.300913+00:00"
+    },
+    "9eb265224a222b59c5a5dcfa28c612d1bb522dea43f737cbd92d3fe2e809d93f": {
+      "title": "Secret Elliptic Curveballs",
+      "url": "https://www.netmeister.org/blog/curveballs.html",
+      "seen_at": "2026-12-06T00:30:52.300934+00:00"
+    },
+    "ea1ea82aff364a7e6d64e56ef3f66ef3dc0e4efb14aa29eac354f112d363fad7": {
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "seen_at": "2026-12-06T00:30:52.300939+00:00"
+    },
+    "be74cb2044710826ba93d69c292ad3df6d55e10447475d9f3a508fd80f9dda7b": {
+      "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
+      "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+      "seen_at": "2026-12-06T00:30:52.300944+00:00"
+    },
+    "3579eb256111758c6cbbbaeb7252b7f05fbf229adb3220b2845dcdf3275bb232": {
+      "title": "Yo, one of the most pointless apps ever, is back",
+      "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+      "seen_at": "2026-12-06T00:30:52.300947+00:00"
+    },
+    "cb268dfcb2ffdabc133d69ee29f2a7d3edab069083c25f7f1d095719ebf8d1f6": {
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "seen_at": "2026-12-06T00:30:52.300950+00:00"
+    },
+    "8d911eb36001a8ea18e116eab202ccc80e9e16c00bb42904388bfb67c822038a": {
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "seen_at": "2026-12-06T00:30:52.300953+00:00"
+    },
+    "5bd1befd09e03063d77ca0e1ad7f19077b0e3f78c3957ff50d7bbaa9b7ad3cc4": {
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "seen_at": "2026-12-06T00:30:52.300956+00:00"
     }
   },
   "repositories": {
@@ -2566,7 +2606,12 @@
       "title": "nextlevelbuilder/ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "seen_at": "2026-12-03T19:41:35.515726+00:00"
+    },
+    "89dc44e4b1b40faca7a71c21bf13128d882d7c4b595884f7bba179466a9a1d14": {
+      "title": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "seen_at": "2026-12-06T00:30:52.300959+00:00"
     }
   },
-  "last_updated": "2026-12-05T18:29:26.494202+00:00"
+  "last_updated": "2026-12-06T00:30:52.301025+00:00"
 }
