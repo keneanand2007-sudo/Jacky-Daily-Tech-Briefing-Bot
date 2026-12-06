@@ -2344,6 +2344,46 @@
       "title": "Joint statement on transition to post-quantum cryptography",
       "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
       "seen_at": "2026-12-06T00:30:52.300956+00:00"
+    },
+    "2b02c0a5b70fda38f0c177ea54cec1f6c2f8afdf3487520ef3232a0f3dec44ea": {
+      "title": "Minisign 2 Is Here",
+      "url": "https://00f.net/2026/12/04/minisign2/",
+      "seen_at": "2026-12-06T08:05:27.171187+00:00"
+    },
+    "08009ca5dd435cccca47d1a5b642f3ed94a38fa49dc63286b722909b73b94732": {
+      "title": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
+      "url": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812",
+      "seen_at": "2026-12-06T08:05:27.171212+00:00"
+    },
+    "8716eaf93dc3ca3a33cc3771c1fe4f1f93b6adc5492494b9f427ab78d6ab0f5c": {
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "seen_at": "2026-12-06T08:05:27.171218+00:00"
+    },
+    "46f61d842503b95b5745cb301e032064f0f890790bd8629ae6fd695b7b67b835": {
+      "title": "Fortnite launches its ‘next era’ with a new way to play",
+      "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+      "seen_at": "2026-12-06T08:05:27.171222+00:00"
+    },
+    "30dcb36e482c6904992c35d60bdda9bb905f3a681919a15424a471c7a569db6a": {
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "seen_at": "2026-12-06T08:05:27.171226+00:00"
+    },
+    "208b3a1dea49e9e6490110005692add4ee96e2ff76a91bbc14837e9e34f371e1": {
+      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+      "seen_at": "2026-12-06T08:05:27.171230+00:00"
+    },
+    "1e64b36b869d8d72f4a236f7fb42e5a23aafe91926bf8e687db3eee8e069fa2d": {
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "seen_at": "2026-12-06T08:05:27.171234+00:00"
+    },
+    "29451cfad35c65c6713a33b409421b06941857224277c024a75bdcf8b6cb0593": {
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "seen_at": "2026-12-06T08:05:27.171238+00:00"
     }
   },
   "repositories": {
@@ -2613,5 +2653,5 @@
       "seen_at": "2026-12-06T00:30:52.300959+00:00"
     }
   },
-  "last_updated": "2026-12-06T00:30:52.301025+00:00"
+  "last_updated": "2026-12-06T08:05:27.171309+00:00"
 }
