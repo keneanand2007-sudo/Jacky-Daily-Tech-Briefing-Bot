@@ -2384,6 +2384,46 @@
       "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
       "url": "https://openai.com/business/customer-stories/godaddy",
       "seen_at": "2026-12-06T08:05:27.171238+00:00"
+    },
+    "91ae6dc2d53c57a88fdd551bdcb2c458eb880ce40e0015a5b6e3e03b460c6a85": {
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "seen_at": "2026-12-06T17:03:27.291524+00:00"
+    },
+    "37a15557d782a08091a41497666fe3b9dd1169f4090eb95d5dad80e435b63e1d": {
+      "title": "YouTube is demonetizing AI music",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "seen_at": "2026-12-06T17:03:27.291540+00:00"
+    },
+    "92267da4747fb3170fd6bbd1c10ba3920fa18963e026725a122edb078adfccea": {
+      "title": "Cracking the cryptogram in a Zürich law firm's window",
+      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+      "seen_at": "2026-12-06T17:03:27.291545+00:00"
+    },
+    "15836b6a47a7b08cdd3d6c4712fd2517153773a30b531ad3d74699ef467b708d": {
+      "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "seen_at": "2026-12-06T17:03:27.291550+00:00"
+    },
+    "1340e8f9aae7659f6e0589a9193fd799fcf6deb3ca50e2427dae84bd473561dd": {
+      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+      "seen_at": "2026-12-06T17:03:27.291553+00:00"
+    },
+    "b0b0d8a03e09294cc39e6c1f7c5ee04a7579bbad3131b10ecbdb5ce99a6814ed": {
+      "title": "Momentic builds software tests that adapt as products change",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "seen_at": "2026-12-06T17:03:27.291556+00:00"
+    },
+    "02aec8b53abe4b2322f6e84cf3beb16ab4a8484d81fea958fd4b652c70698d3b": {
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "seen_at": "2026-12-06T17:03:27.291560+00:00"
+    },
+    "8fe571ad384ef01f083e9297e100f504bc6f60f20d6f8feb1613ccdb17aaa5a1": {
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "seen_at": "2026-12-06T17:03:27.291563+00:00"
     }
   },
   "repositories": {
@@ -2653,5 +2693,5 @@
       "seen_at": "2026-12-06T00:30:52.300959+00:00"
     }
   },
-  "last_updated": "2026-12-06T08:05:27.171309+00:00"
+  "last_updated": "2026-12-06T17:03:27.291653+00:00"
 }
