@@ -2424,6 +2424,46 @@
       "title": "Voice Code Bench joins the Open ASR Leaderboard",
       "url": "https://huggingface.co/blog/voice-code-bench",
       "seen_at": "2026-12-06T17:03:27.291563+00:00"
+    },
+    "2a85c7e34ed3dd7f116b953c100aec23c3b04934e3820757461bd60397d17c3c": {
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "seen_at": "2026-12-06T23:17:30.158574+00:00"
+    },
+    "ee5b806eec607d6777516fa107f72fc57ca6716034796a90d6ebdfa0bacf0ffb": {
+      "title": "Show HN: German Enigma Machine Walkthrough",
+      "url": "https://raemond.com/enigma/",
+      "seen_at": "2026-12-06T23:17:30.158596+00:00"
+    },
+    "65bb40006da92a6d4552c5bbc2a396c315bd502a4ec79e7cfa7ed9da163aed2f": {
+      "title": "Lisp machines refuse to stay consigned to the parentheses of history",
+      "url": "https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377",
+      "seen_at": "2026-12-06T23:17:30.158601+00:00"
+    },
+    "9fe6d8a79b682100406c2cbd0ddd0d4a81c6173729ec8bc53890ec418fd2f1fa": {
+      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+      "url": "https://github.com/matu6968/open-mt7601u-fw",
+      "seen_at": "2026-12-06T23:17:30.158605+00:00"
+    },
+    "b6ed7718b1b909900c2b50892ac4dc47ad384598ea173f8e017205174600e4d5": {
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "seen_at": "2026-12-06T23:17:30.158609+00:00"
+    },
+    "a58b563236f7ed13b40d850e3f5a5ee7d1da33c599e761b36fc0dab082083ad6": {
+      "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+      "seen_at": "2026-12-06T23:17:30.158612+00:00"
+    },
+    "44bff40c9fe9a872e50ffd0a2010890005b8b931a6baa424b7dd72de7139bbcd": {
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "seen_at": "2026-12-06T23:17:30.158616+00:00"
+    },
+    "8865f1872d6a4d13141ec0cb97efa7b4be95d444341065854baa92eeaacefc91": {
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "seen_at": "2026-12-06T23:17:30.158619+00:00"
     }
   },
   "repositories": {
@@ -2693,5 +2733,5 @@
       "seen_at": "2026-12-06T00:30:52.300959+00:00"
     }
   },
-  "last_updated": "2026-12-06T17:03:27.291653+00:00"
+  "last_updated": "2026-12-06T23:17:30.158692+00:00"
 }
