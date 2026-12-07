@@ -2504,6 +2504,46 @@
       "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
       "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
       "seen_at": "2026-12-07T04:21:51.847332+00:00"
+    },
+    "659e4dfa9d3fb8ce6c261a065aa3326b1c909a9356ac1f101cfc9e8f78e1a2ba": {
+      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "seen_at": "2026-12-07T15:56:29.000396+00:00"
+    },
+    "67dbecc46bd915864282305ae04c0c4d075be1ca1b0c189ec3ea6292068ec31f": {
+      "title": "The $3.5 trillion SpaceX-Tesla megamerger is dead before it even really started",
+      "url": "https://www.theverge.com/transportation/1051196/tesla-spacex-merger-ends-elon-musk-conflict",
+      "seen_at": "2026-12-07T15:56:29.000416+00:00"
+    },
+    "957f06438f554e193525288005524a1ec912177a604602af9aa57bf5a338cf39": {
+      "title": "Bento: Take Software Apart",
+      "url": "https://takeitapart.app/",
+      "seen_at": "2026-12-07T15:56:29.000427+00:00"
+    },
+    "0a1a413bcc151e23cc7f0d9160a236330b2232256c039730408955e9ed38dad3": {
+      "title": "Materia-UI: A Final Fantasy VII UI component library",
+      "url": "https://www.materia-ui.com/",
+      "seen_at": "2026-12-07T15:56:29.000434+00:00"
+    },
+    "27d3bc1315282e1f002283ee7b1a9068f849e65bbd687af55921898fa5f11b03": {
+      "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
+      "url": "https://news.ycombinator.com/item?id=50795410",
+      "seen_at": "2026-12-07T15:56:29.000444+00:00"
+    },
+    "d46886757902f8d6781075dd49cbef8ab3284ae69bc3fbfe2f38f4563882c695": {
+      "title": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "seen_at": "2026-12-07T15:56:29.000451+00:00"
+    },
+    "b84e219ff43e3a585809fcd83715875b9b66ebf9c407a5581dcb97669163d2e6": {
+      "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+      "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+      "seen_at": "2026-12-07T15:56:29.000457+00:00"
+    },
+    "fe60ee37811638a261d101e91cad634cc1232691ff472b7bd2cf41a2538f7665": {
+      "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+      "url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+      "seen_at": "2026-12-07T15:56:29.000463+00:00"
     }
   },
   "repositories": {
@@ -2773,5 +2813,5 @@
       "seen_at": "2026-12-06T00:30:52.300959+00:00"
     }
   },
-  "last_updated": "2026-12-07T04:21:51.847417+00:00"
+  "last_updated": "2026-12-07T15:56:29.000539+00:00"
 }
