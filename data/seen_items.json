@@ -2544,6 +2544,46 @@
       "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
       "url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
       "seen_at": "2026-12-07T15:56:29.000463+00:00"
+    },
+    "88c9ca7a6d92cfa7a8ab194b7ae2559987f00972a4d3039e8ebdc93650de87e1": {
+      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+      "url": "https://zhoujingyu.com/nedo/",
+      "seen_at": "2026-12-08T04:54:06.457105+00:00"
+    },
+    "d6d54fda6ec06c113f509dbcc7ecc8aea4ab70b07b7e028cad8a06f999c335b5": {
+      "title": "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
+      "url": "https://postbirdapp.com/",
+      "seen_at": "2026-12-08T04:54:06.457121+00:00"
+    },
+    "01c3a848fddfd1fea1917110f2441a182eb556b99e77136f33e61b4f546cdabf": {
+      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "seen_at": "2026-12-08T04:54:06.457129+00:00"
+    },
+    "a60f7afca1ee139e5fd0b58564dabcf5f321a1a7d6cec9fc678a4cf969b8cf32": {
+      "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
+      "url": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox",
+      "seen_at": "2026-12-08T04:54:06.457133+00:00"
+    },
+    "4a0c3c20bddc99b16f1c1e7a190541c3ef0785ed446d635791d8666fa5a7cd5d": {
+      "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
+      "url": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike",
+      "seen_at": "2026-12-08T04:54:06.457136+00:00"
+    },
+    "c1161beae27cd07e090fad35b7bc19d5c2ae9b1fbce18fb522b07d843fe12c15": {
+      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+      "seen_at": "2026-12-08T04:54:06.457140+00:00"
+    },
+    "1db277e961ee58c48959dd2d6f040c68c36218fc96a87856774f91f426561a6d": {
+      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "seen_at": "2026-12-08T04:54:06.457143+00:00"
+    },
+    "a8722a209a0e9f01b5eaecc9f9bff2be27a16d3e2eec470d9e98482321b0ae20": {
+      "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+      "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+      "seen_at": "2026-12-08T04:54:06.457146+00:00"
     }
   },
   "repositories": {
@@ -2800,7 +2840,7 @@
     "7b4c4cdfec837e96d479989858e22394c2d78a546f3e36a1a15314ca8cc5c48b": {
       "title": "farion1231/cc-switch",
       "url": "https://github.com/farion1231/cc-switch",
-      "seen_at": "2026-11-24T03:02:30.492421+00:00"
+      "seen_at": "2026-12-08T04:54:06.457151+00:00"
     },
     "626fe46cd43b78d6c8fc23d275a90c3ab04afb2719e533597e11a2fbbd2730c7": {
       "title": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -2813,5 +2853,5 @@
       "seen_at": "2026-12-06T00:30:52.300959+00:00"
     }
   },
-  "last_updated": "2026-12-07T15:56:29.000539+00:00"
+  "last_updated": "2026-12-08T04:54:06.457246+00:00"
 }
