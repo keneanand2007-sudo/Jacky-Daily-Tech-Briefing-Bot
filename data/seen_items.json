@@ -2619,6 +2619,46 @@
       "title": "Post-quantum SSH on the Hub",
       "url": "https://huggingface.co/blog/ssh-post-quantum",
       "seen_at": "2026-12-08T16:15:02.104841+00:00"
+    },
+    "98a113e9d79f19748533349ad3391ad70f7b496d7dd3521ef4861060c4f820aa": {
+      "title": "AI made me quit my developer career",
+      "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
+      "seen_at": "2026-12-09T01:56:31.744887+00:00"
+    },
+    "f95960ba7f34ef7f62a18844ff0b539b8890a74a1c21e2a3b5cbd98a0e83affc": {
+      "title": "GameStop exits its entire Bitcoin position at below purchase price",
+      "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+      "seen_at": "2026-12-09T01:56:31.744906+00:00"
+    },
+    "30e1bb0eda30686cf6baa34ca01864624a2b09228b847341422d73066dd3bcc6": {
+      "title": "Amazon, Microsoft and Google now hold more IPv4 addresses than the US military",
+      "url": "https://ipinfo.io/blog/state-of-the-internet-2026",
+      "seen_at": "2026-12-09T01:56:31.744914+00:00"
+    },
+    "b7aa5b4a163e9daede6250c6ed4a85dfc51e3b4906ebac0b53b491c2d6a273bf": {
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "seen_at": "2026-12-09T01:56:31.744919+00:00"
+    },
+    "eefcbb09ee96e493053f5c63d1be83e50ad5865c63d007b64f9179c9345f5670": {
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "seen_at": "2026-12-09T01:56:31.744923+00:00"
+    },
+    "ca5273349a795b8efe2d51bf87a148e4967f9899c63cb8fec3fc5be8d801a600": {
+      "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
+      "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+      "seen_at": "2026-12-09T01:56:31.744928+00:00"
+    },
+    "4816f202c85eefc0393d95a32951162974955e95a06a2ba29d97fb1e07f4d3c3": {
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "seen_at": "2026-12-09T01:56:31.744932+00:00"
+    },
+    "ed1489c8631c87b39cf4db2212ec22c0b90e2f6ca25a83a8e9bc7de3c28bb50a": {
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "seen_at": "2026-12-09T01:56:31.744936+00:00"
     }
   },
   "repositories": {
@@ -2886,7 +2926,12 @@
       "title": "stablyai/orca",
       "url": "https://github.com/stablyai/orca",
       "seen_at": "2026-12-06T00:30:52.300959+00:00"
+    },
+    "6d32f94b62b2e7d2c679cc850215f054838b898105e63bfdc9182b8ec24d4e4b": {
+      "title": "Graphify-Labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "seen_at": "2026-12-09T01:56:31.744940+00:00"
     }
   },
-  "last_updated": "2026-12-08T16:15:02.104912+00:00"
+  "last_updated": "2026-12-09T01:56:31.745014+00:00"
 }
