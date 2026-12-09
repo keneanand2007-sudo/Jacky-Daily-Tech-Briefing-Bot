@@ -2659,6 +2659,46 @@
       "title": "Scaling a coordinated response to critical vulnerabilities",
       "url": "https://openai.com/index/vulnerability-response-with-ai",
       "seen_at": "2026-12-09T01:56:31.744936+00:00"
+    },
+    "6a18944593d38a7e83732b0d90da198424dc9a30b0b32e6c1c86e2c40dc87c4d": {
+      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+      "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+      "seen_at": "2026-12-09T14:34:59.390263+00:00"
+    },
+    "4016d3819469a581b07de05e8514a33045aebedf6b13283ce61dbb13e5392581": {
+      "title": "Google is rolling out its Gemini AI agent for work",
+      "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+      "seen_at": "2026-12-09T14:34:59.390284+00:00"
+    },
+    "524c6e43f3156b70a8bcc16656d90b768809a149282662c79a353796ddae0b97": {
+      "title": "Quantum attacks on ECC within the block times of most cryptocurrencies",
+      "url": "https://arxiv.org/abs/2612.13694",
+      "seen_at": "2026-12-09T14:34:59.390290+00:00"
+    },
+    "6568c5106e69491b55508a024295d735a6c0d88e7e2fe75f5d881f3ec4b9ee43": {
+      "title": "We Are All Playable Characters",
+      "url": "https://asteriskmag.com/issues/16/we-are-all-playable-characters",
+      "seen_at": "2026-12-09T14:34:59.390295+00:00"
+    },
+    "11733bba3803af1203135241d4aaa2d6d6ef12422bce0cd6246df91782c4a30d": {
+      "title": "The Intel 8087 chip: logarithm algorithms",
+      "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+      "seen_at": "2026-12-09T14:34:59.390299+00:00"
+    },
+    "39b148bd8d8c41677030d35ee1f19239e2dd747b4f37d5a87b3181467bed1466": {
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "seen_at": "2026-12-09T14:34:59.390302+00:00"
+    },
+    "f63e5d0156b1508041544337c9be9a8693af4028918e87ba5e5a345402230ceb": {
+      "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+      "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+      "seen_at": "2026-12-09T14:34:59.390306+00:00"
+    },
+    "bc6025967d0f52e622b20798cdb04ffa3efde92657af8dbe61b55f9869eb2baf": {
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "seen_at": "2026-12-09T14:34:59.390310+00:00"
     }
   },
   "repositories": {
@@ -2933,5 +2973,5 @@
       "seen_at": "2026-12-09T01:56:31.744940+00:00"
     }
   },
-  "last_updated": "2026-12-09T01:56:31.745014+00:00"
+  "last_updated": "2026-12-09T14:34:59.390384+00:00"
 }
