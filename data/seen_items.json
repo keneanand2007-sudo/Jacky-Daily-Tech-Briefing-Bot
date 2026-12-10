@@ -2739,6 +2739,46 @@
       "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
       "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
       "seen_at": "2026-12-10T05:14:55.880243+00:00"
+    },
+    "09f11fd5dfe9b899f9b70508fd6c087a8f4066b13a935a74acef84e4d8f3dff7": {
+      "title": "Bring Back Netbooks Please",
+      "url": "https://jetgirl.art/bring-back-netbooks-please/",
+      "seen_at": "2026-12-10T21:00:20.270588+00:00"
+    },
+    "71b135d99987d40efc3b55e474e46727b02c3ad86c63e1f796c0edee077fc33f": {
+      "title": "Visualizing Code Helps a Lot",
+      "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+      "seen_at": "2026-12-10T21:00:20.270613+00:00"
+    },
+    "657c09a744f4c458fa569e1a035411d3c2f16001aae6afc609ba3ea8500dea35": {
+      "title": "GitLab Pushes a Prompt Injection to Every Instance",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "seen_at": "2026-12-10T21:00:20.270619+00:00"
+    },
+    "7d3e87263e4025f6988d74779b44c087f99ef7288fdeb235d06afdb223643f22": {
+      "title": "The FCC has failed to whack DJI’s latest mole",
+      "url": "https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban",
+      "seen_at": "2026-12-10T21:00:20.270624+00:00"
+    },
+    "a894a8967ae817681e2b1c2fe6da80ccc12ba8d695bc7e1ced4fe59126af22ce": {
+      "title": "Google’s new Gemini transcription models are built right into the app",
+      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "seen_at": "2026-12-10T21:00:20.270629+00:00"
+    },
+    "413991a54afca56ae059823d72542f295994a7f6cb2ccbe7e2df2ae92b32f990": {
+      "title": "The Open Data Behind Nemotron Models",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "seen_at": "2026-12-10T21:00:20.270634+00:00"
+    },
+    "6aa30f785d4a7dc835918b75c1c0fb940fb24d0bdb3ca071cf7adb1b34845dcf": {
+      "title": "Accurate, robust transcription for real-world audio",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "seen_at": "2026-12-10T21:00:20.270639+00:00"
+    },
+    "33270ab39ee3c0db26b8950466cbdcf1872ac2540418f36befb5a22286e005dd": {
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "seen_at": "2026-12-10T21:00:20.270642+00:00"
     }
   },
   "repositories": {
@@ -3013,5 +3053,5 @@
       "seen_at": "2026-12-09T01:56:31.744940+00:00"
     }
   },
-  "last_updated": "2026-12-10T05:14:55.880330+00:00"
+  "last_updated": "2026-12-10T21:00:20.270724+00:00"
 }
