@@ -2699,6 +2699,46 @@
       "title": "Nano Banana 3 brings precise creative control to your images",
       "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
       "seen_at": "2026-12-09T14:34:59.390310+00:00"
+    },
+    "d2719e52b43a74db94e370cbd390f0e2f94574b0e985c3554ae693564006f8b8": {
+      "title": "Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out",
+      "url": "https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered",
+      "seen_at": "2026-12-10T05:14:55.880173+00:00"
+    },
+    "8f147ba9fed4a2f6276aff7ba1cd358488747daefc9525902ed629d47f89d7f4": {
+      "title": "US draft law that could restrict publication of open weights AI models [pdf]",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "seen_at": "2026-12-10T05:14:55.880195+00:00"
+    },
+    "394475ebb23c8637e4f02fd4e6fceb3a88f4e066f93eabff1029539d0aaf8934": {
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "seen_at": "2026-12-10T05:14:55.880220+00:00"
+    },
+    "aca9324069f97c062ae0daba0bb6042fe57731965a4ef152afc63422298478a9": {
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "seen_at": "2026-12-10T05:14:55.880228+00:00"
+    },
+    "24f9350fcfdcd5e4ddbcad4c33cc60d147ece34ab787ba5748172d7269a2eaa4": {
+      "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+      "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+      "seen_at": "2026-12-10T05:14:55.880231+00:00"
+    },
+    "28093f77227eb7cb76965558baee4e02d5d7ea6da693f7c451a11c054f1ef74f": {
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "seen_at": "2026-12-10T05:14:55.880236+00:00"
+    },
+    "9aaa3714ce73d7126d38cbb6fd0357227840ca3e19df23203b05498194216ec6": {
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "seen_at": "2026-12-10T05:14:55.880240+00:00"
+    },
+    "43db9794c5546acd7bc55447be942ee05c9590e4f9266293f1f1fca40eef13a9": {
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "seen_at": "2026-12-10T05:14:55.880243+00:00"
     }
   },
   "repositories": {
@@ -2973,5 +3013,5 @@
       "seen_at": "2026-12-09T01:56:31.744940+00:00"
     }
   },
-  "last_updated": "2026-12-09T14:34:59.390384+00:00"
+  "last_updated": "2026-12-10T05:14:55.880330+00:00"
 }
