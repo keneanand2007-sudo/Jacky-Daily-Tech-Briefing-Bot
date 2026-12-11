@@ -2779,6 +2779,46 @@
       "title": "Training the next Olmo with Google Cloud TPUs",
       "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
       "seen_at": "2026-12-10T21:00:20.270642+00:00"
+    },
+    "5115bc51451d3a5b895168c529a7d52a0d049305d131e9fec1338036eae7c8ce": {
+      "title": "Don McLean, Singer-Songwriter of \"American Pie\" and \"Vincent,\" Dies at 81",
+      "url": "https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/",
+      "seen_at": "2026-12-11T10:52:11.442265+00:00"
+    },
+    "15192b221ddbcae2e87ee2414670616d562603425e10d29ada55f717d2c10705": {
+      "title": "After outcry, Chamberlain decides it doesn’t own your data",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "seen_at": "2026-12-11T10:52:11.442286+00:00"
+    },
+    "b0c79f1dab57ca92ec4e991c8a3422b74df15151c8d1060b0a26f075764c1116": {
+      "title": "Compromising Global Passport, Visa and Immigration Systems",
+      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+      "seen_at": "2026-12-11T10:52:11.442291+00:00"
+    },
+    "614cdcfa2c6d4773419ee9ea7d9ae85a1e1791dea545bf21611f717c4957eeeb": {
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "seen_at": "2026-12-11T10:52:11.442296+00:00"
+    },
+    "610a1ab6131342ac85d2a320b443aabd91b20cf709e8d34cc27f04c71face35f": {
+      "title": "How to Make Real Pixel Art Games with AI",
+      "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+      "seen_at": "2026-12-11T10:52:11.442300+00:00"
+    },
+    "41662e5aecd5b067d63cb06ee05d62fdfef18c30ae404f14307269ef79dc1f09": {
+      "title": "Investing in San Francisco",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "seen_at": "2026-12-11T10:52:11.442303+00:00"
+    },
+    "cf030aa2cfc262793e89031280fccf9b7f86f14f6bdb99e00a2b249626653ad3": {
+      "title": "Honoring human rights defenders",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "seen_at": "2026-12-11T10:52:11.442308+00:00"
+    },
+    "454c1a6080b4d980ec7bd0eae85b0dc33ff1605f839f4891d57905f9c925a342": {
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "seen_at": "2026-12-11T10:52:11.442322+00:00"
     }
   },
   "repositories": {
@@ -3053,5 +3093,5 @@
       "seen_at": "2026-12-09T01:56:31.744940+00:00"
     }
   },
-  "last_updated": "2026-12-10T21:00:20.270724+00:00"
+  "last_updated": "2026-12-11T10:52:11.442396+00:00"
 }
