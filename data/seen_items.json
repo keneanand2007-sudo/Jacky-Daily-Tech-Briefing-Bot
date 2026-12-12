@@ -2819,23 +2819,63 @@
       "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
       "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
       "seen_at": "2026-12-11T10:52:11.442322+00:00"
+    },
+    "cd0e84577492e9a1cb58f4398c3fc029c894651f032dfe2483c43847db0c81b2": {
+      "title": "Raymond Roussel's 1914 novel anticipated the age of digital resurrection",
+      "url": "https://blue-continuum.com/the-invention-of-immortality",
+      "seen_at": "2026-12-12T03:55:35.145477+00:00"
+    },
+    "2260d27773aedc98b8fcb79c8536f22495dc45d0b72f98da56ac2b21ac95579b": {
+      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "url": "https://eraofai.org/",
+      "seen_at": "2026-12-12T03:55:35.145500+00:00"
+    },
+    "3816aedf3847929c4d7b451ae869470d5d1e4d533f3caba94585acdf195bcefd": {
+      "title": "How Diplomats See the World",
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "seen_at": "2026-12-12T03:55:35.145508+00:00"
+    },
+    "6913132630c2d33749086e06e602d715f3f4d21f7f19ae7811eedc5f3bebae29": {
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "seen_at": "2026-12-12T03:55:35.145514+00:00"
+    },
+    "bf81f85f80fb0163437bf6593fc8fe0dd7cfb461e0dd4e598b1f1d767b1b8367": {
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "seen_at": "2026-12-12T03:55:35.145519+00:00"
+    },
+    "c530ccf1893932c2fbedac9b46a0d4f901a4378a2b857fe3e29a786adbda1aa3": {
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "seen_at": "2026-12-12T03:55:35.145525+00:00"
+    },
+    "0ccddec4cba8231cf3eacac846bf02542aa3c12d01df58897286eaa5960ee566": {
+      "title": "10 years: From a landmark paper to one million AI eye screenings",
+      "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+      "seen_at": "2026-12-12T03:55:35.145530+00:00"
+    },
+    "34c9d7b5e73b0d86ce3013ff2bff6d21fb4e6e80a4049ab40be3e87b43b0c630": {
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "seen_at": "2026-12-12T03:55:35.145536+00:00"
     }
   },
   "repositories": {
     "0fac45359c2058b499648b5eb3c303324df11a4e8665b54e7996b6b81aa0b6f0": {
       "title": "langgenius/dify",
       "url": "https://github.com/langgenius/dify",
-      "seen_at": "2026-11-27T19:39:42.856945+00:00"
+      "seen_at": "2026-12-12T03:55:35.145540+00:00"
     },
     "0658d7fa2f877963fc8bbc1645c8cf4fea9ea47495521d064c5f014cc5aec79e": {
       "title": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "seen_at": "2026-11-27T19:39:42.856955+00:00"
+      "seen_at": "2026-12-12T03:55:35.145551+00:00"
     },
     "a5b6cf30f0c2b39ab866774e61de70b533f2e7ef10e2f3772a8915e65ceed7ef": {
       "title": "morluto/rea",
       "url": "https://github.com/morluto/rea",
-      "seen_at": "2026-11-27T19:39:42.856963+00:00"
+      "seen_at": "2026-12-12T03:55:35.145570+00:00"
     },
     "f63476205a959f3f3803c2283f365f6a535c10385461088bf7672df4b747dd4e": {
       "title": "f/prompts.chat",
@@ -2850,7 +2890,7 @@
     "dd500add2d21e1c75346780e2948a00ae24693353ef84d2d37c55148124cfd43": {
       "title": "Significant-Gravitas/AutoGPT",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "seen_at": "2026-11-28T02:12:01.293896+00:00"
+      "seen_at": "2026-12-12T03:55:35.145561+00:00"
     },
     "61b98383e7d935899f8d4a9094c16187a0354e5385dcd1d45f91e3574ab6f8e1": {
       "title": "DietrichGebert/ponytail",
@@ -3093,5 +3133,5 @@
       "seen_at": "2026-12-09T01:56:31.744940+00:00"
     }
   },
-  "last_updated": "2026-12-11T10:52:11.442396+00:00"
+  "last_updated": "2026-12-12T03:55:35.145645+00:00"
 }
