@@ -2859,6 +2859,46 @@
       "title": "Easing power grid congestion",
       "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
       "seen_at": "2026-12-12T03:55:35.145536+00:00"
+    },
+    "b3c355bd183482a9a27697ebb03da52d516151cd8c6071a16bfc875ea363de0a": {
+      "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
+      "url": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
+      "seen_at": "2026-12-12T19:23:07.630243+00:00"
+    },
+    "02592788b837243f28ca0db87ad6e80dbcc53035b0a27e975c1b0cb8079659c2": {
+      "title": "OpenAI proves the abc conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "seen_at": "2026-12-12T19:23:07.630265+00:00"
+    },
+    "d8100d9f3731ef5c3c17914c75c35cb18bb1a1a19553853a47d22f3bbebe6893": {
+      "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+      "url": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
+      "seen_at": "2026-12-12T19:23:07.630271+00:00"
+    },
+    "fc7346e1d133e05a00a138df7437429c8dd7746f1e1352f15f11ddbd71a26c35": {
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "seen_at": "2026-12-12T19:23:07.630275+00:00"
+    },
+    "30b548169eeb9f9e6d571f9678b51699f7daa0ad21ad994d4cc5a1f476fde331": {
+      "title": "QEMU is wasting your time",
+      "url": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
+      "seen_at": "2026-12-12T19:23:07.630279+00:00"
+    },
+    "e81222d1930030d56abfa0c16857c0f4533a922cfd8b569c89adb186a4e8ebd5": {
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "seen_at": "2026-12-12T19:23:07.630283+00:00"
+    },
+    "3b891474f1ec041d53fe08ebc8db87d841182bae696d54b0a314a4ffae9e3dc0": {
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "seen_at": "2026-12-12T19:23:07.630287+00:00"
+    },
+    "5232e4b68b587092bc7d4e96b5c17bfa6ea4bb273799a262bbb6256fbafc49bb": {
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "seen_at": "2026-12-12T19:23:07.630290+00:00"
     }
   },
   "repositories": {
@@ -2880,12 +2920,12 @@
     "f63476205a959f3f3803c2283f365f6a535c10385461088bf7672df4b747dd4e": {
       "title": "f/prompts.chat",
       "url": "https://github.com/f/prompts.chat",
-      "seen_at": "2026-11-27T19:39:42.856971+00:00"
+      "seen_at": "2026-12-12T19:23:07.630294+00:00"
     },
     "bfef0c14f46af5da34f699a433d9bdfb9ef9e6eb1b283596ecb2d7f39cd88479": {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "seen_at": "2026-11-28T02:12:01.293890+00:00"
+      "seen_at": "2026-12-12T19:23:07.630303+00:00"
     },
     "dd500add2d21e1c75346780e2948a00ae24693353ef84d2d37c55148124cfd43": {
       "title": "Significant-Gravitas/AutoGPT",
@@ -2895,12 +2935,12 @@
     "61b98383e7d935899f8d4a9094c16187a0354e5385dcd1d45f91e3574ab6f8e1": {
       "title": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
-      "seen_at": "2026-11-28T02:12:01.293883+00:00"
+      "seen_at": "2026-12-12T19:23:07.630299+00:00"
     },
     "d3682563581ea69249623f7e6f1c9444a59e4d5fab77409eb5c10998afa409ed": {
       "title": "nilbuild/developer-roadmap",
       "url": "https://github.com/nilbuild/developer-roadmap",
-      "seen_at": "2026-11-28T02:12:01.293901+00:00"
+      "seen_at": "2026-12-12T19:23:07.630307+00:00"
     },
     "e411c5930cfbb1e941af483acc1ef27e3e5f137db660a2f075306375fe56e397": {
       "title": "huggingface/transformers",
@@ -3133,5 +3173,5 @@
       "seen_at": "2026-12-09T01:56:31.744940+00:00"
     }
   },
-  "last_updated": "2026-12-12T03:55:35.145645+00:00"
+  "last_updated": "2026-12-12T19:23:07.630382+00:00"
 }
