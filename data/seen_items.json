@@ -2939,6 +2939,46 @@
       "title": "Reconstructing molecular structures with AI",
       "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
       "seen_at": "2026-12-13T08:05:15.025917+00:00"
+    },
+    "7d9bd49f7a3238b9e721524645abee59768f4c2fde17aed0c04b85fb26ae0b8c": {
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "seen_at": "2026-12-13T23:44:20.134945+00:00"
+    },
+    "5d47c46e1ad6bb6c100c89ba2a117ad0c151f5583221ded2a9551dab6a8c7da5": {
+      "title": "The best apps to make new friends right now",
+      "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
+      "seen_at": "2026-12-13T23:44:20.134963+00:00"
+    },
+    "707e1fa2e1e8b6301e10ff8d095b9fd16ccd13a5726f1dbcc4dea93f0cff6839": {
+      "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+      "seen_at": "2026-12-13T23:44:20.134967+00:00"
+    },
+    "b9f3460ce7595620150f2104f1d32fa29a51e1ad97797486316f0c521a2ede8c": {
+      "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
+      "seen_at": "2026-12-13T23:44:20.134970+00:00"
+    },
+    "e435c4d12969d227657e22961ec1e09c6da8d96f98c9407414aae0e772fd364c": {
+      "title": "Build conversational voice agents on WebRTC with Amazon IVS",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/",
+      "seen_at": "2026-12-13T23:44:20.134973+00:00"
+    },
+    "cfa192dac0f252fe3815cdc3f90e805e593e67aceba4b2af22ce374aedbcf7ad": {
+      "title": "Phonon TTS now speaks 15 languages",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "seen_at": "2026-12-13T23:44:20.134976+00:00"
+    },
+    "e139230d88f71be26c8c3aa1274fd5d13a42ac4739073f7c48b6ca0a2e7e876d": {
+      "title": "Accelerating Color’s beta development with open models",
+      "url": "https://huggingface.co/blog/color-speech",
+      "seen_at": "2026-12-13T23:44:20.134979+00:00"
+    },
+    "361e2de483d07cc468862547da30c7273dc788a466511c88fac8d0b9e6a2bee1": {
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "seen_at": "2026-12-13T23:44:20.134982+00:00"
     }
   },
   "repositories": {
@@ -3005,7 +3045,7 @@
     "89e612f6ea9737127b9b329445444f44f7241ee688ba40ab5c7214f62a9cc874": {
       "title": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
-      "seen_at": "2026-11-28T18:25:55.080004+00:00"
+      "seen_at": "2026-12-13T23:44:20.134985+00:00"
     },
     "76ac06919f3e7bf0c69ffa8ca3ed6529efc9095e9f897ef6867c364b77e4410b": {
       "title": "ohmyzsh/ohmyzsh",
@@ -3015,7 +3055,7 @@
     "026ca8e8b41be0709af8958de3e2130d5b8dfd9034d5ba0b6ef589f7946e816f": {
       "title": "deepseek-ai/deepseek-harness",
       "url": "https://github.com/deepseek-ai/deepseek-harness",
-      "seen_at": "2026-11-28T18:25:55.080009+00:00"
+      "seen_at": "2026-12-13T23:44:20.134991+00:00"
     },
     "48179362e46afbbceb1709afdfe5e9f495cb194cf58d31e4029b21f9a1f89d7f": {
       "title": "anthropics/claude-code",
@@ -3025,12 +3065,12 @@
     "4251a228ae407247ee1d7d951021b4d440d8e0312d373e621977c69484a3c030": {
       "title": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
-      "seen_at": "2026-11-28T23:53:54.878121+00:00"
+      "seen_at": "2026-12-13T23:44:20.134988+00:00"
     },
     "5b33eb81f40747e0b05b3a942c054f7c139259240d83c965f83ec682b7722685": {
       "title": "ultraworkers/claw-code",
       "url": "https://github.com/ultraworkers/claw-code",
-      "seen_at": "2026-11-28T23:53:54.878131+00:00"
+      "seen_at": "2026-12-13T23:44:20.134995+00:00"
     },
     "65e281143ae0892ee8e3d7958d386e784bcea205e8b5b82ad75de107994f38be": {
       "title": "msitarzewski/agency-agents",
@@ -3213,5 +3253,5 @@
       "seen_at": "2026-12-09T01:56:31.744940+00:00"
     }
   },
-  "last_updated": "2026-12-13T08:05:15.026003+00:00"
+  "last_updated": "2026-12-13T23:44:20.135057+00:00"
 }
