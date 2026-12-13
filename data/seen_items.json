@@ -2899,6 +2899,46 @@
       "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
       "url": "https://huggingface.co/blog/hf-s3ream",
       "seen_at": "2026-12-12T19:23:07.630290+00:00"
+    },
+    "28eb18195a4e2fe60a7d4def00cc66cb029ce93d1cfe1fc9ef58274450325d57": {
+      "title": "Oxford Handbooks – OUP",
+      "url": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk",
+      "seen_at": "2026-12-13T08:05:15.025871+00:00"
+    },
+    "15fe50c743be82b5886b0fb195ac9fc30bb4618b8d5a9cdbf73752fae62ba5da": {
+      "title": "Memory safe C and C++, checked at compile time",
+      "url": "https://safe-c-project.github.io/",
+      "seen_at": "2026-12-13T08:05:15.025889+00:00"
+    },
+    "61716e6ac4af2260d0da1c2351ca7decc8bb5cb1b58c23b75250936d3481e562": {
+      "title": "OriDomi – fold the DOM like paper",
+      "url": "https://oridomi.dmotz.net/",
+      "seen_at": "2026-12-13T08:05:15.025893+00:00"
+    },
+    "98d7f9046c5e9d3773db3f5ac0739f779455252a9a794e705ff713635f907318": {
+      "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+      "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
+      "seen_at": "2026-12-13T08:05:15.025900+00:00"
+    },
+    "448c1ad557ea839cd7714c71cf312df143203861f29068d77393b3852857e0b0": {
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "seen_at": "2026-12-13T08:05:15.025904+00:00"
+    },
+    "262bf506e3e1dae9622e476fb7031c3d2c8c25cde59e426baece687562b392ab": {
+      "title": "Additional privacy information for Australian users",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "seen_at": "2026-12-13T08:05:15.025909+00:00"
+    },
+    "83f53d7fcbd43b0dff8ade2931ba8bb9214a4eb9454d5e38b51562a3ae308641": {
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "seen_at": "2026-12-13T08:05:15.025913+00:00"
+    },
+    "4009cd96dd72937025034d39b617c46eaeb7f660099f62532cbcb24464ecd96f": {
+      "title": "Reconstructing molecular structures with AI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "seen_at": "2026-12-13T08:05:15.025917+00:00"
     }
   },
   "repositories": {
@@ -2945,7 +2985,7 @@
     "e411c5930cfbb1e941af483acc1ef27e3e5f137db660a2f075306375fe56e397": {
       "title": "huggingface/transformers",
       "url": "https://github.com/huggingface/transformers",
-      "seen_at": "2026-11-28T10:32:28.360128+00:00"
+      "seen_at": "2026-12-13T08:05:15.025921+00:00"
     },
     "7eff86881cc2438fa77cc218e316cad4fe3e877b17fa6ce81b8b642b63c53a05": {
       "title": "langflow-ai/langflow",
@@ -2955,12 +2995,12 @@
     "7491830dc8888f7fb314f803e5e50904ea8995b6e33f0bd88f51848a9ad2d249": {
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
-      "seen_at": "2026-11-28T10:32:28.360135+00:00"
+      "seen_at": "2026-12-13T08:05:15.025926+00:00"
     },
     "aa408c0f83f345a858beafa746e6dd93c3321c3e37012ec48b8252d85ae85c9c": {
       "title": "open-webui/open-webui",
       "url": "https://github.com/open-webui/open-webui",
-      "seen_at": "2026-11-28T10:32:28.360140+00:00"
+      "seen_at": "2026-12-13T08:05:15.025930+00:00"
     },
     "89e612f6ea9737127b9b329445444f44f7241ee688ba40ab5c7214f62a9cc874": {
       "title": "mattpocock/skills",
@@ -2970,7 +3010,7 @@
     "76ac06919f3e7bf0c69ffa8ca3ed6529efc9095e9f897ef6867c364b77e4410b": {
       "title": "ohmyzsh/ohmyzsh",
       "url": "https://github.com/ohmyzsh/ohmyzsh",
-      "seen_at": "2026-11-28T18:25:55.079995+00:00"
+      "seen_at": "2026-12-13T08:05:15.025933+00:00"
     },
     "026ca8e8b41be0709af8958de3e2130d5b8dfd9034d5ba0b6ef589f7946e816f": {
       "title": "deepseek-ai/deepseek-harness",
@@ -3173,5 +3213,5 @@
       "seen_at": "2026-12-09T01:56:31.744940+00:00"
     }
   },
-  "last_updated": "2026-12-12T19:23:07.630382+00:00"
+  "last_updated": "2026-12-13T08:05:15.026003+00:00"
 }
