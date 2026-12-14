@@ -2979,6 +2979,46 @@
       "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
       "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
       "seen_at": "2026-12-13T23:44:20.134982+00:00"
+    },
+    "74117042e959bb6b0ad26913a7821342c47bb27649de2a8451ab64f284aa7675": {
+      "title": "Xbox walks back profanity suspensions over GTA 6 achievement",
+      "url": "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban",
+      "seen_at": "2026-12-14T11:02:24.352043+00:00"
+    },
+    "8f2381c1c3a8dd40349bfbf3e092604de7799c105c3e5a5a3fa5402ae061c30b": {
+      "title": "TortillaGit: TortoiseGit for Everyone!",
+      "url": "https://tortillagit.org",
+      "seen_at": "2026-12-14T11:02:24.352062+00:00"
+    },
+    "110776e482dbdcc2ae4400564110db2a2a699a0e4406fe8df375720130ae5300": {
+      "title": "Show HN: Just Dashboard – a self-hosted control panel for a single Linux server",
+      "url": "https://github.com/JustDashboard/Just-Dashboard",
+      "seen_at": "2026-12-14T11:02:24.352074+00:00"
+    },
+    "85e19c4d57718015d1da74ef1a79d43e3319ab7ca8b0067659cdf141d8118469": {
+      "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+      "url": "https://colo.to/vtv.html",
+      "seen_at": "2026-12-14T11:02:24.352080+00:00"
+    },
+    "f39ba0158385aaf494c59da56ef5468384a5af2963c1d86536d6b3901464e3a7": {
+      "title": "Justice made more music for GTA VI than the rest of their albums combined",
+      "url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
+      "seen_at": "2026-12-14T11:02:24.352088+00:00"
+    },
+    "8e6b1c07d0ac437b58100fdee9843adc06ea50c106339b955acb3268c9d0f688": {
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "seen_at": "2026-12-14T11:02:24.352094+00:00"
+    },
+    "d07834eb3d561c9210d3e3314faa5df7893738c66f1541e095ef4fcc465a8bfc": {
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "seen_at": "2026-12-14T11:02:24.352100+00:00"
+    },
+    "6e720a665ec56d087e1ee86924c5959bb16e8bee84b3fa1eca18044464737fa5": {
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "seen_at": "2026-12-14T11:02:24.352106+00:00"
     }
   },
   "repositories": {
@@ -3060,7 +3100,7 @@
     "48179362e46afbbceb1709afdfe5e9f495cb194cf58d31e4029b21f9a1f89d7f": {
       "title": "anthropics/claude-code",
       "url": "https://github.com/anthropics/claude-code",
-      "seen_at": "2026-11-28T18:25:55.080014+00:00"
+      "seen_at": "2026-12-14T11:02:24.352113+00:00"
     },
     "4251a228ae407247ee1d7d951021b4d440d8e0312d373e621977c69484a3c030": {
       "title": "obra/superpowers",
@@ -3080,7 +3120,7 @@
     "7da69635176c3b46af22ec6ee3a7c258f22b2fb0a1b254365de81ea68fd3c754": {
       "title": "n8n-io/n8n",
       "url": "https://github.com/n8n-io/n8n",
-      "seen_at": "2026-11-28T23:53:54.878139+00:00"
+      "seen_at": "2026-12-14T11:02:24.352128+00:00"
     },
     "f2db8404c222e36c8e02f933c816d92cbef85613dfa47bc8a4656a776a601059": {
       "title": "anthropics/skills",
@@ -3090,7 +3130,7 @@
     "b4321855507efcf027be057c2ad9ba355a64be24b181bc9d0459c2c73109a26e": {
       "title": "EbookFoundation/free-programming-books",
       "url": "https://github.com/EbookFoundation/free-programming-books",
-      "seen_at": "2026-11-28T23:53:54.878165+00:00"
+      "seen_at": "2026-12-14T11:02:24.352136+00:00"
     },
     "0be0ad180714f57c00ae467ddd48aa25a2db8415265025fe88a6c4af31aa2e02": {
       "title": "freeCodeCamp/freeCodeCamp",
@@ -3105,7 +3145,7 @@
     "686aecfdbb619ddfb6c506e230dcb1eb55961ea5332474122b36824ad5b916d0": {
       "title": "Snailclimb/JavaGuide",
       "url": "https://github.com/Snailclimb/JavaGuide",
-      "seen_at": "2026-11-29T05:47:17.736531+00:00"
+      "seen_at": "2026-12-14T11:02:24.352121+00:00"
     },
     "2208c416db91e3903d514ed4086daf510242a4a681efcb1a4fff7d4ff854cb2c": {
       "title": "microsoft/markitdown",
@@ -3253,5 +3293,5 @@
       "seen_at": "2026-12-09T01:56:31.744940+00:00"
     }
   },
-  "last_updated": "2026-12-13T23:44:20.135057+00:00"
+  "last_updated": "2026-12-14T11:02:24.352217+00:00"
 }
