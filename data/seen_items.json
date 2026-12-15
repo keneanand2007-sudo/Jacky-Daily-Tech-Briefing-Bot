@@ -3019,6 +3019,46 @@
       "title": "Perplexity builds and secures AI search with Codex and Daybreak",
       "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
       "seen_at": "2026-12-14T11:02:24.352106+00:00"
+    },
+    "918b4db4dd215927004b50e2ce0b5ff064f1a6522d289b55dbf4e4676720156e": {
+      "title": "Open 486",
+      "url": "https://open486.com/",
+      "seen_at": "2026-12-15T08:33:39.759893+00:00"
+    },
+    "1a606e627c559498f9d61638214a90d3ec44d1d34d5271e321c0f11ac3ffe9cb": {
+      "title": "Why Scientists Can't Recreate the Sound of Stradivarius Violins",
+      "url": "https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html",
+      "seen_at": "2026-12-15T08:33:39.759913+00:00"
+    },
+    "98404f0d39d690f3949330732c7582f0c9524e91f15b10344986f71afb9f3698": {
+      "title": "Programmable Flow Protection: Filtering custom UDP traffic with verified C",
+      "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+      "seen_at": "2026-12-15T08:33:39.759919+00:00"
+    },
+    "bc03beb9cef9b4dace7eac818ddf1d207b3ab48c6a904820a44afd27277db1c8": {
+      "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+      "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+      "seen_at": "2026-12-15T08:33:39.759924+00:00"
+    },
+    "c2212ada8cb53f000789b633ea6a80657990fbb54cea3d43cf3c546b9ba1000c": {
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "seen_at": "2026-12-15T08:33:39.759928+00:00"
+    },
+    "227cc7531f91ba329ec0cb52b84216692c125f8d9f3c099323749a13f77a1b01": {
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "seen_at": "2026-12-15T08:33:39.759932+00:00"
+    },
+    "974ad9b2839a5e5f6e747d1b846e20bd9010fda999333e476faaa061c472365a": {
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "seen_at": "2026-12-15T08:33:39.759937+00:00"
+    },
+    "db0dc8bb8f48915592025c28c6e31197ea47fc5450a04575c2b0304c9ec3c30e": {
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "seen_at": "2026-12-15T08:33:39.759940+00:00"
     }
   },
   "repositories": {
@@ -3115,7 +3155,7 @@
     "65e281143ae0892ee8e3d7958d386e784bcea205e8b5b82ad75de107994f38be": {
       "title": "msitarzewski/agency-agents",
       "url": "https://github.com/msitarzewski/agency-agents",
-      "seen_at": "2026-11-29T14:36:47.136358+00:00"
+      "seen_at": "2026-12-15T08:33:39.759945+00:00"
     },
     "7da69635176c3b46af22ec6ee3a7c258f22b2fb0a1b254365de81ea68fd3c754": {
       "title": "n8n-io/n8n",
@@ -3125,7 +3165,7 @@
     "f2db8404c222e36c8e02f933c816d92cbef85613dfa47bc8a4656a776a601059": {
       "title": "anthropics/skills",
       "url": "https://github.com/anthropics/skills",
-      "seen_at": "2026-11-29T05:47:17.736542+00:00"
+      "seen_at": "2026-12-15T08:33:39.759955+00:00"
     },
     "b4321855507efcf027be057c2ad9ba355a64be24b181bc9d0459c2c73109a26e": {
       "title": "EbookFoundation/free-programming-books",
@@ -3135,12 +3175,12 @@
     "0be0ad180714f57c00ae467ddd48aa25a2db8415265025fe88a6c4af31aa2e02": {
       "title": "freeCodeCamp/freeCodeCamp",
       "url": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "seen_at": "2026-11-29T05:47:17.736539+00:00"
+      "seen_at": "2026-12-15T08:33:39.759950+00:00"
     },
     "433d69852d17cbb41380a3e7ab150b68d42a13b3bcbd53ba5e59e1de1fd91719": {
       "title": "tensorflow/tensorflow",
       "url": "https://github.com/tensorflow/tensorflow",
-      "seen_at": "2026-11-29T05:47:17.736535+00:00"
+      "seen_at": "2026-12-15T08:33:39.759959+00:00"
     },
     "686aecfdbb619ddfb6c506e230dcb1eb55961ea5332474122b36824ad5b916d0": {
       "title": "Snailclimb/JavaGuide",
@@ -3293,5 +3333,5 @@
       "seen_at": "2026-12-09T01:56:31.744940+00:00"
     }
   },
-  "last_updated": "2026-12-14T11:02:24.352217+00:00"
+  "last_updated": "2026-12-15T08:33:39.760020+00:00"
 }
