@@ -3139,6 +3139,46 @@
       "title": "The judgement bubble",
       "url": "https://openai.com/index/the-judgement-bubble",
       "seen_at": "2026-12-16T15:11:59.686728+00:00"
+    },
+    "be112f803d70aa70bb8dec1d8dcf68e36792422b3add690e40e31dfc011dab03": {
+      "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
+      "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
+      "seen_at": "2026-12-16T22:39:11.150224+00:00"
+    },
+    "3c21eefd68205009f49cf14dfea544f5a73b906959f1c7115c0f7da2f3e7e197": {
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "seen_at": "2026-12-16T22:39:11.150241+00:00"
+    },
+    "266182f0f7259897ff90a664e97e7b021e8baf90db679c8a7aa78122ba63a0df": {
+      "title": "Building planetary resilience against disease outbreaks",
+      "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+      "seen_at": "2026-12-16T22:39:11.150247+00:00"
+    },
+    "75efbcf9f474fbe568b28fc3b3f3a1bba745da96cd344a48be1aa462482fe549": {
+      "title": "OpenCode – Degraded Performance",
+      "url": "https://opencode.ai/status/",
+      "seen_at": "2026-12-16T22:39:11.150250+00:00"
+    },
+    "336b588f0243d1b8f0b8a868372be193507c30716e3e14dfcc3167c38bf794af": {
+      "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
+      "seen_at": "2026-12-16T22:39:11.150253+00:00"
+    },
+    "bd48a4f3622af70dfdce5be66d3e9894f693edc5e7adfa6498bc76a350d1f5b2": {
+      "title": "Muse Ember 1.1",
+      "url": "https://dev.meta.ai/models/muse-ember",
+      "seen_at": "2026-12-16T22:39:11.150255+00:00"
+    },
+    "f2fa605e58ec3ccf4577111fe6f58e72ac63f00b4819f11839e1d461a52ee9d9": {
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "seen_at": "2026-12-16T22:39:11.150257+00:00"
+    },
+    "ec20092f3711ddfada3f3af4b7b42702c3b663911c471d80186411865eeff42f": {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "seen_at": "2026-12-16T22:39:11.150260+00:00"
     }
   },
   "repositories": {
@@ -3305,17 +3345,17 @@
     "fff8df9733e483d139b52ce7ced8a84a2d2fc2d69a4440dccbcc65930cdef3b4": {
       "title": "vinta/awesome-python",
       "url": "https://github.com/vinta/awesome-python",
-      "seen_at": "2026-11-30T13:59:46.870524+00:00"
+      "seen_at": "2026-12-16T22:39:11.150263+00:00"
     },
     "13245a3ba8583b25a6f00ddc85dbcea6360ca92ee3d34f34c2eaecaf1a405226": {
       "title": "yt-dlp/yt-dlp",
       "url": "https://github.com/yt-dlp/yt-dlp",
-      "seen_at": "2026-12-01T04:37:06.491092+00:00"
+      "seen_at": "2026-12-16T22:39:11.150267+00:00"
     },
     "757076ddaa5ccb8ac69a16931b6d5d968ee79c09d202cfe8eeed423b8837c7c2": {
       "title": "TheAlgorithms/Python",
       "url": "https://github.com/TheAlgorithms/Python",
-      "seen_at": "2026-12-01T04:37:06.491108+00:00"
+      "seen_at": "2026-12-16T22:39:11.150271+00:00"
     },
     "a65055ef081290d92d4d04a2bdd683fa0f76fc72142e2a6df71cfd05abf06b77": {
       "title": "practical-tutorials/project-based-learning",
@@ -3340,7 +3380,7 @@
     "04937bffe621e430d84b3c28c893300eeff1c5c3e1a7b9ee89da9fa67a601d01": {
       "title": "521xueweihan/HelloGitHub",
       "url": "https://github.com/521xueweihan/HelloGitHub",
-      "seen_at": "2026-12-01T04:37:06.491097+00:00"
+      "seen_at": "2026-12-16T22:39:11.150276+00:00"
     },
     "d5549494bcee1ca04524fe682cc1923cc841a4d77effbd56a7872cd6f63c4620": {
       "title": "codecrafters-io/build-your-own-x",
@@ -3413,5 +3453,5 @@
       "seen_at": "2026-12-09T01:56:31.744940+00:00"
     }
   },
-  "last_updated": "2026-12-16T15:11:59.686851+00:00"
+  "last_updated": "2026-12-16T22:39:11.150348+00:00"
 }
