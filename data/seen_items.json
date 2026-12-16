@@ -3059,6 +3059,46 @@
       "title": "Meet Skydive",
       "url": "https://openai.com/index/meet-skydive",
       "seen_at": "2026-12-15T08:33:39.759940+00:00"
+    },
+    "559b11a7864c08811fde41e65706795e7215b25aa56d1cee79cca04b36df6da1": {
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "seen_at": "2026-12-16T03:55:43.046303+00:00"
+    },
+    "9f8fa196a1f04f688b7eec8eb5372f76b289a0e3a752f729626f284a2e678c98": {
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "seen_at": "2026-12-16T03:55:43.046319+00:00"
+    },
+    "15c0b4cb70ffa8d615459635aa4577f0416e3462c2955ec093f8482ee763b1c2": {
+      "title": "Way faster lossless compression with LLMs",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "seen_at": "2026-12-16T03:55:43.046324+00:00"
+    },
+    "186008b2d11dcc3e3b521029f16dc94f69a25a79db0629080153f9bedd61ccd1": {
+      "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
+      "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+      "seen_at": "2026-12-16T03:55:43.046328+00:00"
+    },
+    "a6ff971a36aeffdb1f12a02d3647d88981019555543ec684df806841661b82c7": {
+      "title": "Sky blue is the future of LG’s RGB LED TVs",
+      "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
+      "seen_at": "2026-12-16T03:55:43.046331+00:00"
+    },
+    "2cd851f0da211874cdb2d07497798d42d0373bc88029cb5b72d7fa7fee9ffd3b": {
+      "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+      "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+      "seen_at": "2026-12-16T03:55:43.046335+00:00"
+    },
+    "6b2e7b3a5c370fec9ac52ac45c6243a68cdb5fe98edd2202a1b4e3822d364a21": {
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "seen_at": "2026-12-16T03:55:43.046338+00:00"
+    },
+    "470c3da240f30e89a18916ad8aa08d9780053c990b7302239b26ece0f26c5584": {
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "seen_at": "2026-12-16T03:55:43.046342+00:00"
     }
   },
   "repositories": {
@@ -3190,17 +3230,17 @@
     "2208c416db91e3903d514ed4086daf510242a4a681efcb1a4fff7d4ff854cb2c": {
       "title": "microsoft/markitdown",
       "url": "https://github.com/microsoft/markitdown",
-      "seen_at": "2026-11-29T21:56:16.280786+00:00"
+      "seen_at": "2026-12-16T03:55:43.046352+00:00"
     },
     "fa7dc4680dc18bbd3a691939b43514d7ab83a9c46e0a6206f36553e75edf038a": {
       "title": "public-apis/public-apis",
       "url": "https://github.com/public-apis/public-apis",
-      "seen_at": "2026-11-29T14:36:47.136365+00:00"
+      "seen_at": "2026-12-16T03:55:43.046359+00:00"
     },
     "064fc4e4cb74eb4b552b8ab22b43827929f174aca4116a6b9af071d1da255d63": {
       "title": "anomalyco/opencode",
       "url": "https://github.com/anomalyco/opencode",
-      "seen_at": "2026-11-29T14:36:47.136370+00:00"
+      "seen_at": "2026-12-16T03:55:43.046365+00:00"
     },
     "5dcd5a46c4da9d0210220a78235796f096027755a2d0a46513679d6b18f3fe4a": {
       "title": "openclaw/openclaw",
@@ -3210,7 +3250,7 @@
     "658041d9da6acb1a573f6a1f47de6e5fa30fbe236d2650ea38bcbd4a1ad876f0": {
       "title": "ollama/ollama",
       "url": "https://github.com/ollama/ollama",
-      "seen_at": "2026-11-29T14:36:47.136374+00:00"
+      "seen_at": "2026-12-16T03:55:43.046369+00:00"
     },
     "b9a0988e7e70427ecdf9add6e3fe2db1d7412c29a831efbe1148101130dbabe3": {
       "title": "react/react",
@@ -3333,5 +3373,5 @@
       "seen_at": "2026-12-09T01:56:31.744940+00:00"
     }
   },
-  "last_updated": "2026-12-15T08:33:39.760020+00:00"
+  "last_updated": "2026-12-16T03:55:43.046444+00:00"
 }
