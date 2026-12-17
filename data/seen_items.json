@@ -3299,6 +3299,46 @@
       "title": "Gemini Decision 2: A frontier decision model",
       "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
       "seen_at": "2026-12-17T15:45:26.946399+00:00"
+    },
+    "a4b671a4dff51c5c75ce5ac2b9264c3ffcfbdc6e01242e473ff33199a491c81f": {
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "seen_at": "2026-12-17T20:03:26.473059+00:00"
+    },
+    "63d8af9cb5af2e2712dac40142ad89032eb245e3bd9f13577c85184236ced2dc": {
+      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+      "seen_at": "2026-12-17T20:03:26.473077+00:00"
+    },
+    "26040c66e29ca444920fb7a5c04f7a22c0c15d76e4eb6c75eb5519b7b2482ba2": {
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "seen_at": "2026-12-17T20:03:26.473082+00:00"
+    },
+    "7f313bc976df277f0bf77fe5d8a180551ffb714003300755f232e3d323111c93": {
+      "title": "Mojo v1.3.0 Release",
+      "url": "https://mojolang.org/releases/v1.3.0/",
+      "seen_at": "2026-12-17T20:03:26.473085+00:00"
+    },
+    "d2c5683a0005f2549e5fdba8f255d8894d2ddf995ec7ab9d553f3866298675aa": {
+      "title": "Mistral 5 Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "seen_at": "2026-12-17T20:03:26.473089+00:00"
+    },
+    "368d2d90054fc91898fcbc68e395db55cacef589acd95d544c4c0adf6a6e968e": {
+      "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
+      "url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
+      "seen_at": "2026-12-17T20:03:26.473092+00:00"
+    },
+    "ee706ac258555a120e8475b68f23cdcadeb1b7a9212ccbb7fa0c6f2ab183c2f1": {
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "seen_at": "2026-12-17T20:03:26.473094+00:00"
+    },
+    "87588e29dd0215bb95082882e8f8943e5b40f01da21185517c89413cbfd11bd9": {
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "seen_at": "2026-12-17T20:03:26.473097+00:00"
     }
   },
   "repositories": {
@@ -3520,7 +3560,7 @@
     "9d39a0593e6d728813642350dd2119e401978eb44d169ff4653eb1990f36e8fe": {
       "title": "microsoft/vscode",
       "url": "https://github.com/microsoft/vscode",
-      "seen_at": "2026-12-03T19:41:35.515733+00:00"
+      "seen_at": "2026-12-17T20:03:26.473105+00:00"
     },
     "b2ff2c1289cab67059674d7a6585c2c9eaaae951cc7ba8b093a760c66dcaa8ee": {
       "title": "avelino/awesome-go",
@@ -3535,12 +3575,12 @@
     "2da286d4e0230ac2893ba69d1059f639663322761e6de862e41c56a646e6da25": {
       "title": "flutter/flutter",
       "url": "https://github.com/flutter/flutter",
-      "seen_at": "2026-12-03T19:41:35.515740+00:00"
+      "seen_at": "2026-12-17T20:03:26.473108+00:00"
     },
     "50574581f1b27cd8e5753f37ff4efd8f8bccd304e6b49246eaa2c3f8e8803857": {
       "title": "twbs/bootstrap",
       "url": "https://github.com/twbs/bootstrap",
-      "seen_at": "2026-12-03T19:41:35.515747+00:00"
+      "seen_at": "2026-12-17T20:03:26.473111+00:00"
     },
     "fb5369f8f9a11b67b5eb05db4ba8e6c8ebbe506af19025f711a8703b2171bebd": {
       "title": "github/gitignore",
@@ -3560,7 +3600,7 @@
     "626fe46cd43b78d6c8fc23d275a90c3ab04afb2719e533597e11a2fbbd2730c7": {
       "title": "nextlevelbuilder/ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "seen_at": "2026-12-03T19:41:35.515726+00:00"
+      "seen_at": "2026-12-17T20:03:26.473101+00:00"
     },
     "89dc44e4b1b40faca7a71c21bf13128d882d7c4b595884f7bba179466a9a1d14": {
       "title": "stablyai/orca",
@@ -3573,5 +3613,5 @@
       "seen_at": "2026-12-09T01:56:31.744940+00:00"
     }
   },
-  "last_updated": "2026-12-17T15:45:26.946487+00:00"
+  "last_updated": "2026-12-17T20:03:26.473172+00:00"
 }
