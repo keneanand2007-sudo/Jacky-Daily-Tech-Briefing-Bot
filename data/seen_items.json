@@ -3179,6 +3179,46 @@
       "title": "Advancing frontier cyber defense with Gemini Titanium",
       "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
       "seen_at": "2026-12-16T22:39:11.150260+00:00"
+    },
+    "a5d28ba22ae362eaf939261fa84cedd03786b08bbd1ef723fc8bd5e328bbdbd7": {
+      "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+      "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+      "seen_at": "2026-12-17T02:50:34.415039+00:00"
+    },
+    "2a1788c4296b0e21932128907a9b2e05054153e28056bcfd206003398d3aadf8": {
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "url": "https://www.pgbouncer.org/changelog.html",
+      "seen_at": "2026-12-17T02:50:34.415060+00:00"
+    },
+    "cde4124590239b2ed0556b1d798ac7dbba18e2a18025d7010add9ed1ce16e2bf": {
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "seen_at": "2026-12-17T02:50:34.415070+00:00"
+    },
+    "0a572194eb253719e37e54bb3ef4d3ac3ec2ac6085520a983f773596fbb78013": {
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "seen_at": "2026-12-17T02:50:34.415083+00:00"
+    },
+    "97190e9d6794336471d1a022470551d7c23d3cf60e19c6eb87a8a031b0ef7434": {
+      "title": "CU scientists discover first new land mammal from the US in 8 decades",
+      "url": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
+      "seen_at": "2026-12-17T02:50:34.415091+00:00"
+    },
+    "b274f631b75044d1dbb70e3427f1616c52486d86c86a46c8c014d10eb264a4e0": {
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "seen_at": "2026-12-17T02:50:34.415099+00:00"
+    },
+    "620dd4cd8a62a45fc01006286f8cbbdfb502631e50be7feae1d5b4421f284360": {
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "seen_at": "2026-12-17T02:50:34.415107+00:00"
+    },
+    "21f8014500f758da61894386a45ede2866c5940745477e65c8f85b3c87fc53e6": {
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "seen_at": "2026-12-17T02:50:34.415114+00:00"
     }
   },
   "repositories": {
@@ -3365,7 +3405,7 @@
     "2fc61fe9ba00131190357f2e13332474b9f700b8189130f54bce448b8b3b8366": {
       "title": "CyC2018/CS-Notes",
       "url": "https://github.com/CyC2018/CS-Notes",
-      "seen_at": "2026-11-30T13:59:46.870533+00:00"
+      "seen_at": "2026-12-17T02:50:34.415123+00:00"
     },
     "d0d840299521ccc01e886269b3f12351a38c5f91db1392a83fb9bc1ddc243a42": {
       "title": "getify/You-Dont-Know-JS",
@@ -3390,7 +3430,7 @@
     "6d2d5b87602bc0c67fb7209ff10f135d07dbd834bf8cd031db966014bcd21136": {
       "title": "torvalds/linux",
       "url": "https://github.com/torvalds/linux",
-      "seen_at": "2026-12-01T23:11:08.566240+00:00"
+      "seen_at": "2026-12-17T02:50:34.415141+00:00"
     },
     "89c0016ca096000258cdfcd18414387e444db75914a64b1090392706b8374daa": {
       "title": "jwasham/coding-interview-university",
@@ -3405,12 +3445,12 @@
     "b2ff2c1289cab67059674d7a6585c2c9eaaae951cc7ba8b093a760c66dcaa8ee": {
       "title": "avelino/awesome-go",
       "url": "https://github.com/avelino/awesome-go",
-      "seen_at": "2026-12-01T23:11:08.566258+00:00"
+      "seen_at": "2026-12-17T02:50:34.415148+00:00"
     },
     "9ef50c8fb0e62ab5cf2b921603d5d858c31f57132d651a9c2ab55e256d446737": {
       "title": "awesome-selfhosted/awesome-selfhosted",
       "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
-      "seen_at": "2026-12-01T04:37:06.491116+00:00"
+      "seen_at": "2026-12-17T02:50:34.415132+00:00"
     },
     "2da286d4e0230ac2893ba69d1059f639663322761e6de862e41c56a646e6da25": {
       "title": "flutter/flutter",
@@ -3453,5 +3493,5 @@
       "seen_at": "2026-12-09T01:56:31.744940+00:00"
     }
   },
-  "last_updated": "2026-12-16T22:39:11.150348+00:00"
+  "last_updated": "2026-12-17T02:50:34.415229+00:00"
 }
