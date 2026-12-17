@@ -3219,6 +3219,46 @@
       "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
       "url": "https://huggingface.co/blog/tokenizers-v1-release",
       "seen_at": "2026-12-17T02:50:34.415114+00:00"
+    },
+    "abd4dc44a5d0ee49728fc7617efc14bf99303a0d9a895fd545b8fad9f1386d6d": {
+      "title": "Our buildings have grown uglier",
+      "url": "https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture",
+      "seen_at": "2026-12-17T09:01:48.935708+00:00"
+    },
+    "8da0a2c925d1e852eedfedf83a97df4afba2e76b49460493f7fc12e46ff9204c": {
+      "title": "Reflections on xkcd's “Internet Friends”",
+      "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+      "seen_at": "2026-12-17T09:01:48.935718+00:00"
+    },
+    "c15a5e33bf07a7d9bd87fc4da581d6458af008f9eac356df16c3ff4216871a3e": {
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "seen_at": "2026-12-17T09:01:48.935721+00:00"
+    },
+    "3b48c37547b596cb8aebfcd21cf48d8cc553da4ea4301e62a50a4a0cf73b1e1e": {
+      "title": "A woman buried in France 23k years ago carried Siberian DNA",
+      "url": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+      "seen_at": "2026-12-17T09:01:48.935724+00:00"
+    },
+    "7fbfe78b4ab79ceb5b32dc2ee071a41a8c71cb66dd4ffda68a28f81f19ddbf64": {
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "seen_at": "2026-12-17T09:01:48.935726+00:00"
+    },
+    "eae2e5f8a61966bbe6cb3756e70338c976cc0078ac5a5ca32b65365afa128e07": {
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "seen_at": "2026-12-17T09:01:48.935729+00:00"
+    },
+    "b0322f4778df8572a95395999a4b5ec2d273d50ee5b2302b8a3cc89cbf625e0e": {
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "seen_at": "2026-12-17T09:01:48.935731+00:00"
+    },
+    "a83e276b86e03943633c2af14ef569cd6c8b8c2cc12483bd0b76d002856fca74": {
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "seen_at": "2026-12-17T09:01:48.935736+00:00"
     }
   },
   "repositories": {
@@ -3425,7 +3465,7 @@
     "d5549494bcee1ca04524fe682cc1923cc841a4d77effbd56a7872cd6f63c4620": {
       "title": "codecrafters-io/build-your-own-x",
       "url": "https://github.com/codecrafters-io/build-your-own-x",
-      "seen_at": "2026-12-01T23:11:08.566247+00:00"
+      "seen_at": "2026-12-17T09:01:48.935740+00:00"
     },
     "6d2d5b87602bc0c67fb7209ff10f135d07dbd834bf8cd031db966014bcd21136": {
       "title": "torvalds/linux",
@@ -3493,5 +3533,5 @@
       "seen_at": "2026-12-09T01:56:31.744940+00:00"
     }
   },
-  "last_updated": "2026-12-17T02:50:34.415229+00:00"
+  "last_updated": "2026-12-17T09:01:48.935789+00:00"
 }
