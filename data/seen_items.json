@@ -3339,6 +3339,46 @@
       "title": "Global post-election report",
       "url": "https://openai.com/index/global-post-election-report",
       "seen_at": "2026-12-17T20:03:26.473097+00:00"
+    },
+    "12dee5560a34cf2c0e9e8872ae458949eb260b4e1c132433bcc28b01ea46750b": {
+      "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
+      "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
+      "seen_at": "2026-12-17T23:35:00.824203+00:00"
+    },
+    "ddd84a515280649b2e06aed690d80ecc9649ebad0a9dfc64341b05b953391184": {
+      "title": "Netflix will stream the World Cup in 2030 and 2034",
+      "url": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
+      "seen_at": "2026-12-17T23:35:00.824227+00:00"
+    },
+    "2a314de7e8671607f3d5be0ae4418ca2e1d033b17d517c15f89d06cdae4e250a": {
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "seen_at": "2026-12-17T23:35:00.824236+00:00"
+    },
+    "f0c7d4c2ebcd6203b071b8772201d1caffde8cbef84e8dbc021c850ef5604f46": {
+      "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+      "url": "https://github.com/FedNazar/KittenRed",
+      "seen_at": "2026-12-17T23:35:00.824243+00:00"
+    },
+    "65a08ffe2499292a876a2bb27302b3c13654cfb2b666fde9079b00d0fc7d2f4e": {
+      "title": "Pangram Bounty Claimed",
+      "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
+      "seen_at": "2026-12-17T23:35:00.824253+00:00"
+    },
+    "5c32c56e01d655ce729c923c1e9966f2bd47eb530fa7b967a57e0e9efe9e20eb": {
+      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+      "url": "https://lukstei.com/dsh-plugins/",
+      "seen_at": "2026-12-17T23:35:00.824259+00:00"
+    },
+    "995fb32450b59999efcb1b63dc72ad74e35037f69a3138ec9a39de93a6c915b1": {
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "seen_at": "2026-12-17T23:35:00.824266+00:00"
+    },
+    "4e8d7ac29fe69b03c9dcc68b0be44b51fb9700b8a8bc000be8e2aa223bf27a5c": {
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "seen_at": "2026-12-17T23:35:00.824280+00:00"
     }
   },
   "repositories": {
@@ -3613,5 +3653,5 @@
       "seen_at": "2026-12-09T01:56:31.744940+00:00"
     }
   },
-  "last_updated": "2026-12-17T20:03:26.473172+00:00"
+  "last_updated": "2026-12-17T23:35:00.824339+00:00"
 }
