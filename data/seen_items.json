@@ -3259,6 +3259,46 @@
       "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
       "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
       "seen_at": "2026-12-17T09:01:48.935736+00:00"
+    },
+    "a12bc9dd0fdde736c93cae2fbfaf1ca07e6d3969a244dc832a120a02319b36c6": {
+      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "seen_at": "2026-12-17T15:45:26.946352+00:00"
+    },
+    "a5e8f55f1cbfff9d691ee1a676981905b85ea173b810a7d1207c2cf5880bf981": {
+      "title": "TikTok fined $2B by EU over harmful impact of its ‘addictive design’",
+      "url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
+      "seen_at": "2026-12-17T15:45:26.946373+00:00"
+    },
+    "a510a3146ad2bf780b51c6589ab82ed5debb963afb52deb54e0e9ead303720fa": {
+      "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "seen_at": "2026-12-17T15:45:26.946378+00:00"
+    },
+    "abbbc944751c2bf4c89a50a1bd8fe103b32111db3656c07f17038a80ce8e288b": {
+      "title": "Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About",
+      "url": "https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/",
+      "seen_at": "2026-12-17T15:45:26.946383+00:00"
+    },
+    "8b79ed75211ab26e2f43586cf4b34b18c582e4935e76100007f85142c5d3229c": {
+      "title": "JavaScript: Designing a Language in 10 Days",
+      "url": "https://www.computer.org/csdl/magazine/co/2012/02/mco2012020007/13rRUy08MzA",
+      "seen_at": "2026-12-17T15:45:26.946386+00:00"
+    },
+    "a9e79e8ade0e86345d99eb7803b195db109bd2bc6d873d25e1fa7caacd4c4258": {
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "seen_at": "2026-12-17T15:45:26.946391+00:00"
+    },
+    "41ca1e71c1d1023b9e2cd0d5cb79fc1e61f924480c79ee382c3e66631c2c636d": {
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "seen_at": "2026-12-17T15:45:26.946395+00:00"
+    },
+    "5efddc4eda891ef0d9d48ba75edd277a4468f9b0757ba173654059e3673b3cd5": {
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "seen_at": "2026-12-17T15:45:26.946399+00:00"
     }
   },
   "repositories": {
@@ -3533,5 +3573,5 @@
       "seen_at": "2026-12-09T01:56:31.744940+00:00"
     }
   },
-  "last_updated": "2026-12-17T09:01:48.935789+00:00"
+  "last_updated": "2026-12-17T15:45:26.946487+00:00"
 }
