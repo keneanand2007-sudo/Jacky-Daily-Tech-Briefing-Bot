@@ -3419,6 +3419,46 @@
       "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
       "url": "https://huggingface.co/blog/phonon-small",
       "seen_at": "2026-12-18T02:42:56.137881+00:00"
+    },
+    "372432e5739f9af51d084b01c325e11286a1a76a73d31f92eb48597fa7f5c432": {
+      "title": "What Should Students of Machine Learning Still Learn?",
+      "url": "https://arxiv.org/abs/2612.28743",
+      "seen_at": "2026-12-18T08:52:41.027789+00:00"
+    },
+    "ed0a6ac00e6e9dfd09a8aa957f07013b4c2bd6d0b20e617d4d27a3d9cee7a4b6": {
+      "title": "Pgvector in Production: What Nobody Tells You",
+      "url": "https://xahidex.com/blog/pgvector-in-production",
+      "seen_at": "2026-12-18T08:52:41.027806+00:00"
+    },
+    "38ecc9cd9f7ba6672a5742e469387aa79e95507bbb350183f38ef1d649368400": {
+      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "seen_at": "2026-12-18T08:52:41.027811+00:00"
+    },
+    "bfb1dfb3f52ab1a91d7fdd0871062fb2734f12de87d09ce0f01850cc1da4fe99": {
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "seen_at": "2026-12-18T08:52:41.027815+00:00"
+    },
+    "19a6b5fb8cba925f38d18a9a28e36694e792c85a71afd90f6338d3177b2b79b2": {
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "seen_at": "2026-12-18T08:52:41.027819+00:00"
+    },
+    "91969b34ea7fca898fd21209413b4bf354d61c6a8b5ea85e97e30c279ac06519": {
+      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+      "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+      "seen_at": "2026-12-18T08:52:41.027822+00:00"
+    },
+    "07658956d3a447949aaa42a85203b590dac7c5815a5bfaf086ad7426a5294f7d": {
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "seen_at": "2026-12-18T08:52:41.027825+00:00"
+    },
+    "753f06bdc4db4339fd31cbc01a838cda9df98bc84a778e5e7dc584691c123a8d": {
+      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+      "seen_at": "2026-12-18T08:52:41.027829+00:00"
     }
   },
   "repositories": {
@@ -3693,5 +3733,5 @@
       "seen_at": "2026-12-09T01:56:31.744940+00:00"
     }
   },
-  "last_updated": "2026-12-18T02:42:56.137956+00:00"
+  "last_updated": "2026-12-18T08:52:41.027904+00:00"
 }
