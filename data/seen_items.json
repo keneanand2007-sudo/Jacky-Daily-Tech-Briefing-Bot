@@ -3539,6 +3539,46 @@
       "title": "How we built Intelligent UI in ChatGPT",
       "url": "https://openai.com/index/how-we-built-intelligent-ui",
       "seen_at": "2026-12-18T20:00:35.233927+00:00"
+    },
+    "a6e5a764e5dc6f4a235d5d4dbebae3e57ecc7f450ebd4b5b9fadad5d27fcd3fe": {
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "seen_at": "2026-12-18T23:35:25.238390+00:00"
+    },
+    "459b9f1e320ff2ad340c5eb62613d860287b268c6538e685abcfbba74da5da74": {
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "seen_at": "2026-12-18T23:35:25.238412+00:00"
+    },
+    "64e711f047d971ae997d7b35b4cf6a691dd691f95c9f8f74052ce8fe8a017fb0": {
+      "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+      "seen_at": "2026-12-18T23:35:25.238418+00:00"
+    },
+    "b38d954d2d6ce4ece2e37eb437f3b133e062f0e5f4e7393214f847f4094733ec": {
+      "title": "Immich v4.0",
+      "url": "https://immich.app/blog/v4.0.0-release",
+      "seen_at": "2026-12-18T23:35:25.238423+00:00"
+    },
+    "b2d1bae88ddc464505f3d0f9cb70c9e561d26617d3da6a23a767393f957d2562": {
+      "title": "GTA VI Now Playable at 30 FPS on Linux",
+      "url": "https://portwatch-vi.xyz/",
+      "seen_at": "2026-12-18T23:35:25.238428+00:00"
+    },
+    "2de08e7d5c983f2c5b31429952aa8f115b919c7268d4a7685ba105bded59aa26": {
+      "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+      "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/",
+      "seen_at": "2026-12-18T23:35:25.238433+00:00"
+    },
+    "88f5bfc0a828ea1a25fbd3dade3d11c31c145a64263a73f382c8a996f73bbf1b": {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "seen_at": "2026-12-18T23:35:25.238437+00:00"
+    },
+    "59a3bc9939b05d6be576fd5ba5ef2c0e1ebd43a8bf11d7e72caa69cf3a495dc2": {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "seen_at": "2026-12-18T23:35:25.238440+00:00"
     }
   },
   "repositories": {
@@ -3813,5 +3853,5 @@
       "seen_at": "2026-12-09T01:56:31.744940+00:00"
     }
   },
-  "last_updated": "2026-12-18T20:00:35.233993+00:00"
+  "last_updated": "2026-12-18T23:35:25.238511+00:00"
 }
