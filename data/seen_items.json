@@ -3459,6 +3459,46 @@
       "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
       "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
       "seen_at": "2026-12-18T08:52:41.027829+00:00"
+    },
+    "92bf8ea1facb9747b4885726f051469fbc06b9b764562e4c05e888feb784edd1": {
+      "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
+      "url": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
+      "seen_at": "2026-12-18T15:34:10.982278+00:00"
+    },
+    "78a985cb4048d1083dc3d03669d2ebe883934dfd3d8bbb9d0d405e69d3ff97d8": {
+      "title": "007 First Light is getting a sequel",
+      "url": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
+      "seen_at": "2026-12-18T15:34:10.982298+00:00"
+    },
+    "57c8acf8cebc0a2f3825d7e84b2e480473a681b4810fa4dc137e82d9937ddf4b": {
+      "title": "Astra 6.3 solves the mystery of blues guitarist Robert Johnson",
+      "url": "https://jessewaites.com/blog/post/robert-johnson",
+      "seen_at": "2026-12-18T15:34:10.982311+00:00"
+    },
+    "7b7d152b61d75f88985a58011eb6948bf35a0d13816807f8101c9f24984ba375": {
+      "title": "The Future of Libjpeg-Turbo",
+      "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+      "seen_at": "2026-12-18T15:34:10.982317+00:00"
+    },
+    "ace30183eba7961e485fb888c3988502bf3c1a6e681bde9120d5ea6adf902da9": {
+      "title": "Contabo got pwned. How bad is it? They'd like to know too",
+      "url": "https://chalmovsky.com/posts/contabo",
+      "seen_at": "2026-12-18T15:34:10.982322+00:00"
+    },
+    "69748ed582278ac19b50f77da7481342db8340b5dcbeb1b8a9289c3c9e085552": {
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "seen_at": "2026-12-18T15:34:10.982328+00:00"
+    },
+    "062ab09e0119b326dbd6b47a0a2cfe800aa96f0d55912f45376c9dc2a8543813": {
+      "title": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "seen_at": "2026-12-18T15:34:10.982333+00:00"
+    },
+    "be7dd943d58146611d41c5ec13034d24e628432e1a6fc6d8c5c54dccf60a589b": {
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "seen_at": "2026-12-18T15:34:10.982338+00:00"
     }
   },
   "repositories": {
@@ -3705,12 +3745,12 @@
     "fb5369f8f9a11b67b5eb05db4ba8e6c8ebbe506af19025f711a8703b2171bebd": {
       "title": "github/gitignore",
       "url": "https://github.com/github/gitignore",
-      "seen_at": "2026-12-04T10:00:21.202739+00:00"
+      "seen_at": "2026-12-18T15:34:10.982344+00:00"
     },
     "a648fdb3820c13bbba55a520ffc768115566b6e35c70aa34e1c12662873cb3c2": {
       "title": "ossu/computer-science",
       "url": "https://github.com/ossu/computer-science",
-      "seen_at": "2026-12-04T10:00:21.202756+00:00"
+      "seen_at": "2026-12-18T15:34:10.982351+00:00"
     },
     "7b4c4cdfec837e96d479989858e22394c2d78a546f3e36a1a15314ca8cc5c48b": {
       "title": "farion1231/cc-switch",
@@ -3733,5 +3773,5 @@
       "seen_at": "2026-12-09T01:56:31.744940+00:00"
     }
   },
-  "last_updated": "2026-12-18T08:52:41.027904+00:00"
+  "last_updated": "2026-12-18T15:34:10.982428+00:00"
 }
