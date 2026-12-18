@@ -3499,6 +3499,46 @@
       "title": "How teams across MIXI build software with Codex",
       "url": "https://openai.com/business/customer-stories/mixi-codex",
       "seen_at": "2026-12-18T15:34:10.982338+00:00"
+    },
+    "c42093e44f560e9b4cb91690c55f672ed704a5ba75ec62d46cd506e739c45d70": {
+      "title": "Mathematical proof discovery with Gemini",
+      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+      "seen_at": "2026-12-18T20:00:35.233875+00:00"
+    },
+    "badbccc828437647c40015b097eb778fb9bf6c77c7372b65ddcfd1f6559439fc": {
+      "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+      "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
+      "seen_at": "2026-12-18T20:00:35.233893+00:00"
+    },
+    "ceba70b54a5c91a000b13cde2b50827e5e6748e6e76a54739e3b214ee6746c25": {
+      "title": "Personal data of 600k Belgians stolen in cyberattack on tax authority",
+      "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien/",
+      "seen_at": "2026-12-18T20:00:35.233898+00:00"
+    },
+    "dcd3a2af1c52b163dcda95922fc7d953cf65b9a19f24f0e896fdf3bf06e1537a": {
+      "title": "Introducing GLM 5.4 on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+      "seen_at": "2026-12-18T20:00:35.233906+00:00"
+    },
+    "667e456de529f2908b55cf75ab4af5146b3f696e6c2170b5dc2a18c99168bb5e": {
+      "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
+      "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+      "seen_at": "2026-12-18T20:00:35.233912+00:00"
+    },
+    "7d0d14a724acd389a708e68bd4e4668f29307f36afffcf0235fb1dcf65cc6e8e": {
+      "title": "M 7.1 – East of Hokkaido, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+      "seen_at": "2026-12-18T20:00:35.233917+00:00"
+    },
+    "8581291c60b6bb2032210a16801212ece803a41ccf248466468dacc6fe34d76a": {
+      "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+      "seen_at": "2026-12-18T20:00:35.233922+00:00"
+    },
+    "88243b2551bd3a7bd598ae39367eb34c85d84f73edfe6f007b0c220e0c760908": {
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "seen_at": "2026-12-18T20:00:35.233927+00:00"
     }
   },
   "repositories": {
@@ -3773,5 +3813,5 @@
       "seen_at": "2026-12-09T01:56:31.744940+00:00"
     }
   },
-  "last_updated": "2026-12-18T15:34:10.982428+00:00"
+  "last_updated": "2026-12-18T20:00:35.233993+00:00"
 }
