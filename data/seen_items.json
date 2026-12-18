@@ -3379,6 +3379,46 @@
       "title": "How Meesho lets AI clear low-risk pull requests",
       "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
       "seen_at": "2026-12-17T23:35:00.824280+00:00"
+    },
+    "9f85da13e9371d8e1530c39da6fd764b10c9358ad47bfdc58e48654ee8572683": {
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "seen_at": "2026-12-18T02:42:56.137819+00:00"
+    },
+    "7746de6878ba81a6a938a06eb840b603efde981fa820aa31aa1ba615321c772b": {
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "seen_at": "2026-12-18T02:42:56.137840+00:00"
+    },
+    "0e7dd37f918d17f5c7aa68f94d07ace5fa1d6b3acd65e850b12ae9e8e7a0df74": {
+      "title": "Mathocalypse Tracker",
+      "url": "https://defensesindepth.bio/mathocalypse-tracker/",
+      "seen_at": "2026-12-18T02:42:56.137845+00:00"
+    },
+    "a022d5edfb27bdc87b97e21854f8dbc2ca99cb7a8ac5bdf3d3428b2887af855b": {
+      "title": "Π1: Expanding the Horizon of Physical Autonomy",
+      "url": "https://www.pi.website/blog/pi1",
+      "seen_at": "2026-12-18T02:42:56.137848+00:00"
+    },
+    "fc38b2b5154ed7e0657fb04b72cca2e3c5f402812b88b1e2dc3f1217289ff379": {
+      "title": "Running Out of Inmates? Cohort Nonreplacement and the End of Mass Incarceration",
+      "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-criminol-022222-034050",
+      "seen_at": "2026-12-18T02:42:56.137851+00:00"
+    },
+    "297804c941d40c1c012f72d70b2a5da4ea9afbf66e2acce5afbdc0f93fcf8ee8": {
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "seen_at": "2026-12-18T02:42:56.137854+00:00"
+    },
+    "1e8315f87ebad291c6264fd015e0004a0a92eaa0295ec3b476650b720b7c6ace": {
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "seen_at": "2026-12-18T02:42:56.137858+00:00"
+    },
+    "b8d15c129b8995d54fb4d67d6bb7cdfff1b0c7ade9a8f12ab2e146aa4abe9cfa": {
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "seen_at": "2026-12-18T02:42:56.137881+00:00"
     }
   },
   "repositories": {
@@ -3653,5 +3693,5 @@
       "seen_at": "2026-12-09T01:56:31.744940+00:00"
     }
   },
-  "last_updated": "2026-12-17T23:35:00.824339+00:00"
+  "last_updated": "2026-12-18T02:42:56.137956+00:00"
 }
