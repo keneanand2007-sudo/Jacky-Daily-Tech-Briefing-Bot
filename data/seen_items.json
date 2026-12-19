@@ -3619,6 +3619,46 @@
       "title": "Market beyond your means",
       "url": "https://openai.com/index/market-beyond-your-means",
       "seen_at": "2026-12-19T02:39:02.334743+00:00"
+    },
+    "44ba175f85a7faac0c833d39d2bec95f7c50800c18bbaec0bdb73368b6a7c8b1": {
+      "title": "Discord: Enabling Project Phoenix",
+      "url": "http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/",
+      "seen_at": "2026-12-19T08:37:41.949521+00:00"
+    },
+    "366e647eb4ad9d878e2117e85b663130a98de33c8488b3ce8bf99344ef8da8db": {
+      "title": "42% of websites that accepted \"Reject all\" still loaded trackers",
+      "url": "https://opendingo.com/research/2026-11-popular-websites",
+      "seen_at": "2026-12-19T08:37:41.949538+00:00"
+    },
+    "25ca8cc582b9536fcce21cad6766204f1a13f6fd4290b51d4fefd8fcfbc65b17": {
+      "title": "Gitlab.com now supports post-quantum SSH keys",
+      "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+      "seen_at": "2026-12-19T08:37:41.949543+00:00"
+    },
+    "25becf849cd36dac2557a0b8ff9b0e34bdb84e4db96f928d2eb5c09442280b01": {
+      "title": "Cybersecurity leaders are not alright",
+      "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+      "seen_at": "2026-12-19T08:37:41.949546+00:00"
+    },
+    "d28fc1877bc1c49fc87a1a3710cd30fb0fb1479f3105b57e1d85cc865799d6b2": {
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "seen_at": "2026-12-19T08:37:41.949549+00:00"
+    },
+    "30bc467cf00aa22895aa281c0ff961cff00c559abb4cd26957464d22fe0b9183": {
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "seen_at": "2026-12-19T08:37:41.949552+00:00"
+    },
+    "cf43bdf1328935a67eb62f09b147a6ee4728b5f278a5c60ee30c6406fa3d5850": {
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "seen_at": "2026-12-19T08:37:41.949555+00:00"
+    },
+    "5410625b4f9dcddccce55f13986ae0f550c7b16b6aab3a93828994a8c4636573": {
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "seen_at": "2026-12-19T08:37:41.949558+00:00"
     }
   },
   "repositories": {
@@ -3898,5 +3938,5 @@
       "seen_at": "2026-12-19T02:39:02.334746+00:00"
     }
   },
-  "last_updated": "2026-12-19T02:39:02.334809+00:00"
+  "last_updated": "2026-12-19T08:37:41.949616+00:00"
 }
