@@ -3579,6 +3579,46 @@
       "title": "Introducing GPT-Live-1.2 with full-duplex video",
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
       "seen_at": "2026-12-18T23:35:25.238440+00:00"
+    },
+    "d6aa18c5f02ff355fee80d7ced14b5579d5b3ec1c3d093a06dc3f05f060300a2": {
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "seen_at": "2026-12-19T02:39:02.334702+00:00"
+    },
+    "69815555705a7e74ede445a1eea15628972b34a1e332e8c5ef304284561aa846": {
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "seen_at": "2026-12-19T02:39:02.334722+00:00"
+    },
+    "56acda677a15eae6e85ac873a27a561abf8c6c38cc9f135573526a68396ca199": {
+      "title": "Muse Video 2",
+      "url": "https://dev.meta.ai/models/muse-video",
+      "seen_at": "2026-12-19T02:39:02.334727+00:00"
+    },
+    "3dc5165d151c1d7d15c8a45b0bdedb85f6563409a81626e04d80ccb32e1ae8b0": {
+      "title": "What Colossal didn’t say about its dire wolves",
+      "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+      "seen_at": "2026-12-19T02:39:02.334731+00:00"
+    },
+    "1169268bea83ed9d7ca3a0cedb489dda7dc6e5bf1e9fbaabb47d4d0d9c30fc35": {
+      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+      "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+      "seen_at": "2026-12-19T02:39:02.334734+00:00"
+    },
+    "5bd559d3620895a8d14f1b8d6d49da251f77dd161633872d0d346daa4bad5349": {
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "seen_at": "2026-12-19T02:39:02.334737+00:00"
+    },
+    "cafa28babd98a68fd2cb6f83841fc1d7e16563efa689b10a0551cb830f073b84": {
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "seen_at": "2026-12-19T02:39:02.334740+00:00"
+    },
+    "d83a856607b58afde171dc2794f487a0af217e3f32f1498bbb5796650755a056": {
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "seen_at": "2026-12-19T02:39:02.334743+00:00"
     }
   },
   "repositories": {
@@ -3851,7 +3891,12 @@
       "title": "Graphify-Labs/graphify",
       "url": "https://github.com/Graphify-Labs/graphify",
       "seen_at": "2026-12-09T01:56:31.744940+00:00"
+    },
+    "6896ce2c432f09ae95a39c6799c043f816e173faa6e59fed6c8648484cd48ea7": {
+      "title": "Genymobile/scrcpy",
+      "url": "https://github.com/Genymobile/scrcpy",
+      "seen_at": "2026-12-19T02:39:02.334746+00:00"
     }
   },
-  "last_updated": "2026-12-18T23:35:25.238511+00:00"
+  "last_updated": "2026-12-19T02:39:02.334809+00:00"
 }
