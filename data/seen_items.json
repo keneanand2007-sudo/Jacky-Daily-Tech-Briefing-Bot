@@ -3659,6 +3659,31 @@
       "title": "At CodeRabbit, a designer turns ideas into software with Codex",
       "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
       "seen_at": "2026-12-19T08:37:41.949558+00:00"
+    },
+    "b17f2fbfd07a386d2c3c70bda298d950ff48127a6972d0a99465aa605e3ae227": {
+      "title": "Of course AI can’t make GTA VI",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "seen_at": "2026-12-19T14:39:47.055840+00:00"
+    },
+    "d33c5a1448ac877035e59f093dc7df3655df09c5aedcdc4e2394ac5c08156a97": {
+      "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+      "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+      "seen_at": "2026-12-19T14:39:47.055861+00:00"
+    },
+    "a99c6c9ba564fe3753f9eacf358a98a8bf19f81fa96697d6da4bd8bae2394a66": {
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "seen_at": "2026-12-19T14:39:47.055870+00:00"
+    },
+    "2af6da72d3be3e6f703eafdefa864657639014b17b332c00cb79fdfdf50d566b": {
+      "title": "The Wastefulness of Tech",
+      "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+      "seen_at": "2026-12-19T14:39:47.055877+00:00"
+    },
+    "0b38a26d7b37e14952d303adb5bc85cef5f47437645dee0e1f8439d8d86a8f70": {
+      "title": "Pwning the Wii: Contentbomb",
+      "url": "https://layle.me/posts/contentbomb/",
+      "seen_at": "2026-12-19T14:39:47.055892+00:00"
     }
   },
   "repositories": {
@@ -3938,5 +3963,5 @@
       "seen_at": "2026-12-19T02:39:02.334746+00:00"
     }
   },
-  "last_updated": "2026-12-19T08:37:41.949616+00:00"
+  "last_updated": "2026-12-19T14:39:47.055966+00:00"
 }
