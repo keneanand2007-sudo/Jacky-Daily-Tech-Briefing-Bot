@@ -3859,6 +3859,31 @@
       "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
       "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
       "seen_at": "2026-12-20T19:56:51.321822+00:00"
+    },
+    "3c8ab643b440952f2cf5b969e9264d544bf00323aa432124bc04b809ece4612c": {
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "seen_at": "2026-12-20T23:18:06.485068+00:00"
+    },
+    "4792c1bb8f4a321ab4a2cad7ca5c055bc737908533a2d8e50634e182a371ca25": {
+      "title": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "seen_at": "2026-12-20T23:18:06.485085+00:00"
+    },
+    "fd1789a5e0e03cfe4c32c108637878e25bfd2b3d04dc58a55c79a5cf7eae7097": {
+      "title": "An Unneccessary Number of Alphas",
+      "url": "https://thejpster.org.uk/blog/blog-2026-12-16/",
+      "seen_at": "2026-12-20T23:18:06.485090+00:00"
+    },
+    "54467dc8d47f5aff220370e37d3cb48942b9244482733101b83eb5465d157558": {
+      "title": "Iskierka – programming language for synthetic data generation",
+      "url": "https://github.com/wojfil/iskierka",
+      "seen_at": "2026-12-20T23:18:06.485094+00:00"
+    },
+    "cfe41e9e26c3a7774de3b25488f159f6e5569c23a3ea6922043e77ecdbc80c13": {
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "seen_at": "2026-12-20T23:18:06.485103+00:00"
     }
   },
   "repositories": {
@@ -4138,5 +4163,5 @@
       "seen_at": "2026-12-19T02:39:02.334746+00:00"
     }
   },
-  "last_updated": "2026-12-20T19:56:51.321897+00:00"
+  "last_updated": "2026-12-20T23:18:06.485173+00:00"
 }
