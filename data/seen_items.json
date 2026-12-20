@@ -3759,6 +3759,31 @@
       "title": "The best gadgets to make traveling easier this holiday season",
       "url": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
       "seen_at": "2026-12-20T00:13:31.087552+00:00"
+    },
+    "11b9e5682384cefcffa97ffc2b50e28874d26a01da0832b127e2dd73c9db7b55": {
+      "title": "AMD's Venice SoC: Navigating the Data Canals",
+      "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+      "seen_at": "2026-12-20T05:14:43.411089+00:00"
+    },
+    "645af50809bccd5c030fb011e32fddfcccc2e0df0091badc040d3b935a19c2c5": {
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "seen_at": "2026-12-20T05:14:43.411107+00:00"
+    },
+    "0c866cbd2d1d9d5a8596a39d84ebdff35503e996ce27bc8bf13df382e989170a": {
+      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "url": "https://github.com/gianklug/esp-dect",
+      "seen_at": "2026-12-20T05:14:43.411111+00:00"
+    },
+    "6646cf908f01007540e2e2ac8df98f4e67c43a452f9cb62da15bd1c672e453f6": {
+      "title": "The Verge’s 2026 holiday gift guide for kids",
+      "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+      "seen_at": "2026-12-20T05:14:43.411114+00:00"
+    },
+    "a077186f78fc98deaefc17c8a767bfc685f6a4e9fbd8ff60dfaebfe57d168db7": {
+      "title": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "seen_at": "2026-12-20T05:14:43.411117+00:00"
     }
   },
   "repositories": {
@@ -4025,7 +4050,7 @@
     "89dc44e4b1b40faca7a71c21bf13128d882d7c4b595884f7bba179466a9a1d14": {
       "title": "stablyai/orca",
       "url": "https://github.com/stablyai/orca",
-      "seen_at": "2026-12-06T00:30:52.300959+00:00"
+      "seen_at": "2026-12-20T05:14:43.411120+00:00"
     },
     "6d32f94b62b2e7d2c679cc850215f054838b898105e63bfdc9182b8ec24d4e4b": {
       "title": "Graphify-Labs/graphify",
@@ -4038,5 +4063,5 @@
       "seen_at": "2026-12-19T02:39:02.334746+00:00"
     }
   },
-  "last_updated": "2026-12-20T00:13:31.087628+00:00"
+  "last_updated": "2026-12-20T05:14:43.411196+00:00"
 }
