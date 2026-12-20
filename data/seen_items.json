@@ -3784,6 +3784,31 @@
       "title": "The year AI got better, and the backlash got worse",
       "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
       "seen_at": "2026-12-20T05:14:43.411117+00:00"
+    },
+    "1585b10455151f62ff0f75fc6f4ed726c82b5ab407150bb6075d152f5fb4176f": {
+      "title": "Google confirms sign-in requirement for extensive search results",
+      "url": "https://www.androidauthority.com/google-search-account-comment-3747661/",
+      "seen_at": "2026-12-20T10:55:42.128137+00:00"
+    },
+    "e0ff94536337fb411f28ee199caac264d53d1e4e2e9c374c8b84ef386b8fd5bc": {
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "url": "https://news.ycombinator.com/item?id=50975131",
+      "seen_at": "2026-12-20T10:55:42.128156+00:00"
+    },
+    "49611ffbc69116670410c0dbeab53d51150cffa34d4315438b0d16498aabd29d": {
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "seen_at": "2026-12-20T10:55:42.128160+00:00"
+    },
+    "b90502634573b200514b604eefea7f9e0642f9b0a0da284044893614d61c8eb8": {
+      "title": "Our favorite Installer things of 2026",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "seen_at": "2026-12-20T10:55:42.128163+00:00"
+    },
+    "d8616a9e6f8ca6203f6d8157050065645e4d2229f6ef7e13060f78044ab44554": {
+      "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+      "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+      "seen_at": "2026-12-20T10:55:42.128166+00:00"
     }
   },
   "repositories": {
@@ -4063,5 +4088,5 @@
       "seen_at": "2026-12-19T02:39:02.334746+00:00"
     }
   },
-  "last_updated": "2026-12-20T05:14:43.411196+00:00"
+  "last_updated": "2026-12-20T10:55:42.128241+00:00"
 }
