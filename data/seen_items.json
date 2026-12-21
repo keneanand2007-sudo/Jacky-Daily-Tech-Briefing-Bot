@@ -3884,6 +3884,31 @@
       "title": "I got a live feed of everyone's Gemini chat titles",
       "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
       "seen_at": "2026-12-20T23:18:06.485103+00:00"
+    },
+    "07e44abd1b4fe77c222568d8a407c219860492bc2655d034be496d3de1b4cdc6": {
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "seen_at": "2026-12-21T02:22:44.470059+00:00"
+    },
+    "b766dab568d87064824817324589df5ffc846de272fa38f2b167e3b5957e2541": {
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "seen_at": "2026-12-21T02:22:44.470080+00:00"
+    },
+    "cc6ba3c13bfe226c647779b7dc41d59cd82821554479e3f91fb8a2a5742e8cd7": {
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "seen_at": "2026-12-21T02:22:44.470086+00:00"
+    },
+    "1502e7ab6d6947452fcf6f477cc1d8d6979b33349304b3332b0836f2a3129b93": {
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "seen_at": "2026-12-21T02:22:44.470091+00:00"
+    },
+    "c4a09bbe00e8fdeefeb1eb6040edcc9d3238445f87202039f6a12d3e54ec5408": {
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "seen_at": "2026-12-21T02:22:44.470095+00:00"
     }
   },
   "repositories": {
@@ -4163,5 +4188,5 @@
       "seen_at": "2026-12-19T02:39:02.334746+00:00"
     }
   },
-  "last_updated": "2026-12-20T23:18:06.485173+00:00"
+  "last_updated": "2026-12-21T02:22:44.470194+00:00"
 }
