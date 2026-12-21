@@ -3934,6 +3934,46 @@
       "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
       "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
       "seen_at": "2026-12-21T09:22:54.092566+00:00"
+    },
+    "5dd253c9fad53f4156b3fb5992bcd4a65ecf2622313f2641194a7072c9a581c5": {
+      "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+      "seen_at": "2026-12-21T19:18:29.811917+00:00"
+    },
+    "a64b981f74fa1d8fc767c5e97f49d96534626fe2f0e3811464b7e3ce14bba806": {
+      "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
+      "url": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/",
+      "seen_at": "2026-12-21T19:18:29.811942+00:00"
+    },
+    "48563e6cfd429872f555266095b8821e14f4a9989fa22042fddf1522349346d0": {
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "seen_at": "2026-12-21T19:18:29.811953+00:00"
+    },
+    "a6604a8e376976c0be4388e0690898862ec2085af531e1f2c9014b4dbdf870da": {
+      "title": "Cyber security LLM training and long-context inference at TrendAI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/",
+      "seen_at": "2026-12-21T19:18:29.811962+00:00"
+    },
+    "d750636f42c297e10119e297d443830907578f43ed7d787685ae02aabec3af1f": {
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "seen_at": "2026-12-21T19:18:29.811970+00:00"
+    },
+    "67626c11204e8ab4f9dea6b14845afa606a4e6a87b259e3358b0e833a76e48a5": {
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "seen_at": "2026-12-21T19:18:29.811976+00:00"
+    },
+    "52890464b930b8e67fe19c59a1fa2cc44da6553cc815283b74f3861ec4517c8c": {
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "seen_at": "2026-12-21T19:18:29.811984+00:00"
+    },
+    "9935b53850acd7226995d22619fd9ce2acbb4a5531c178cd8544a5366a4230f1": {
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "seen_at": "2026-12-21T19:18:29.811992+00:00"
     }
   },
   "repositories": {
@@ -4213,5 +4253,5 @@
       "seen_at": "2026-12-19T02:39:02.334746+00:00"
     }
   },
-  "last_updated": "2026-12-21T09:22:54.092641+00:00"
+  "last_updated": "2026-12-21T19:18:29.812066+00:00"
 }
