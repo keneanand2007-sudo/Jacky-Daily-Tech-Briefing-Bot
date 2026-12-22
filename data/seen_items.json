@@ -3974,6 +3974,46 @@
       "title": "Introducing OpenAI Voyager",
       "url": "https://openai.com/index/voyager",
       "seen_at": "2026-12-21T19:18:29.811992+00:00"
+    },
+    "c4be88a329f7690ab5c3b1b0ccd6c9a3c7e9ddbe721093c0527861d10369d733": {
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "seen_at": "2026-12-22T01:40:24.025030+00:00"
+    },
+    "4c1c715b4d630bf66b26edf78a75da7db1347cee6e628b67299f0d5cb8a4f234": {
+      "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+      "url": "https://twitter.com/littmath/status/2135122318204526837",
+      "seen_at": "2026-12-22T01:40:24.025051+00:00"
+    },
+    "e64e90ec67fe8191ed3224e151bf12e0b1f35eb998fe2f56be48dfdedf6cc320": {
+      "title": "Apple Container",
+      "url": "https://github.com/apple/container",
+      "seen_at": "2026-12-22T01:40:24.025057+00:00"
+    },
+    "aa140ca0ac26bc4af93f69b1dc40887ed428bac4eb06d46b680e6104c5c0e20e": {
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "seen_at": "2026-12-22T01:40:24.025063+00:00"
+    },
+    "8e9a121d2cb8f843fad9344e22cbdb041bffd8a49f85632f202474b6377b7f28": {
+      "title": "Congress approves warrantless surveillance — but swears change is coming",
+      "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+      "seen_at": "2026-12-22T01:40:24.025068+00:00"
+    },
+    "446ffdd3202a17c57ae8693bda3e6d6d9657f7ed4f613fc3541b1dcf54cee1b3": {
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "seen_at": "2026-12-22T01:40:24.025073+00:00"
+    },
+    "7686e777aa8296aa1571d7e93b061b4f5ec97fd32b95b687915d7522fbb78ff2": {
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "seen_at": "2026-12-22T01:40:24.025077+00:00"
+    },
+    "7bcfd617ed679f324479c874c8106c8fb58a3e78411c4a1ce2c7e5aeac096ccf": {
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "seen_at": "2026-12-22T01:40:24.025082+00:00"
     }
   },
   "repositories": {
@@ -4253,5 +4293,5 @@
       "seen_at": "2026-12-19T02:39:02.334746+00:00"
     }
   },
-  "last_updated": "2026-12-21T19:18:29.812066+00:00"
+  "last_updated": "2026-12-22T01:40:24.025156+00:00"
 }
