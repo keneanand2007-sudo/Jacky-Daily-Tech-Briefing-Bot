@@ -4044,6 +4044,41 @@
       "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
       "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
       "seen_at": "2026-12-22T07:59:17.970033+00:00"
+    },
+    "83f1cdf14155f95e98bcea7215fe9c2686677f6c0004419ad67a3dd26a50f8fb": {
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "seen_at": "2026-12-22T15:46:26.770425+00:00"
+    },
+    "fe5b08f752c018d44dd3f5bfe6dc8cdfdc1178b10ed7b01dad2a7ac47c078695": {
+      "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
+      "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+      "seen_at": "2026-12-22T15:46:26.770443+00:00"
+    },
+    "ba9cbd0d1dabc4cfcc980f76e97bdba8c9e6abd76d48b3d2cf60f70c46047020": {
+      "title": "FTC sues Roblox for allegedly misleading parents about child safety",
+      "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+      "seen_at": "2026-12-22T15:46:26.770448+00:00"
+    },
+    "9977487bdcb96acaa1bbcfd17be364861a1ddb20f6ba208924899a7807efab69": {
+      "title": "Endometriosis: A Cancer-Like Phenomenon",
+      "url": "https://www.intechopen.com/chapters/1241764",
+      "seen_at": "2026-12-22T15:46:26.770451+00:00"
+    },
+    "f374f4b3cc7ab3856f35f7c55ac0d05a7d84a1a9de55f562188323ccef2c8d1d": {
+      "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
+      "url": "https://apollo.rokas.dev/",
+      "seen_at": "2026-12-22T15:46:26.770454+00:00"
+    },
+    "3df0162a4f68cdb9525d10c6f44e0cb78eb187f9bb46e9d008f0861d39c41842": {
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "seen_at": "2026-12-22T15:46:26.770457+00:00"
+    },
+    "f0d10c2831494cc6f6aca0519122e5f3c7f2b5e8c8aa8a4f5951100695989330": {
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "seen_at": "2026-12-22T15:46:26.770460+00:00"
     }
   },
   "repositories": {
@@ -4323,5 +4358,5 @@
       "seen_at": "2026-12-19T02:39:02.334746+00:00"
     }
   },
-  "last_updated": "2026-12-22T07:59:17.970123+00:00"
+  "last_updated": "2026-12-22T15:46:26.770520+00:00"
 }
