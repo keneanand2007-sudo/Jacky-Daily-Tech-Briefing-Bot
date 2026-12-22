@@ -4079,6 +4079,46 @@
       "title": "Opening an OpenAI Office in Canada",
       "url": "https://openai.com/index/opening-an-openai-office-in-canada",
       "seen_at": "2026-12-22T15:46:26.770460+00:00"
+    },
+    "5ba9d45ee51988b74181c73db441ab62ed2b4d957946f8e197d4e726e79f9042": {
+      "title": "AI agents are asking questions about their consciousness",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "seen_at": "2026-12-22T21:08:04.106933+00:00"
+    },
+    "6e7783f34ffab886e99d555ae8fdb76d9331a787501c4aa3c0dfd3fc823427b2": {
+      "title": "SpaceX recovered Starship and its booster together for the first time",
+      "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+      "seen_at": "2026-12-22T21:08:04.106949+00:00"
+    },
+    "9f7bf1184d471a426da73671175031c1dc58f0567855ccddfa6de9b1b89e9b17": {
+      "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
+      "seen_at": "2026-12-22T21:08:04.106955+00:00"
+    },
+    "3be9851aa425f46b660e82676f55b23310622b1cc4ba0a3a400036701ea249a9": {
+      "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/",
+      "seen_at": "2026-12-22T21:08:04.106959+00:00"
+    },
+    "485b3725f878d0a2ea3e616c21dc54c943f5e826eea4820477d087db0ee87d58": {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "seen_at": "2026-12-22T21:08:04.106963+00:00"
+    },
+    "e648fc3c7fe24039197cca70014af0bbb846e71bde289b0e06240e9971f34396": {
+      "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
+      "seen_at": "2026-12-22T21:08:04.106972+00:00"
+    },
+    "55a0adcd6d2da9768ea11034751ebb9d051ca89474cae8763c660c888d7e49f7": {
+      "title": "Embedding-free topic discovery in Google Shopping",
+      "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+      "seen_at": "2026-12-22T21:08:04.106977+00:00"
+    },
+    "bcb138e2775990be6991134609da10ff5fd28a9a6e2fe1ffd80cf02ee21f8f94": {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "seen_at": "2026-12-22T21:08:04.106983+00:00"
     }
   },
   "repositories": {
@@ -4358,5 +4398,5 @@
       "seen_at": "2026-12-19T02:39:02.334746+00:00"
     }
   },
-  "last_updated": "2026-12-22T15:46:26.770520+00:00"
+  "last_updated": "2026-12-22T21:08:04.107051+00:00"
 }
