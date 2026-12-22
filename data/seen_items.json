@@ -4014,6 +4014,36 @@
       "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "seen_at": "2026-12-22T01:40:24.025082+00:00"
+    },
+    "d883ed7472ca991e487aae562a02a0af93eeaad79b77a249c3d07c09a903ad2b": {
+      "title": "I'm canceling my Anthropic Max subscription",
+      "url": "https://news.ycombinator.com/item?id=51002983",
+      "seen_at": "2026-12-22T07:59:17.969988+00:00"
+    },
+    "7b8f6bed15377215c3c75756683162c8373e27a4a0db9ff3220532a5dbf70524": {
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "seen_at": "2026-12-22T07:59:17.970007+00:00"
+    },
+    "c29f4b23a5aef2642461a5f57f6db9a560558273d93925681a2cc61ef10d57ea": {
+      "title": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "seen_at": "2026-12-22T07:59:17.970015+00:00"
+    },
+    "d6a857fefe9d04c76ddcd1bcb49d0204bbffcbeeb417ae434521f75913b6a0a5": {
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "seen_at": "2026-12-22T07:59:17.970021+00:00"
+    },
+    "1d698408f801d81eea217f999546bab3a974b892334eea98f76b41e466151e49": {
+      "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+      "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
+      "seen_at": "2026-12-22T07:59:17.970028+00:00"
+    },
+    "8d12fe1fc95325c9ac779a82c7bd648a4ca2ab4ace7dea8f1c24b7b5dba52770": {
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "seen_at": "2026-12-22T07:59:17.970033+00:00"
     }
   },
   "repositories": {
@@ -4270,7 +4300,7 @@
     "7b4c4cdfec837e96d479989858e22394c2d78a546f3e36a1a15314ca8cc5c48b": {
       "title": "farion1231/cc-switch",
       "url": "https://github.com/farion1231/cc-switch",
-      "seen_at": "2026-12-08T04:54:06.457151+00:00"
+      "seen_at": "2026-12-22T07:59:17.970038+00:00"
     },
     "626fe46cd43b78d6c8fc23d275a90c3ab04afb2719e533597e11a2fbbd2730c7": {
       "title": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -4293,5 +4323,5 @@
       "seen_at": "2026-12-19T02:39:02.334746+00:00"
     }
   },
-  "last_updated": "2026-12-22T01:40:24.025156+00:00"
+  "last_updated": "2026-12-22T07:59:17.970123+00:00"
 }
