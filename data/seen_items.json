@@ -4194,6 +4194,41 @@
       "title": "Friend’s AI pendant is now $999 per month",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
       "seen_at": "2026-12-23T15:06:43.142115+00:00"
+    },
+    "84126dd3ddb2595a272cc8b5063180a3fd527aec0e23af4571306e52953d0a30": {
+      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes",
+      "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+      "seen_at": "2026-12-23T20:38:57.514107+00:00"
+    },
+    "af2e248fe0dadfbff2cdc823cbce5f81e9cde1b84ab35dcf63fab62d22e1441d": {
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "seen_at": "2026-12-23T20:38:57.514127+00:00"
+    },
+    "9c2a573a316959e0588a4b9e041c49658d57ccd4dd35a1b96a2f1d1925f6447a": {
+      "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
+      "url": "https://gpumart.com/listings",
+      "seen_at": "2026-12-23T20:38:57.514131+00:00"
+    },
+    "b7ce40b51f2cb612504e5628c79153b5c68d072017685b316ccac63f146ce9b5": {
+      "title": "Tesla delivers its first Cybercab to a private customer",
+      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+      "seen_at": "2026-12-23T20:38:57.514137+00:00"
+    },
+    "0b064ee74d93b6c6daa4537c402394a6ef2fb2103801debb67e6b5f4ae14fd16": {
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "seen_at": "2026-12-23T20:38:57.514141+00:00"
+    },
+    "7d56e53af66c6f03faf0010e6953a8360cb5dbf63f22a2d5a1fae8e415ad63d1": {
+      "title": "Transforming raw NMR spectra into precise molecular structures",
+      "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+      "seen_at": "2026-12-23T20:38:57.514146+00:00"
+    },
+    "7c825765ca7384c2b9af201f68bd5efbdd9876541cc1cb4a1dab276e2f15b384": {
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "seen_at": "2026-12-23T20:38:57.514150+00:00"
     }
   },
   "repositories": {
@@ -4473,5 +4508,5 @@
       "seen_at": "2026-12-19T02:39:02.334746+00:00"
     }
   },
-  "last_updated": "2026-12-23T15:06:43.142188+00:00"
+  "last_updated": "2026-12-23T20:38:57.514227+00:00"
 }
