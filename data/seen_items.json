@@ -4144,6 +4144,31 @@
       "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
       "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
       "seen_at": "2026-12-23T01:19:39.954522+00:00"
+    },
+    "461a02f173496a88ffec519f399b45c9cb8ab6c0465cc1f3db4ba62c8112dc30": {
+      "title": "METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "seen_at": "2026-12-23T07:26:41.900608+00:00"
+    },
+    "21d333eb888d9659c13ef4268012f5bc284d8cc601c4abb0d95ea354220e384e": {
+      "title": "Happy Birthday, London Underground",
+      "url": "https://plus.maths.org/happy-birthday-london-underground",
+      "seen_at": "2026-12-23T07:26:41.900631+00:00"
+    },
+    "de3b54a87d6535d50721f8c136b732065ed477ed154097b06ded37ceb06f7859": {
+      "title": "A simple trick to fix the data center debate",
+      "url": "https://andymasley.com/writing/a-simple-trick-to-fix-the-data-center/",
+      "seen_at": "2026-12-23T07:26:41.900636+00:00"
+    },
+    "649f4c9ce0404bf60b01939b3ce5d8bb8d39d951d7f169a9d39c85f935551546": {
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "seen_at": "2026-12-23T07:26:41.900641+00:00"
+    },
+    "b2cc23a48d7bd792f219dbc9280b740a17d3e7d928f8b1ef4458572c5a75f541": {
+      "title": "Xbox service is ‘back to normal’ after this morning’s outage",
+      "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+      "seen_at": "2026-12-23T07:26:41.900645+00:00"
     }
   },
   "repositories": {
@@ -4415,7 +4440,7 @@
     "6d32f94b62b2e7d2c679cc850215f054838b898105e63bfdc9182b8ec24d4e4b": {
       "title": "Graphify-Labs/graphify",
       "url": "https://github.com/Graphify-Labs/graphify",
-      "seen_at": "2026-12-09T01:56:31.744940+00:00"
+      "seen_at": "2026-12-23T07:26:41.900649+00:00"
     },
     "6896ce2c432f09ae95a39c6799c043f816e173faa6e59fed6c8648484cd48ea7": {
       "title": "Genymobile/scrcpy",
@@ -4423,5 +4448,5 @@
       "seen_at": "2026-12-19T02:39:02.334746+00:00"
     }
   },
-  "last_updated": "2026-12-23T01:19:39.954597+00:00"
+  "last_updated": "2026-12-23T07:26:41.900722+00:00"
 }
