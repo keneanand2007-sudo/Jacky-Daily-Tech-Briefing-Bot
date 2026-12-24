@@ -4229,6 +4229,31 @@
       "title": "Animating worlds",
       "url": "https://openai.com/index/animating-worlds",
       "seen_at": "2026-12-23T20:38:57.514150+00:00"
+    },
+    "6c60bc4d4c641e9d5e45bda85385532659389e02e598271276dfff9306b65d51": {
+      "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
+      "seen_at": "2026-12-24T00:52:04.159212+00:00"
+    },
+    "f284a3a6a56101eca42f86073691afe568e06b0fa1e38cad6b0779cb575d2a27": {
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "seen_at": "2026-12-24T00:52:04.159229+00:00"
+    },
+    "77e0dab604d00e6f6384177881755f894c0156a50e000537f1e892f86c623f04": {
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "seen_at": "2026-12-24T00:52:04.159254+00:00"
+    },
+    "e9de73f7f78de208187020d7eece2e78de0c7d407a053e482cc3114ea3356db1": {
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "seen_at": "2026-12-24T00:52:04.159261+00:00"
+    },
+    "6578fc459ec331d77c6e64b8c5e13451f383ad118190447bd106a64f788515df": {
+      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+      "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+      "seen_at": "2026-12-24T00:52:04.159267+00:00"
     }
   },
   "repositories": {
@@ -4508,5 +4533,5 @@
       "seen_at": "2026-12-19T02:39:02.334746+00:00"
     }
   },
-  "last_updated": "2026-12-23T20:38:57.514227+00:00"
+  "last_updated": "2026-12-24T00:52:04.159338+00:00"
 }
