@@ -4309,6 +4309,31 @@
       "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
       "seen_at": "2026-12-24T14:46:21.895128+00:00"
+    },
+    "dc51b86607f6389c9242155247395520fa5656ca68d6ec852df8eb41108a69c6": {
+      "title": "An Ode to Header Files",
+      "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+      "seen_at": "2026-12-24T20:20:18.420734+00:00"
+    },
+    "3a61214307424b6ebadc7d07d397dff8d915478adddec7adfcbf1ec423d5dbc1": {
+      "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
+      "url": "https://github.com/margelo/nitro-ui",
+      "seen_at": "2026-12-24T20:20:18.420752+00:00"
+    },
+    "3a72219d3dbc15acd3c950e27752b7f83004cc38400ba0c2f2de0d509580ea0e": {
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "seen_at": "2026-12-24T20:20:18.420758+00:00"
+    },
+    "a8c731c29d5e9e8352fc8fa124073b4a297a0adc21c0b0ae72fe11ca3b56b313": {
+      "title": "The App Store and the end of software scarcity",
+      "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
+      "seen_at": "2026-12-24T20:20:18.420763+00:00"
+    },
+    "da9a4b7a530897f24cc2cd6fbc715c3547383f8a7b7b23eb9410a186ec8ce124": {
+      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+      "seen_at": "2026-12-24T20:20:18.420767+00:00"
     }
   },
   "repositories": {
@@ -4588,5 +4613,5 @@
       "seen_at": "2026-12-19T02:39:02.334746+00:00"
     }
   },
-  "last_updated": "2026-12-24T14:46:21.895203+00:00"
+  "last_updated": "2026-12-24T20:20:18.420841+00:00"
 }
