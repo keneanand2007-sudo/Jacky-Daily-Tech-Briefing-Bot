@@ -4254,6 +4254,36 @@
       "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
       "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
       "seen_at": "2026-12-24T00:52:04.159267+00:00"
+    },
+    "6b2164a3bdad2b5490c7a7b167e89a906038b1f2b0225cef907a9b998234f635": {
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "seen_at": "2026-12-24T06:58:10.542707+00:00"
+    },
+    "9352f162d9df30c20d1437b682acb8e73ed06e08a890e7b6287fe49ffd7c45a7": {
+      "title": "Did OpenAI just ban Codex from composing music through code?",
+      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+      "seen_at": "2026-12-24T06:58:10.542726+00:00"
+    },
+    "3ff2213f55d0af20bbda65be8aa30d108dd59dd57ea43f10d560522b33aeffb1": {
+      "title": "A sonnet for another machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "seen_at": "2026-12-24T06:58:10.542739+00:00"
+    },
+    "b1ced047a1e26a5c7919ebd3d5d951d4e543591db6cb8389f052af384f1b059d": {
+      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+      "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+      "seen_at": "2026-12-24T06:58:10.542747+00:00"
+    },
+    "bbd694cad8aed0be2df8eb546e6daeed47cc3599df82db4707eb2a8ca050f027": {
+      "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
+      "url": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
+      "seen_at": "2026-12-24T06:58:10.542752+00:00"
+    },
+    "4fab33da78714cc20d4d123fce384cd72a33a76d263d67cd14414a13e7cb4e74": {
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "seen_at": "2026-12-24T06:58:10.542757+00:00"
     }
   },
   "repositories": {
@@ -4533,5 +4563,5 @@
       "seen_at": "2026-12-19T02:39:02.334746+00:00"
     }
   },
-  "last_updated": "2026-12-24T00:52:04.159338+00:00"
+  "last_updated": "2026-12-24T06:58:10.542844+00:00"
 }
