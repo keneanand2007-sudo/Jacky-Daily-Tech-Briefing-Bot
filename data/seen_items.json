@@ -4284,6 +4284,31 @@
       "title": "A Sonnet for Another Machine",
       "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "seen_at": "2026-12-24T06:58:10.542757+00:00"
+    },
+    "de596fa1db4f9b5881d37d5cf587fd9a27ce63939c5fb2082c491f02f8c31071": {
+      "title": "Rust 1.101.0",
+      "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+      "seen_at": "2026-12-24T14:46:21.895092+00:00"
+    },
+    "eee9b0780fa8f195b0da986879d1127b450355c3e642034366f751655e9d01fa": {
+      "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+      "seen_at": "2026-12-24T14:46:21.895114+00:00"
+    },
+    "033c47c46bd6dfbadb7b6ca2d0876c23c26497a580153575805de150c174fbcf": {
+      "title": "Loyal Puli 1.5",
+      "url": "https://loyal.ai/puli1.5",
+      "seen_at": "2026-12-24T14:46:21.895120+00:00"
+    },
+    "aba87660740a288545574b7052dcbdf6b65cccf528f0a25fdca64673e155c5c6": {
+      "title": "Show HN: BUSE – Block Devices in Userspace",
+      "url": "https://github.com/guilt/buse",
+      "seen_at": "2026-12-24T14:46:21.895124+00:00"
+    },
+    "82d3a79dd2bc06d71683d8724f006a26728d55138a30d75899a0f735e5db492d": {
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "seen_at": "2026-12-24T14:46:21.895128+00:00"
     }
   },
   "repositories": {
@@ -4563,5 +4588,5 @@
       "seen_at": "2026-12-19T02:39:02.334746+00:00"
     }
   },
-  "last_updated": "2026-12-24T06:58:10.542844+00:00"
+  "last_updated": "2026-12-24T14:46:21.895203+00:00"
 }
