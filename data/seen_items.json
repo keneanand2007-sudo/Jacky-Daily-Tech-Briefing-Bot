@@ -4334,6 +4334,31 @@
       "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
       "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
       "seen_at": "2026-12-24T20:20:18.420767+00:00"
+    },
+    "9e68152a2a2b75bf1846668fa0b5c3d2204dbb9932b50ab97af59b97e0ba1a29": {
+      "title": "Ombrine – a web browser written from scratch in Go",
+      "url": "https://github.com/ombrine/ombrine",
+      "seen_at": "2026-12-25T00:26:49.866386+00:00"
+    },
+    "7e12c791861cb19e1b334abe4d50ec84569e6438f58528defae6ddd1c00d1fcf": {
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "seen_at": "2026-12-25T00:26:49.866403+00:00"
+    },
+    "e77571a7e610f099ea596278f5a169be9adb7447eb437ce20dadeb1fddba8c82": {
+      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+      "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+      "seen_at": "2026-12-25T00:26:49.866408+00:00"
+    },
+    "525c6cccb8035dcb6d66c15da61af62a5396762b49b361795556914f59c22ab0": {
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "url": "https://calif.io/research/airdrop",
+      "seen_at": "2026-12-25T00:26:49.866410+00:00"
+    },
+    "7d4a715e87ef99d0d05d8d671985096778cad43a54bf7a605b1817206f95c239": {
+      "title": "Why tech made us feel insane this year",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "seen_at": "2026-12-25T00:26:49.866414+00:00"
     }
   },
   "repositories": {
@@ -4613,5 +4638,5 @@
       "seen_at": "2026-12-19T02:39:02.334746+00:00"
     }
   },
-  "last_updated": "2026-12-24T20:20:18.420841+00:00"
+  "last_updated": "2026-12-25T00:26:49.866469+00:00"
 }
