@@ -4359,6 +4359,31 @@
       "title": "Why tech made us feel insane this year",
       "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
       "seen_at": "2026-12-25T00:26:49.866414+00:00"
+    },
+    "1de0b9dfff513ac73812ffba9018fd114d1f600bc403834b2fad2a1fd5757312": {
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "seen_at": "2026-12-25T06:50:28.706919+00:00"
+    },
+    "48cd21824a010d8cbf13a945aba1bd2a4aa109f0d710cee762f77139041c8ee3": {
+      "title": "Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)",
+      "url": "https://github.com/Ionavel/WPSplinter-askey",
+      "seen_at": "2026-12-25T06:50:28.706941+00:00"
+    },
+    "5670ce612513c59a798b4b8fa76f39a32d496163ae51017dfe26c03bf822087b": {
+      "title": "Anacron was backdoored, what now",
+      "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+      "seen_at": "2026-12-25T06:50:28.706948+00:00"
+    },
+    "6e74df99a0d51459f8ac0cb96bc569274163265b2dfe1c00a854a1cf9d3afd2a": {
+      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+      "seen_at": "2026-12-25T06:50:28.706954+00:00"
+    },
+    "15b896cc3ae5bac42eeff26b3301d62ddf05b3f927a279679f36d228e241c400": {
+      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+      "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+      "seen_at": "2026-12-25T06:50:28.706959+00:00"
     }
   },
   "repositories": {
@@ -4638,5 +4663,5 @@
       "seen_at": "2026-12-19T02:39:02.334746+00:00"
     }
   },
-  "last_updated": "2026-12-25T00:26:49.866469+00:00"
+  "last_updated": "2026-12-25T06:50:28.707033+00:00"
 }
