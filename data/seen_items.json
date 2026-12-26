@@ -4509,6 +4509,31 @@
       "title": "The FCC is retroactively banning ‘DJI white-label’ products",
       "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
       "seen_at": "2026-12-26T11:14:09.198558+00:00"
+    },
+    "45cdc552181d9f317c42d7422941c75759eb3f33e685e0a8037a56cf0970e42c": {
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "seen_at": "2026-12-26T16:53:37.738955+00:00"
+    },
+    "d2bb3670ed9360164bba6b575dd59fee7a972ded43b3dd401978c4b4a2868bc8": {
+      "title": "Global Blackboard service outage due to security incident",
+      "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+      "seen_at": "2026-12-26T16:53:37.738974+00:00"
+    },
+    "5ba86e302597d28f44580d495d46212e8ae66e77c8eca7950c6cef85df65543e": {
+      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+      "seen_at": "2026-12-26T16:53:37.738978+00:00"
+    },
+    "2ef44a5f5e859345f228b79fa79745195c8ae69565d0dc3466ba3714a7330838": {
+      "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
+      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+      "seen_at": "2026-12-26T16:53:37.738982+00:00"
+    },
+    "c03fc58929f7997f78129db17b229e7c9634c37b0c1406c4f559bd4bee70b31d": {
+      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+      "seen_at": "2026-12-26T16:53:37.738989+00:00"
     }
   },
   "repositories": {
@@ -4788,5 +4813,5 @@
       "seen_at": "2026-12-19T02:39:02.334746+00:00"
     }
   },
-  "last_updated": "2026-12-26T11:14:09.198632+00:00"
+  "last_updated": "2026-12-26T16:53:37.739067+00:00"
 }
