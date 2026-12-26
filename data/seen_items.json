@@ -4459,23 +4459,48 @@
       "title": "/visualize (open-source skill to visualize anything)",
       "url": "https://aaryan1524.github.io/Visualize/",
       "seen_at": "2026-12-25T23:52:55.433765+00:00"
+    },
+    "e6f0f1adf8efd3c75eeb282840f882be0ca728837c656cfe9c7213b5e095332d": {
+      "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
+      "url": "https://mindstalk.net/vinge/vinge-sing.html",
+      "seen_at": "2026-12-26T04:28:41.537791+00:00"
+    },
+    "92dea106c2c88469694618b5cfbd586e5d3cf3eb8f39e6c789a1ea404851e6cf": {
+      "title": "In-browser STM32 bare metal Arduino-like IDE",
+      "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+      "seen_at": "2026-12-26T04:28:41.537809+00:00"
+    },
+    "7958a00f0c77dfecf7438c0de02cffc7541d4288f3f1ae4ad39d1b9a821862c8": {
+      "title": "Thin NbP wires outperform copper in computer chips",
+      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "seen_at": "2026-12-26T04:28:41.537815+00:00"
+    },
+    "113c9e09523670583be80edae4975011e01665ec03be17f9b45344a3e3d0f168": {
+      "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
+      "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
+      "seen_at": "2026-12-26T04:28:41.537820+00:00"
+    },
+    "f316dda5f9c36a5ec7af0a7c0b6ece93f865ab059d235914cabd3962e6e79f0e": {
+      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "seen_at": "2026-12-26T04:28:41.537824+00:00"
     }
   },
   "repositories": {
     "0fac45359c2058b499648b5eb3c303324df11a4e8665b54e7996b6b81aa0b6f0": {
       "title": "langgenius/dify",
       "url": "https://github.com/langgenius/dify",
-      "seen_at": "2026-12-12T03:55:35.145540+00:00"
+      "seen_at": "2026-12-26T04:28:41.537829+00:00"
     },
     "0658d7fa2f877963fc8bbc1645c8cf4fea9ea47495521d064c5f014cc5aec79e": {
       "title": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "seen_at": "2026-12-12T03:55:35.145551+00:00"
+      "seen_at": "2026-12-26T04:28:41.537835+00:00"
     },
     "a5b6cf30f0c2b39ab866774e61de70b533f2e7ef10e2f3772a8915e65ceed7ef": {
       "title": "morluto/rea",
       "url": "https://github.com/morluto/rea",
-      "seen_at": "2026-12-12T03:55:35.145570+00:00"
+      "seen_at": "2026-12-26T04:28:41.537856+00:00"
     },
     "f63476205a959f3f3803c2283f365f6a535c10385461088bf7672df4b747dd4e": {
       "title": "f/prompts.chat",
@@ -4490,7 +4515,7 @@
     "dd500add2d21e1c75346780e2948a00ae24693353ef84d2d37c55148124cfd43": {
       "title": "Significant-Gravitas/AutoGPT",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "seen_at": "2026-12-12T03:55:35.145561+00:00"
+      "seen_at": "2026-12-26T04:28:41.537847+00:00"
     },
     "61b98383e7d935899f8d4a9094c16187a0354e5385dcd1d45f91e3574ab6f8e1": {
       "title": "DietrichGebert/ponytail",
@@ -4738,5 +4763,5 @@
       "seen_at": "2026-12-19T02:39:02.334746+00:00"
     }
   },
-  "last_updated": "2026-12-25T23:52:55.433838+00:00"
+  "last_updated": "2026-12-26T04:28:41.537939+00:00"
 }
