@@ -4484,6 +4484,31 @@
       "title": "Meta ordered to stop selling smart glasses in the Netherlands",
       "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
       "seen_at": "2026-12-26T04:28:41.537824+00:00"
+    },
+    "ee52b32892d2027c53e938667d8306ba5a2dedafdaadb3c3bd59d1cbee619470": {
+      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "seen_at": "2026-12-26T11:14:09.198509+00:00"
+    },
+    "87f472c10386e8c2b6ac18294d34a881022f488603f20194b365186e0d806509": {
+      "title": "SonicBoom-v0.2.0, Vulkan and compacted SBoM",
+      "url": "https://hardenedvault.com/articles/sonicboom-v0-2-0",
+      "seen_at": "2026-12-26T11:14:09.198532+00:00"
+    },
+    "66eb8a957501e37f84a1b42aeb0c755a99449039120ed4c211c0c458984f4543": {
+      "title": "Happy Eyeballs v3 in Firefox",
+      "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+      "seen_at": "2026-12-26T11:14:09.198543+00:00"
+    },
+    "34700f698502ae967394cb0a9a04d1781e24ae99e76f21bebb3fcae4d357b15a": {
+      "title": "The night sky is not your server farm",
+      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "seen_at": "2026-12-26T11:14:09.198551+00:00"
+    },
+    "84741cb529567be332b566212c5749ca8e218dfb399012f0e306509aee023e43": {
+      "title": "The FCC is retroactively banning ‘DJI white-label’ products",
+      "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+      "seen_at": "2026-12-26T11:14:09.198558+00:00"
     }
   },
   "repositories": {
@@ -4763,5 +4788,5 @@
       "seen_at": "2026-12-19T02:39:02.334746+00:00"
     }
   },
-  "last_updated": "2026-12-26T04:28:41.537939+00:00"
+  "last_updated": "2026-12-26T11:14:09.198632+00:00"
 }
