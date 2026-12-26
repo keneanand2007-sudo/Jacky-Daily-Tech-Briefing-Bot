@@ -4534,6 +4534,31 @@
       "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
       "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
       "seen_at": "2026-12-26T16:53:37.738989+00:00"
+    },
+    "4323d7f063e522b22042066d1880a63ea8d06fc088e901a9d016ec68f9fcef72": {
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "seen_at": "2026-12-26T20:39:11.413589+00:00"
+    },
+    "3f483554b01dc027a73508a8f455006eaad81fab206d879b45ad505ef15a88ce": {
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "seen_at": "2026-12-26T20:39:11.413609+00:00"
+    },
+    "a1b953cc9c440dc02fe2dff3f0d9c06919d399736ba843ebadc7062acc71eff4": {
+      "title": "Ask HN: How are you hoping to build a business in the AI era?",
+      "url": "https://news.ycombinator.com/item?id=51063812",
+      "seen_at": "2026-12-26T20:39:11.413621+00:00"
+    },
+    "93bd122e16a5957ffd9537dfde980c672e376c5e52e4e1ffcb63a90e837363e2": {
+      "title": "My blog does not have DNSSEC any more",
+      "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
+      "seen_at": "2026-12-26T20:39:11.413629+00:00"
+    },
+    "5033ff6cca0bb9661e7702c40ee7570a1c57dc2031ffabb486a491ea25914174": {
+      "title": "One company says Congress just gave it a green light for deep-sea mining",
+      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+      "seen_at": "2026-12-26T20:39:11.413635+00:00"
     }
   },
   "repositories": {
@@ -4555,12 +4580,12 @@
     "f63476205a959f3f3803c2283f365f6a535c10385461088bf7672df4b747dd4e": {
       "title": "f/prompts.chat",
       "url": "https://github.com/f/prompts.chat",
-      "seen_at": "2026-12-12T19:23:07.630294+00:00"
+      "seen_at": "2026-12-26T20:39:11.413640+00:00"
     },
     "bfef0c14f46af5da34f699a433d9bdfb9ef9e6eb1b283596ecb2d7f39cd88479": {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "seen_at": "2026-12-12T19:23:07.630303+00:00"
+      "seen_at": "2026-12-26T20:39:11.413651+00:00"
     },
     "dd500add2d21e1c75346780e2948a00ae24693353ef84d2d37c55148124cfd43": {
       "title": "Significant-Gravitas/AutoGPT",
@@ -4570,12 +4595,12 @@
     "61b98383e7d935899f8d4a9094c16187a0354e5385dcd1d45f91e3574ab6f8e1": {
       "title": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
-      "seen_at": "2026-12-12T19:23:07.630299+00:00"
+      "seen_at": "2026-12-26T20:39:11.413660+00:00"
     },
     "d3682563581ea69249623f7e6f1c9444a59e4d5fab77409eb5c10998afa409ed": {
       "title": "nilbuild/developer-roadmap",
       "url": "https://github.com/nilbuild/developer-roadmap",
-      "seen_at": "2026-12-12T19:23:07.630307+00:00"
+      "seen_at": "2026-12-26T20:39:11.413668+00:00"
     },
     "e411c5930cfbb1e941af483acc1ef27e3e5f137db660a2f075306375fe56e397": {
       "title": "huggingface/transformers",
@@ -4813,5 +4838,5 @@
       "seen_at": "2026-12-19T02:39:02.334746+00:00"
     }
   },
-  "last_updated": "2026-12-26T16:53:37.739067+00:00"
+  "last_updated": "2026-12-26T20:39:11.413722+00:00"
 }
