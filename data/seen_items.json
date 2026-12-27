@@ -4584,6 +4584,31 @@
       "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
       "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
       "seen_at": "2026-12-27T00:06:16.577225+00:00"
+    },
+    "46cf591b771b57d9a8e92e33f09a0cc48c26438e3e3da6a6a478348f085665a3": {
+      "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+      "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+      "seen_at": "2026-12-27T05:36:23.473090+00:00"
+    },
+    "f95054539034f3f54ad7fd79b251c29e9ca272732e330348042ab8ecebcc7803": {
+      "title": "New Model Decay",
+      "url": "https://jeremycai.com/writing/new-model-decay",
+      "seen_at": "2026-12-27T05:36:23.473110+00:00"
+    },
+    "03083758c9d26ff5858e6542d238472577611f7d607000dbd4fb1a45d0e75333": {
+      "title": "OSAI Defense: AI You Control, Not AI That Controls You",
+      "url": "https://osaidefense.org/",
+      "seen_at": "2026-12-27T05:36:23.473115+00:00"
+    },
+    "a1864552dfcfb50c076d0e5db65d52536cd91ea6a8bcf86a6dc179bfceea5ed4": {
+      "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+      "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+      "seen_at": "2026-12-27T05:36:23.473120+00:00"
+    },
+    "1cc0345fc45a9f5e190ffebd9bf8149c78f331be49354ae798cb669205dc2ab6": {
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "seen_at": "2026-12-27T05:36:23.473125+00:00"
     }
   },
   "repositories": {
@@ -4863,5 +4888,5 @@
       "seen_at": "2026-12-19T02:39:02.334746+00:00"
     }
   },
-  "last_updated": "2026-12-27T00:06:16.577294+00:00"
+  "last_updated": "2026-12-27T05:36:23.473206+00:00"
 }
