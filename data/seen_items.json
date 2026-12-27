@@ -4559,6 +4559,31 @@
       "title": "One company says Congress just gave it a green light for deep-sea mining",
       "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
       "seen_at": "2026-12-26T20:39:11.413635+00:00"
+    },
+    "0f9f14b037ed8a615b887e908b6fe9ca57ea679cefad095403bdc92274897aca": {
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "seen_at": "2026-12-27T00:06:16.577173+00:00"
+    },
+    "131fe978206c956e6acd42d6d5f46f682ecb14afbd94a7552fe2ad372dc838f9": {
+      "title": "It’s a tough time for influencers",
+      "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+      "seen_at": "2026-12-27T00:06:16.577198+00:00"
+    },
+    "99bfe6a1aca0fd4c5ac0dd5c8ef15ea0dfb866456a547918b726408322d51bf8": {
+      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+      "seen_at": "2026-12-27T00:06:16.577209+00:00"
+    },
+    "5576c234f354a465e6ea73fb5fb05d74b7bfced013a0e2acba22d1b0e48dbe21": {
+      "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
+      "seen_at": "2026-12-27T00:06:16.577218+00:00"
+    },
+    "172b42babdbafe5f92a161d9104c41699e7a3775a9b63eebcae905208978efea": {
+      "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
+      "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
+      "seen_at": "2026-12-27T00:06:16.577225+00:00"
     }
   },
   "repositories": {
@@ -4610,7 +4635,7 @@
     "7eff86881cc2438fa77cc218e316cad4fe3e877b17fa6ce81b8b642b63c53a05": {
       "title": "langflow-ai/langflow",
       "url": "https://github.com/langflow-ai/langflow",
-      "seen_at": "2026-11-30T13:59:46.870517+00:00"
+      "seen_at": "2026-12-27T00:06:16.577234+00:00"
     },
     "7491830dc8888f7fb314f803e5e50904ea8995b6e33f0bd88f51848a9ad2d249": {
       "title": "firecrawl/firecrawl",
@@ -4838,5 +4863,5 @@
       "seen_at": "2026-12-19T02:39:02.334746+00:00"
     }
   },
-  "last_updated": "2026-12-26T20:39:11.413722+00:00"
+  "last_updated": "2026-12-27T00:06:16.577294+00:00"
 }
