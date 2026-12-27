@@ -4609,6 +4609,31 @@
       "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
       "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
       "seen_at": "2026-12-27T05:36:23.473125+00:00"
+    },
+    "8f6a8caeaae5522c12712144283d14b06ef91bcb273cf102b3b91f03d1a93bf6": {
+      "title": "How China’s EVs became an existential threat to the US",
+      "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+      "seen_at": "2026-12-27T12:05:45.654144+00:00"
+    },
+    "dc60ce0ef1482f89d3dc4c136f73d17f7ac45a153a7076ce7088c9d8636a5413": {
+      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "seen_at": "2026-12-27T12:05:45.654161+00:00"
+    },
+    "36dccc3a1760037e5e6ae8174e690cf95823161b318c85e47643aa36b83bd660": {
+      "title": "Asahi Linux Progress Linux 7.4",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "seen_at": "2026-12-27T12:05:45.654165+00:00"
+    },
+    "eff8738410548677860a159258e8c3340b1443f83de4860e2aa95db269d7e420": {
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "seen_at": "2026-12-27T12:05:45.654168+00:00"
+    },
+    "97f29dd5695c59fe0b20fd0c2fa1de62128a0a6550b908ae8af24db7cd52914b": {
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "seen_at": "2026-12-27T12:05:45.654172+00:00"
     }
   },
   "repositories": {
@@ -4655,7 +4680,7 @@
     "e411c5930cfbb1e941af483acc1ef27e3e5f137db660a2f075306375fe56e397": {
       "title": "huggingface/transformers",
       "url": "https://github.com/huggingface/transformers",
-      "seen_at": "2026-12-13T08:05:15.025921+00:00"
+      "seen_at": "2026-12-27T12:05:45.654175+00:00"
     },
     "7eff86881cc2438fa77cc218e316cad4fe3e877b17fa6ce81b8b642b63c53a05": {
       "title": "langflow-ai/langflow",
@@ -4665,12 +4690,12 @@
     "7491830dc8888f7fb314f803e5e50904ea8995b6e33f0bd88f51848a9ad2d249": {
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
-      "seen_at": "2026-12-13T08:05:15.025926+00:00"
+      "seen_at": "2026-12-27T12:05:45.654181+00:00"
     },
     "aa408c0f83f345a858beafa746e6dd93c3321c3e37012ec48b8252d85ae85c9c": {
       "title": "open-webui/open-webui",
       "url": "https://github.com/open-webui/open-webui",
-      "seen_at": "2026-12-13T08:05:15.025930+00:00"
+      "seen_at": "2026-12-27T12:05:45.654186+00:00"
     },
     "89e612f6ea9737127b9b329445444f44f7241ee688ba40ab5c7214f62a9cc874": {
       "title": "mattpocock/skills",
@@ -4680,7 +4705,7 @@
     "76ac06919f3e7bf0c69ffa8ca3ed6529efc9095e9f897ef6867c364b77e4410b": {
       "title": "ohmyzsh/ohmyzsh",
       "url": "https://github.com/ohmyzsh/ohmyzsh",
-      "seen_at": "2026-12-13T08:05:15.025933+00:00"
+      "seen_at": "2026-12-27T12:05:45.654190+00:00"
     },
     "026ca8e8b41be0709af8958de3e2130d5b8dfd9034d5ba0b6ef589f7946e816f": {
       "title": "deepseek-ai/deepseek-harness",
@@ -4888,5 +4913,5 @@
       "seen_at": "2026-12-19T02:39:02.334746+00:00"
     }
   },
-  "last_updated": "2026-12-27T05:36:23.473206+00:00"
+  "last_updated": "2026-12-27T12:05:45.654252+00:00"
 }
