@@ -4634,6 +4634,31 @@
       "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
       "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
       "seen_at": "2026-12-27T12:05:45.654172+00:00"
+    },
+    "453f653d636630a75f00bd8a3b4c656b16b048d6dcd1572fa6697a8889caf113": {
+      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+      "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+      "seen_at": "2026-12-27T18:00:20.471533+00:00"
+    },
+    "feac6f0f4d6c1a5298abe3f4b6f4d96212393d2917b66e89bc923c2124697a53": {
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "seen_at": "2026-12-27T18:00:20.471558+00:00"
+    },
+    "33dd5ce3a70dd88fd05f16e87d6d8d5a2a23190cb5eac1479d2912c3e50a5072": {
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "seen_at": "2026-12-27T18:00:20.471566+00:00"
+    },
+    "09821482d1c7be4db714bc83617ea34ed64db68fc037ffe8bbaa9aaff01af09b": {
+      "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
+      "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+      "seen_at": "2026-12-27T18:00:20.471572+00:00"
+    },
+    "00cb2bc15e54cf8681f1293298331a477327caebf6d0c16e2952a2988dd10f1c": {
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "seen_at": "2026-12-27T18:00:20.471578+00:00"
     }
   },
   "repositories": {
@@ -4913,5 +4938,5 @@
       "seen_at": "2026-12-19T02:39:02.334746+00:00"
     }
   },
-  "last_updated": "2026-12-27T12:05:45.654252+00:00"
+  "last_updated": "2026-12-27T18:00:20.471650+00:00"
 }
