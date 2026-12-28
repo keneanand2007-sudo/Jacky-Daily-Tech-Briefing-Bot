@@ -4739,6 +4739,31 @@
       "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
       "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
       "seen_at": "2026-12-28T09:44:17.113402+00:00"
+    },
+    "fcd2e1e8caa3df9e524a7bf55b9ca6903c92d502bf7756e9f6b56b29c46f203b": {
+      "title": "Tell HN: Read more \"noob\" stories and comments",
+      "url": "https://news.ycombinator.com/item?id=51093184",
+      "seen_at": "2026-12-28T20:23:48.313756+00:00"
+    },
+    "e68c8e4e9479718e49fe6b444a345472b66e656ee8d265f48bdb4c06617724ec": {
+      "title": "Old cRPGs on a Cheap Plastic Handheld",
+      "url": "https://max.engineer/miyoo-flip-crpgs",
+      "seen_at": "2026-12-28T20:23:48.313775+00:00"
+    },
+    "7356eb991e7d2832bf8cb1753015ae5e6f6e58ce4f48c2bcf4a72f6eac3716c7": {
+      "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+      "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
+      "seen_at": "2026-12-28T20:23:48.313779+00:00"
+    },
+    "78964c43db38e19403c6025e406ddcef8d104b741820902f2eae953ba1734340": {
+      "title": "What Will Enter the Public Domain in 2027?",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "seen_at": "2026-12-28T20:23:48.313782+00:00"
+    },
+    "abf52307807800cb40290f9c6122472fd495e5aaf9ff293c08270c3a24879391": {
+      "title": "How Hinge is courting an AI-wary Gen Z",
+      "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+      "seen_at": "2026-12-28T20:23:48.313785+00:00"
     }
   },
   "repositories": {
@@ -4820,7 +4845,7 @@
     "48179362e46afbbceb1709afdfe5e9f495cb194cf58d31e4029b21f9a1f89d7f": {
       "title": "anthropics/claude-code",
       "url": "https://github.com/anthropics/claude-code",
-      "seen_at": "2026-12-14T11:02:24.352113+00:00"
+      "seen_at": "2026-12-28T20:23:48.313793+00:00"
     },
     "4251a228ae407247ee1d7d951021b4d440d8e0312d373e621977c69484a3c030": {
       "title": "obra/superpowers",
@@ -4840,7 +4865,7 @@
     "7da69635176c3b46af22ec6ee3a7c258f22b2fb0a1b254365de81ea68fd3c754": {
       "title": "n8n-io/n8n",
       "url": "https://github.com/n8n-io/n8n",
-      "seen_at": "2026-12-14T11:02:24.352128+00:00"
+      "seen_at": "2026-12-28T20:23:48.313797+00:00"
     },
     "f2db8404c222e36c8e02f933c816d92cbef85613dfa47bc8a4656a776a601059": {
       "title": "anthropics/skills",
@@ -4850,7 +4875,7 @@
     "b4321855507efcf027be057c2ad9ba355a64be24b181bc9d0459c2c73109a26e": {
       "title": "EbookFoundation/free-programming-books",
       "url": "https://github.com/EbookFoundation/free-programming-books",
-      "seen_at": "2026-12-14T11:02:24.352136+00:00"
+      "seen_at": "2026-12-28T20:23:48.313800+00:00"
     },
     "0be0ad180714f57c00ae467ddd48aa25a2db8415265025fe88a6c4af31aa2e02": {
       "title": "freeCodeCamp/freeCodeCamp",
@@ -4865,7 +4890,7 @@
     "686aecfdbb619ddfb6c506e230dcb1eb55961ea5332474122b36824ad5b916d0": {
       "title": "Snailclimb/JavaGuide",
       "url": "https://github.com/Snailclimb/JavaGuide",
-      "seen_at": "2026-12-14T11:02:24.352121+00:00"
+      "seen_at": "2026-12-28T20:23:48.313788+00:00"
     },
     "2208c416db91e3903d514ed4086daf510242a4a681efcb1a4fff7d4ff854cb2c": {
       "title": "microsoft/markitdown",
@@ -5018,5 +5043,5 @@
       "seen_at": "2026-12-19T02:39:02.334746+00:00"
     }
   },
-  "last_updated": "2026-12-28T09:44:17.113476+00:00"
+  "last_updated": "2026-12-28T20:23:48.313862+00:00"
 }
