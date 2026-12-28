@@ -4684,6 +4684,36 @@
       "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
       "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
       "seen_at": "2026-12-27T22:06:35.090758+00:00"
+    },
+    "d6b3a373cabcddf5bb63e4ae1cd4b8932704bdc2e2894c07af05d0226effdefb": {
+      "title": "Ask HN: What are you building in your Christmas holidays?",
+      "url": "https://news.ycombinator.com/item?id=51080177",
+      "seen_at": "2026-12-28T02:06:39.423389+00:00"
+    },
+    "05df993cd63c51d2de5f7191afb7ee57cad37b537ee697a1b843120993d928a9": {
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "seen_at": "2026-12-28T02:06:39.423412+00:00"
+    },
+    "a1c3efe0403b1ebfc0a786872064028d70a5f217ab5a3cb552ab88e0956f933d": {
+      "title": "I want my MTV Rewind",
+      "url": "https://wantmymtv.org/",
+      "seen_at": "2026-12-28T02:06:39.423418+00:00"
+    },
+    "30bce7bad3c21c42ea7ddfe1de275ccb60c7ad5f6975a87ab9c9876a31493b50": {
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "seen_at": "2026-12-28T02:06:39.423423+00:00"
+    },
+    "5677e413727ce4aacd08270a259fbd7f3325204f0a05ac5c01d02e8eabccfe88": {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "seen_at": "2026-12-28T02:06:39.423428+00:00"
+    },
+    "a696edd28276d6cb91fad21d5e7233102da96e3207a0570129ca6818d7a5b962": {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "seen_at": "2026-12-28T02:06:39.423432+00:00"
     }
   },
   "repositories": {
@@ -4750,7 +4780,7 @@
     "89e612f6ea9737127b9b329445444f44f7241ee688ba40ab5c7214f62a9cc874": {
       "title": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
-      "seen_at": "2026-12-13T23:44:20.134985+00:00"
+      "seen_at": "2026-12-28T02:06:39.423437+00:00"
     },
     "76ac06919f3e7bf0c69ffa8ca3ed6529efc9095e9f897ef6867c364b77e4410b": {
       "title": "ohmyzsh/ohmyzsh",
@@ -4760,7 +4790,7 @@
     "026ca8e8b41be0709af8958de3e2130d5b8dfd9034d5ba0b6ef589f7946e816f": {
       "title": "deepseek-ai/deepseek-harness",
       "url": "https://github.com/deepseek-ai/deepseek-harness",
-      "seen_at": "2026-12-13T23:44:20.134991+00:00"
+      "seen_at": "2026-12-28T02:06:39.423445+00:00"
     },
     "48179362e46afbbceb1709afdfe5e9f495cb194cf58d31e4029b21f9a1f89d7f": {
       "title": "anthropics/claude-code",
@@ -4770,12 +4800,12 @@
     "4251a228ae407247ee1d7d951021b4d440d8e0312d373e621977c69484a3c030": {
       "title": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
-      "seen_at": "2026-12-13T23:44:20.134988+00:00"
+      "seen_at": "2026-12-28T02:06:39.423442+00:00"
     },
     "5b33eb81f40747e0b05b3a942c054f7c139259240d83c965f83ec682b7722685": {
       "title": "ultraworkers/claw-code",
       "url": "https://github.com/ultraworkers/claw-code",
-      "seen_at": "2026-12-13T23:44:20.134995+00:00"
+      "seen_at": "2026-12-28T02:06:39.423449+00:00"
     },
     "65e281143ae0892ee8e3d7958d386e784bcea205e8b5b82ad75de107994f38be": {
       "title": "msitarzewski/agency-agents",
@@ -4963,5 +4993,5 @@
       "seen_at": "2026-12-19T02:39:02.334746+00:00"
     }
   },
-  "last_updated": "2026-12-27T22:06:35.090834+00:00"
+  "last_updated": "2026-12-28T02:06:39.423513+00:00"
 }
