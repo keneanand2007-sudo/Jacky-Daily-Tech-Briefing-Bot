@@ -4764,6 +4764,31 @@
       "title": "How Hinge is courting an AI-wary Gen Z",
       "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
       "seen_at": "2026-12-28T20:23:48.313785+00:00"
+    },
+    "92df4471a4f9598b68586bd879cb778f1de4c70ac6816dfb992f75585e696e5b": {
+      "title": "OpenRouter for Uncensored Models",
+      "url": "https://openuncensored.com",
+      "seen_at": "2026-12-29T03:07:45.313196+00:00"
+    },
+    "e348331de84c7c6683270b0402273539000ded96f1c4a2f2fd1a8ffd21bb5c06": {
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "seen_at": "2026-12-29T03:07:45.313212+00:00"
+    },
+    "b851d3f2a487feb82c8cada14b2266eb8481405974e715fc4861bcf3216f0c69": {
+      "title": "Humane",
+      "url": "https://www.yanirnulman.com/humane",
+      "seen_at": "2026-12-29T03:07:45.313216+00:00"
+    },
+    "107c36ddee9dc6cb572042743e3e66bc05092fc478d0506f811c05015fa8512a": {
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "seen_at": "2026-12-29T03:07:45.313219+00:00"
+    },
+    "018aafb49a16e42e3851c20580c3e0d1f3063cb51e1ac161518102506086f3c0": {
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "seen_at": "2026-12-29T03:07:45.313223+00:00"
     }
   },
   "repositories": {
@@ -5043,5 +5068,5 @@
       "seen_at": "2026-12-19T02:39:02.334746+00:00"
     }
   },
-  "last_updated": "2026-12-28T20:23:48.313862+00:00"
+  "last_updated": "2026-12-29T03:07:45.313278+00:00"
 }
