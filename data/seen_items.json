@@ -4814,6 +4814,31 @@
       "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
       "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
       "seen_at": "2026-12-29T10:54:49.591543+00:00"
+    },
+    "1b9811ce9cf28471238b350e7a53a7d9241ec5b27154a7608b34e9a67628a6f4": {
+      "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+      "url": "https://github.com/kpdyer/dualcoll",
+      "seen_at": "2026-12-29T18:35:47.013827+00:00"
+    },
+    "b632104c08e37fb8886a90dfdb5ac78d5f8fb8501393f1a2333e6f823ebe4987": {
+      "title": "Europe's Electricity, Live",
+      "url": "https://380kv.eu/",
+      "seen_at": "2026-12-29T18:35:47.013843+00:00"
+    },
+    "9946bd40ebdad60eddc899c501a59c351f922c3cd540367bc585613354ae5083": {
+      "title": "Reuse Layer: What compounds when AI engineers leave the room",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+      "seen_at": "2026-12-29T18:35:47.013848+00:00"
+    },
+    "403870212f3c798094aa32df5d5d7dbb604d4d28119a410f3320a83541170a33": {
+      "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
+      "url": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
+      "seen_at": "2026-12-29T18:35:47.013851+00:00"
+    },
+    "69d3ac50a28095ea5e8ee0990a9e588f6024ec0969569541c8566aa25f7e429c": {
+      "title": "Why nuclear startups are supersizing their small modular reactors",
+      "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+      "seen_at": "2026-12-29T18:35:47.013855+00:00"
     }
   },
   "repositories": {
@@ -5093,5 +5118,5 @@
       "seen_at": "2026-12-19T02:39:02.334746+00:00"
     }
   },
-  "last_updated": "2026-12-29T10:54:49.591662+00:00"
+  "last_updated": "2026-12-29T18:35:47.013911+00:00"
 }
