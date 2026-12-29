@@ -4789,6 +4789,31 @@
       "title": "Can a word-guessing game keep AI under control?",
       "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
       "seen_at": "2026-12-29T03:07:45.313223+00:00"
+    },
+    "464b315c31d3ee8316ecad143d7e6d96317547acdf198c3edc54e5dd033a8e7a": {
+      "title": "LinkedIn is increasingly being used as a dating site",
+      "url": "https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site",
+      "seen_at": "2026-12-29T10:54:49.591493+00:00"
+    },
+    "2b158097a5e2d1a98ab85f7bdb8061d814c6e829692722dff5793c4e648640c4": {
+      "title": "rm -rf /usr (2011)",
+      "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+      "seen_at": "2026-12-29T10:54:49.591522+00:00"
+    },
+    "851a6b272f84a7691a5c6c4ee1eb39e15bddbc008151c665832a2cfa4db88d62": {
+      "title": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta",
+      "url": "https://github.com/JacksonDam/32Silicon",
+      "seen_at": "2026-12-29T10:54:49.591530+00:00"
+    },
+    "50bfb3efa26d49f89b30bf990eef78c8c7e96192697064b9288bfde6e963d716": {
+      "title": "Megaspeed now faces criminal charges in Singapore",
+      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+      "seen_at": "2026-12-29T10:54:49.591537+00:00"
+    },
+    "54e26f838491972df5411dfaeb78aff13550eba030e2c6c1dfc558257cb96471": {
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "seen_at": "2026-12-29T10:54:49.591543+00:00"
     }
   },
   "repositories": {
@@ -4885,7 +4910,7 @@
     "65e281143ae0892ee8e3d7958d386e784bcea205e8b5b82ad75de107994f38be": {
       "title": "msitarzewski/agency-agents",
       "url": "https://github.com/msitarzewski/agency-agents",
-      "seen_at": "2026-12-15T08:33:39.759945+00:00"
+      "seen_at": "2026-12-29T10:54:49.591550+00:00"
     },
     "7da69635176c3b46af22ec6ee3a7c258f22b2fb0a1b254365de81ea68fd3c754": {
       "title": "n8n-io/n8n",
@@ -4895,7 +4920,7 @@
     "f2db8404c222e36c8e02f933c816d92cbef85613dfa47bc8a4656a776a601059": {
       "title": "anthropics/skills",
       "url": "https://github.com/anthropics/skills",
-      "seen_at": "2026-12-15T08:33:39.759955+00:00"
+      "seen_at": "2026-12-29T10:54:49.591558+00:00"
     },
     "b4321855507efcf027be057c2ad9ba355a64be24b181bc9d0459c2c73109a26e": {
       "title": "EbookFoundation/free-programming-books",
@@ -4905,12 +4930,12 @@
     "0be0ad180714f57c00ae467ddd48aa25a2db8415265025fe88a6c4af31aa2e02": {
       "title": "freeCodeCamp/freeCodeCamp",
       "url": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "seen_at": "2026-12-15T08:33:39.759950+00:00"
+      "seen_at": "2026-12-29T10:54:49.591564+00:00"
     },
     "433d69852d17cbb41380a3e7ab150b68d42a13b3bcbd53ba5e59e1de1fd91719": {
       "title": "tensorflow/tensorflow",
       "url": "https://github.com/tensorflow/tensorflow",
-      "seen_at": "2026-12-15T08:33:39.759959+00:00"
+      "seen_at": "2026-12-29T10:54:49.591570+00:00"
     },
     "686aecfdbb619ddfb6c506e230dcb1eb55961ea5332474122b36824ad5b916d0": {
       "title": "Snailclimb/JavaGuide",
@@ -5068,5 +5093,5 @@
       "seen_at": "2026-12-19T02:39:02.334746+00:00"
     }
   },
-  "last_updated": "2026-12-29T03:07:45.313278+00:00"
+  "last_updated": "2026-12-29T10:54:49.591662+00:00"
 }
