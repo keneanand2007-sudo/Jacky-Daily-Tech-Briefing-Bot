@@ -4889,6 +4889,31 @@
       "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
       "seen_at": "2026-12-30T05:32:15.318901+00:00"
+    },
+    "d59403fd4f355a26146a132c29932c1a968db00a147d3240b8276c983dc3f821": {
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "seen_at": "2026-12-30T13:07:15.818975+00:00"
+    },
+    "0663f045dc6f9026c94bc8becf25557f4e966d51da565a8a2e89d1c24efbaad5": {
+      "title": "The year AI hacked it all",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "seen_at": "2026-12-30T13:07:15.818993+00:00"
+    },
+    "16a96d1370c9cc204e916cd934e4fc8c33ba910e1f7f96988d25e197dec292f1": {
+      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "seen_at": "2026-12-30T13:07:15.818998+00:00"
+    },
+    "28f059de92a49474846232687383e4f83adff004c78b30b0b2c019f357cb67b4": {
+      "title": "A fast, formally verified, and trustworthy Wasm compiler",
+      "url": "https://arxiv.org/abs/2612.42643",
+      "seen_at": "2026-12-30T13:07:15.819002+00:00"
+    },
+    "102a4389d96c081f07887dc73d739652f9e0baf7ed53fcb579d1195a92919a04": {
+      "title": "Beating Neural Nets with Code",
+      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "seen_at": "2026-12-30T13:07:15.819006+00:00"
     }
   },
   "repositories": {
@@ -5168,5 +5193,5 @@
       "seen_at": "2026-12-19T02:39:02.334746+00:00"
     }
   },
-  "last_updated": "2026-12-30T05:32:15.318999+00:00"
+  "last_updated": "2026-12-30T13:07:15.819089+00:00"
 }
