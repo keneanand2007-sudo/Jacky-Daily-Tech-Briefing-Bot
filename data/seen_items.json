@@ -4914,6 +4914,31 @@
       "title": "Beating Neural Nets with Code",
       "url": "https://trinkle23897.github.io/beating-neural-nets/",
       "seen_at": "2026-12-30T13:07:15.819006+00:00"
+    },
+    "80d297eeeea26eae5bda8d1fe8833ee5c79872aacb7d6038fc14d392a6ad7120": {
+      "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
+      "url": "https://massr.net/maths/two-synthetic-rh/",
+      "seen_at": "2026-12-30T20:14:01.097757+00:00"
+    },
+    "6df6252a1e14e6ce946e17b34a70b005eeedbdcce2ee56f0f383189a2343440c": {
+      "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+      "seen_at": "2026-12-30T20:14:01.097776+00:00"
+    },
+    "e0e7eced28e0b000607f891d47d279d3a09bc85c6cf9a7326a371f54c6b161ee": {
+      "title": "Past Imperfect: The art of telling the full story",
+      "url": "https://yalereview.org/article/yiyun-li-past-imperfect",
+      "seen_at": "2026-12-30T20:14:01.097780+00:00"
+    },
+    "d67d72da1e035c40b8f6bac533c96df60c850a8a7575f98ebc37c2de762ece56": {
+      "title": "Is Kalshi stacked against the little guy?",
+      "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+      "seen_at": "2026-12-30T20:14:01.097783+00:00"
+    },
+    "222bf6488e27452ecea41acee8fdf330d5eed2dbcaa6d8d2e55ceb59a20bdf85": {
+      "title": "Trump signs ban on prediction market gambling involving war and death",
+      "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+      "seen_at": "2026-12-30T20:14:01.097787+00:00"
     }
   },
   "repositories": {
@@ -5060,7 +5085,7 @@
     "5dcd5a46c4da9d0210220a78235796f096027755a2d0a46513679d6b18f3fe4a": {
       "title": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw",
-      "seen_at": "2026-12-16T15:11:59.686736+00:00"
+      "seen_at": "2026-12-30T20:14:01.097790+00:00"
     },
     "658041d9da6acb1a573f6a1f47de6e5fa30fbe236d2650ea38bcbd4a1ad876f0": {
       "title": "ollama/ollama",
@@ -5070,12 +5095,12 @@
     "b9a0988e7e70427ecdf9add6e3fe2db1d7412c29a831efbe1148101130dbabe3": {
       "title": "react/react",
       "url": "https://github.com/react/react",
-      "seen_at": "2026-12-16T15:11:59.686745+00:00"
+      "seen_at": "2026-12-30T20:14:01.097794+00:00"
     },
     "041970df21f04b5225fef2679183b84e5015417aaf12f158034990de34af676c": {
       "title": "clash-verge-rev/clash-verge-rev",
       "url": "https://github.com/clash-verge-rev/clash-verge-rev",
-      "seen_at": "2026-12-16T15:11:59.686754+00:00"
+      "seen_at": "2026-12-30T20:14:01.097797+00:00"
     },
     "fff8df9733e483d139b52ce7ced8a84a2d2fc2d69a4440dccbcc65930cdef3b4": {
       "title": "vinta/awesome-python",
@@ -5095,7 +5120,7 @@
     "a65055ef081290d92d4d04a2bdd683fa0f76fc72142e2a6df71cfd05abf06b77": {
       "title": "practical-tutorials/project-based-learning",
       "url": "https://github.com/practical-tutorials/project-based-learning",
-      "seen_at": "2026-12-16T15:11:59.686764+00:00"
+      "seen_at": "2026-12-30T20:14:01.097801+00:00"
     },
     "2fc61fe9ba00131190357f2e13332474b9f700b8189130f54bce448b8b3b8366": {
       "title": "CyC2018/CS-Notes",
@@ -5193,5 +5218,5 @@
       "seen_at": "2026-12-19T02:39:02.334746+00:00"
     }
   },
-  "last_updated": "2026-12-30T13:07:15.819089+00:00"
+  "last_updated": "2026-12-30T20:14:01.097862+00:00"
 }
