@@ -4864,6 +4864,31 @@
       "title": "String operations are evil, pick a better data structure instead",
       "url": "https://boppreh.com/strings",
       "seen_at": "2026-12-29T23:55:39.732169+00:00"
+    },
+    "c8c4d7fcfaf9b36ef70e7ec9fd89c78f7d879edfe682eb00805b5504ad3e96f7": {
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "seen_at": "2026-12-30T05:32:15.318858+00:00"
+    },
+    "acc582800f7e1d95ee22e9703c0c7733c1f8e9eca4bf58100fa24bb1c0222fd0": {
+      "title": "I Can't Afford to Quit Facebook",
+      "url": "https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/",
+      "seen_at": "2026-12-30T05:32:15.318883+00:00"
+    },
+    "a1bd44a26ca89f7599c70329d6b4400473f237fccfdf0d03d5af69f9902de9ad": {
+      "title": "France's National Assembly website defaced",
+      "url": "https://www.assemblee-nationale.fr/",
+      "seen_at": "2026-12-30T05:32:15.318890+00:00"
+    },
+    "6786eb116754e9ca52901609f5672f87dfbe63d6770e639190483f13396e23b0": {
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "seen_at": "2026-12-30T05:32:15.318895+00:00"
+    },
+    "1e753c59111cefed5683a344a784b4fd1473c55a743a7d4afa12b0ec9f25a098": {
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "seen_at": "2026-12-30T05:32:15.318901+00:00"
     }
   },
   "repositories": {
@@ -4995,17 +5020,17 @@
     "2208c416db91e3903d514ed4086daf510242a4a681efcb1a4fff7d4ff854cb2c": {
       "title": "microsoft/markitdown",
       "url": "https://github.com/microsoft/markitdown",
-      "seen_at": "2026-12-16T03:55:43.046352+00:00"
+      "seen_at": "2026-12-30T05:32:15.318914+00:00"
     },
     "fa7dc4680dc18bbd3a691939b43514d7ab83a9c46e0a6206f36553e75edf038a": {
       "title": "public-apis/public-apis",
       "url": "https://github.com/public-apis/public-apis",
-      "seen_at": "2026-12-16T03:55:43.046359+00:00"
+      "seen_at": "2026-12-30T05:32:15.318907+00:00"
     },
     "064fc4e4cb74eb4b552b8ab22b43827929f174aca4116a6b9af071d1da255d63": {
       "title": "anomalyco/opencode",
       "url": "https://github.com/anomalyco/opencode",
-      "seen_at": "2026-12-16T03:55:43.046365+00:00"
+      "seen_at": "2026-12-30T05:32:15.318920+00:00"
     },
     "5dcd5a46c4da9d0210220a78235796f096027755a2d0a46513679d6b18f3fe4a": {
       "title": "openclaw/openclaw",
@@ -5015,7 +5040,7 @@
     "658041d9da6acb1a573f6a1f47de6e5fa30fbe236d2650ea38bcbd4a1ad876f0": {
       "title": "ollama/ollama",
       "url": "https://github.com/ollama/ollama",
-      "seen_at": "2026-12-16T03:55:43.046369+00:00"
+      "seen_at": "2026-12-30T05:32:15.318930+00:00"
     },
     "b9a0988e7e70427ecdf9add6e3fe2db1d7412c29a831efbe1148101130dbabe3": {
       "title": "react/react",
@@ -5143,5 +5168,5 @@
       "seen_at": "2026-12-19T02:39:02.334746+00:00"
     }
   },
-  "last_updated": "2026-12-29T23:55:39.732243+00:00"
+  "last_updated": "2026-12-30T05:32:15.318999+00:00"
 }
