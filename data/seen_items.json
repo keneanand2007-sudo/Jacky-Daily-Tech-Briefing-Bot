@@ -5014,6 +5014,36 @@
       "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
       "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
       "seen_at": "2026-12-31T16:11:25.101035+00:00"
+    },
+    "61c0c50aa96cca9d155ac60f6b1960a885b9bb3655336a75f75de501cae1c7e9": {
+      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "url": "https://twitter.com/thdxr/status/2138493207973376212",
+      "seen_at": "2026-12-31T21:53:09.987446+00:00"
+    },
+    "a9bb8718d103af4c394370db3d35a47fc8bc4beb0cf85b82825eeea6a10feba5": {
+      "title": "Grok 5",
+      "url": "https://spacexsi.com/news/grok-5",
+      "seen_at": "2026-12-31T21:53:09.987476+00:00"
+    },
+    "6372b3fcb47f8bb01e0bb41a98b3e6903c37f66545a91059cfe0a864d5a37735": {
+      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]",
+      "url": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
+      "seen_at": "2026-12-31T21:53:09.987490+00:00"
+    },
+    "3e567ddae446f2b870d4f2e7b4606b0c096b0b5e7875cf34c5050a48c0a0b855": {
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "seen_at": "2026-12-31T21:53:09.987501+00:00"
+    },
+    "b7a8ebb1a76e555ee074bc8120a14f64f0702dfee4edff7c157b2a436e332817": {
+      "title": "What made California storms bad enough to postpone the Rose Parade",
+      "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+      "seen_at": "2026-12-31T21:53:09.987511+00:00"
+    },
+    "bd9980bea6647d2dc4f8e89d2c244bc84f14c5ba1382e4b41b59e29afd65ebc0": {
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "seen_at": "2026-12-31T21:53:09.987520+00:00"
     }
   },
   "repositories": {
@@ -5235,7 +5265,7 @@
     "9d39a0593e6d728813642350dd2119e401978eb44d169ff4653eb1990f36e8fe": {
       "title": "microsoft/vscode",
       "url": "https://github.com/microsoft/vscode",
-      "seen_at": "2026-12-17T20:03:26.473105+00:00"
+      "seen_at": "2026-12-31T21:53:09.987539+00:00"
     },
     "b2ff2c1289cab67059674d7a6585c2c9eaaae951cc7ba8b093a760c66dcaa8ee": {
       "title": "avelino/awesome-go",
@@ -5250,12 +5280,12 @@
     "2da286d4e0230ac2893ba69d1059f639663322761e6de862e41c56a646e6da25": {
       "title": "flutter/flutter",
       "url": "https://github.com/flutter/flutter",
-      "seen_at": "2026-12-17T20:03:26.473108+00:00"
+      "seen_at": "2026-12-31T21:53:09.987547+00:00"
     },
     "50574581f1b27cd8e5753f37ff4efd8f8bccd304e6b49246eaa2c3f8e8803857": {
       "title": "twbs/bootstrap",
       "url": "https://github.com/twbs/bootstrap",
-      "seen_at": "2026-12-17T20:03:26.473111+00:00"
+      "seen_at": "2026-12-31T21:53:09.987556+00:00"
     },
     "fb5369f8f9a11b67b5eb05db4ba8e6c8ebbe506af19025f711a8703b2171bebd": {
       "title": "github/gitignore",
@@ -5275,7 +5305,7 @@
     "626fe46cd43b78d6c8fc23d275a90c3ab04afb2719e533597e11a2fbbd2730c7": {
       "title": "nextlevelbuilder/ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "seen_at": "2026-12-17T20:03:26.473101+00:00"
+      "seen_at": "2026-12-31T21:53:09.987528+00:00"
     },
     "89dc44e4b1b40faca7a71c21bf13128d882d7c4b595884f7bba179466a9a1d14": {
       "title": "stablyai/orca",
@@ -5293,5 +5323,5 @@
       "seen_at": "2026-12-19T02:39:02.334746+00:00"
     }
   },
-  "last_updated": "2026-12-31T16:11:25.101136+00:00"
+  "last_updated": "2026-12-31T21:53:09.987630+00:00"
 }
