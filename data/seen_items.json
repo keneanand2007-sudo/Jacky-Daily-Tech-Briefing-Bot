@@ -4989,6 +4989,31 @@
       "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
       "url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
       "seen_at": "2026-12-31T07:56:33.352705+00:00"
+    },
+    "789ba53d43d9107d8a3178d54e02a2bd06c05e4534b8d5152a303dd897426835": {
+      "title": "The next wave of fusion power startups promise to do it cheaper and faster",
+      "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+      "seen_at": "2026-12-31T16:11:25.101006+00:00"
+    },
+    "0574c65b252db219f11b0ccd2069acdf15541adde1c81b6b10455107a16def01": {
+      "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+      "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+      "seen_at": "2026-12-31T16:11:25.101023+00:00"
+    },
+    "0ddddd12221a06dba121928735c1f82000c2393e5e3060f6097f3dd2a47990cf": {
+      "title": "Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore/",
+      "seen_at": "2026-12-31T16:11:25.101027+00:00"
+    },
+    "b7c3f48830caf4524f5555e136398c3d48da4262f82ef73aa742361bca641fe7": {
+      "title": "Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore/",
+      "seen_at": "2026-12-31T16:11:25.101030+00:00"
+    },
+    "ee6c3cb13cdbab53b979f7a69e521e032268bc52966eb20df795e31707ea952f": {
+      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+      "seen_at": "2026-12-31T16:11:25.101035+00:00"
     }
   },
   "repositories": {
@@ -5195,7 +5220,7 @@
     "d5549494bcee1ca04524fe682cc1923cc841a4d77effbd56a7872cd6f63c4620": {
       "title": "codecrafters-io/build-your-own-x",
       "url": "https://github.com/codecrafters-io/build-your-own-x",
-      "seen_at": "2026-12-17T09:01:48.935740+00:00"
+      "seen_at": "2026-12-31T16:11:25.101046+00:00"
     },
     "6d2d5b87602bc0c67fb7209ff10f135d07dbd834bf8cd031db966014bcd21136": {
       "title": "torvalds/linux",
@@ -5268,5 +5293,5 @@
       "seen_at": "2026-12-19T02:39:02.334746+00:00"
     }
   },
-  "last_updated": "2026-12-31T07:56:33.352824+00:00"
+  "last_updated": "2026-12-31T16:11:25.101136+00:00"
 }
