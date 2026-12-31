@@ -4964,6 +4964,31 @@
       "title": "The worst hacks, breaches, and cyberattacks of 2026",
       "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
       "seen_at": "2026-12-31T01:07:30.863100+00:00"
+    },
+    "8bc3d43c40fd7944e39f05975301d106ef0ca3d26de569b7863483fab6beea5c": {
+      "title": "Request Your Claude Data",
+      "url": "https://declauding.org/",
+      "seen_at": "2026-12-31T07:56:33.352662+00:00"
+    },
+    "1fdcffa0096f09bf37730178c6b8dca81fb715c498923dbb767c6eb6e7bdbc97": {
+      "title": "We live in a poorly written sci-fi movie",
+      "url": "https://galshaya.com/sci-fi",
+      "seen_at": "2026-12-31T07:56:33.352680+00:00"
+    },
+    "fd0a73d0cd031947dcb38a08acb9f63cac1e5638699b10c4f02ee880e7cf7136": {
+      "title": "Computer, Please",
+      "url": "https://computerplease.dev/",
+      "seen_at": "2026-12-31T07:56:33.352686+00:00"
+    },
+    "7d03cb4f98bd95b8347aa7ad80b356347d8aa6484357b1f887889c2087462fb4": {
+      "title": "Geothermal promises to start reshaping the grid in 2027",
+      "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
+      "seen_at": "2026-12-31T07:56:33.352697+00:00"
+    },
+    "8fae897d2c03e4c0baa847f2fefa3c81e86c91a073a2e11b4487f8325b799403": {
+      "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+      "url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
+      "seen_at": "2026-12-31T07:56:33.352705+00:00"
     }
   },
   "repositories": {
@@ -5175,7 +5200,7 @@
     "6d2d5b87602bc0c67fb7209ff10f135d07dbd834bf8cd031db966014bcd21136": {
       "title": "torvalds/linux",
       "url": "https://github.com/torvalds/linux",
-      "seen_at": "2026-12-17T02:50:34.415141+00:00"
+      "seen_at": "2026-12-31T07:56:33.352718+00:00"
     },
     "89c0016ca096000258cdfcd18414387e444db75914a64b1090392706b8374daa": {
       "title": "jwasham/coding-interview-university",
@@ -5190,12 +5215,12 @@
     "b2ff2c1289cab67059674d7a6585c2c9eaaae951cc7ba8b093a760c66dcaa8ee": {
       "title": "avelino/awesome-go",
       "url": "https://github.com/avelino/awesome-go",
-      "seen_at": "2026-12-17T02:50:34.415148+00:00"
+      "seen_at": "2026-12-31T07:56:33.352724+00:00"
     },
     "9ef50c8fb0e62ab5cf2b921603d5d858c31f57132d651a9c2ab55e256d446737": {
       "title": "awesome-selfhosted/awesome-selfhosted",
       "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
-      "seen_at": "2026-12-17T02:50:34.415132+00:00"
+      "seen_at": "2026-12-31T07:56:33.352712+00:00"
     },
     "2da286d4e0230ac2893ba69d1059f639663322761e6de862e41c56a646e6da25": {
       "title": "flutter/flutter",
@@ -5243,5 +5268,5 @@
       "seen_at": "2026-12-19T02:39:02.334746+00:00"
     }
   },
-  "last_updated": "2026-12-31T01:07:30.863200+00:00"
+  "last_updated": "2026-12-31T07:56:33.352824+00:00"
 }
