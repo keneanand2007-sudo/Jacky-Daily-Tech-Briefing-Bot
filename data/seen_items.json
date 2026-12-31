@@ -4939,6 +4939,31 @@
       "title": "Trump signs ban on prediction market gambling involving war and death",
       "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
       "seen_at": "2026-12-30T20:14:01.097787+00:00"
+    },
+    "610b85876180905a75039f15e8fb9de48e813bbdf9e40995aac4f99e73f92314": {
+      "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+      "seen_at": "2026-12-31T01:07:30.863064+00:00"
+    },
+    "1c83ee1062fabd963adf1284f6c36adb725a39da54ca6997cab4c2d215339081": {
+      "title": "The Most Important Question of the Post-AI Era",
+      "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
+      "seen_at": "2026-12-31T01:07:30.863083+00:00"
+    },
+    "ca309eaf5bf30e9384e8c9d5adecde39978864787508882636690ff771e13801": {
+      "title": "How to install Anubis on SteamOS",
+      "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+      "seen_at": "2026-12-31T01:07:30.863089+00:00"
+    },
+    "e681fa02979704aeb607b7484413ebc1f347b37d9bf83d10e0ddc828f47ab0e5": {
+      "title": "The EPA won’t pull the plug on its online archive just yet",
+      "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+      "seen_at": "2026-12-31T01:07:30.863094+00:00"
+    },
+    "3ca67f596e0ba31678ed4523b33c9b2c825c617b59b7484b23b1b42ac26f1f65": {
+      "title": "The worst hacks, breaches, and cyberattacks of 2026",
+      "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+      "seen_at": "2026-12-31T01:07:30.863100+00:00"
     }
   },
   "repositories": {
@@ -5105,17 +5130,17 @@
     "fff8df9733e483d139b52ce7ced8a84a2d2fc2d69a4440dccbcc65930cdef3b4": {
       "title": "vinta/awesome-python",
       "url": "https://github.com/vinta/awesome-python",
-      "seen_at": "2026-12-16T22:39:11.150263+00:00"
+      "seen_at": "2026-12-31T01:07:30.863105+00:00"
     },
     "13245a3ba8583b25a6f00ddc85dbcea6360ca92ee3d34f34c2eaecaf1a405226": {
       "title": "yt-dlp/yt-dlp",
       "url": "https://github.com/yt-dlp/yt-dlp",
-      "seen_at": "2026-12-16T22:39:11.150267+00:00"
+      "seen_at": "2026-12-31T01:07:30.863110+00:00"
     },
     "757076ddaa5ccb8ac69a16931b6d5d968ee79c09d202cfe8eeed423b8837c7c2": {
       "title": "TheAlgorithms/Python",
       "url": "https://github.com/TheAlgorithms/Python",
-      "seen_at": "2026-12-16T22:39:11.150271+00:00"
+      "seen_at": "2026-12-31T01:07:30.863120+00:00"
     },
     "a65055ef081290d92d4d04a2bdd683fa0f76fc72142e2a6df71cfd05abf06b77": {
       "title": "practical-tutorials/project-based-learning",
@@ -5140,7 +5165,7 @@
     "04937bffe621e430d84b3c28c893300eeff1c5c3e1a7b9ee89da9fa67a601d01": {
       "title": "521xueweihan/HelloGitHub",
       "url": "https://github.com/521xueweihan/HelloGitHub",
-      "seen_at": "2026-12-16T22:39:11.150276+00:00"
+      "seen_at": "2026-12-31T01:07:30.863115+00:00"
     },
     "d5549494bcee1ca04524fe682cc1923cc841a4d77effbd56a7872cd6f63c4620": {
       "title": "codecrafters-io/build-your-own-x",
@@ -5218,5 +5243,5 @@
       "seen_at": "2026-12-19T02:39:02.334746+00:00"
     }
   },
-  "last_updated": "2026-12-30T20:14:01.097862+00:00"
+  "last_updated": "2026-12-31T01:07:30.863200+00:00"
 }
