@@ -5069,6 +5069,31 @@
       "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
       "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
       "seen_at": "2027-01-01T02:25:54.003087+00:00"
+    },
+    "f6274a23970aacb4e2c94b34f7f5c10b4460f5f9a5a19d8247506ea442d5f8ad": {
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "seen_at": "2027-01-01T10:03:45.423952+00:00"
+    },
+    "845a16820c0914c79e58a3fa39dcab8c32848887ce27c971173162e1336c0555": {
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "seen_at": "2027-01-01T10:03:45.423970+00:00"
+    },
+    "c4bcddfdd69a334445bedc160edb1a6f817698b78b1d984dd465db52c1063c54": {
+      "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+      "url": "https://henrygetz.github.io/PhotoBomb3D/",
+      "seen_at": "2027-01-01T10:03:45.423975+00:00"
+    },
+    "ca50944221eb5571568ade0f95f2e7b7c199efe1fedb9a66c2e3b97e094ba3a6": {
+      "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+      "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
+      "seen_at": "2027-01-01T10:03:45.423979+00:00"
+    },
+    "168ba8164a337da7440f971d7e8493a9778ee28aabf12f8fdc2051781234a603": {
+      "title": "2026: a year in art on The Verge",
+      "url": "https://www.theverge.com/tech/1063368/art-2026-best",
+      "seen_at": "2027-01-01T10:03:45.423982+00:00"
     }
   },
   "repositories": {
@@ -5348,5 +5373,5 @@
       "seen_at": "2026-12-19T02:39:02.334746+00:00"
     }
   },
-  "last_updated": "2027-01-01T02:25:54.003198+00:00"
+  "last_updated": "2027-01-01T10:03:45.424045+00:00"
 }
