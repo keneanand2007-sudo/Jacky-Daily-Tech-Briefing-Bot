@@ -5044,6 +5044,31 @@
       "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
       "url": "https://huggingface.co/blog/agentic-resource-discovery",
       "seen_at": "2026-12-31T21:53:09.987520+00:00"
+    },
+    "ce6d4da58decde3008c1266640d0080f0c6c5f5394f66f664bef2b53419014b5": {
+      "title": "Interesting Research from 1926",
+      "url": "https://bcmullins.github.io/research-from-1926/",
+      "seen_at": "2027-01-01T02:25:54.003054+00:00"
+    },
+    "6432631544f09168c1f695e5e29cbc9b31f86a26a5cca45a133c1f93fb02180a": {
+      "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
+      "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
+      "seen_at": "2027-01-01T02:25:54.003074+00:00"
+    },
+    "c2c6c554baa61431591baf7ce2eef6133d09ce70d0c0bb6ffb79416f58372c70": {
+      "title": "Open Game Master – Self Hosted D&D Server with AI DM",
+      "url": "https://opengamemaster.com/",
+      "seen_at": "2027-01-01T02:25:54.003079+00:00"
+    },
+    "3f56bb3a047586031732dfb1a7c30e1222030ce93f391dedc169159e85611948": {
+      "title": "The government squeezes in one more startup stake before 2027",
+      "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+      "seen_at": "2027-01-01T02:25:54.003083+00:00"
+    },
+    "6d27551caca933060fb2715dc794714e8e81592c30cac19d080c3badc809f6d8": {
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "seen_at": "2027-01-01T02:25:54.003087+00:00"
     }
   },
   "repositories": {
@@ -5323,5 +5348,5 @@
       "seen_at": "2026-12-19T02:39:02.334746+00:00"
     }
   },
-  "last_updated": "2026-12-31T21:53:09.987630+00:00"
+  "last_updated": "2027-01-01T02:25:54.003198+00:00"
 }
