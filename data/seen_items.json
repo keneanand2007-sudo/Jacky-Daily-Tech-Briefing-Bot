@@ -5169,6 +5169,31 @@
       "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
       "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
       "seen_at": "2027-01-02T03:41:58.060992+00:00"
+    },
+    "f54d9626dd3dc6fecb83b76cc7744895d17cfcf1e3529128bf94e6d34fd666a0": {
+      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+      "url": "https://font.subf.dev/?v=8",
+      "seen_at": "2027-01-02T10:53:44.234419+00:00"
+    },
+    "c3b5545397e67f32bfe95202b4cc11709e636870d70090668303f2b956e26a35": {
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "seen_at": "2027-01-02T10:53:44.234441+00:00"
+    },
+    "75388976bbbeec0688ed296d28520479f0563a89ed5eee649408be5b891f54cf": {
+      "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+      "url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+      "seen_at": "2027-01-02T10:53:44.234447+00:00"
+    },
+    "739a2bee42024203329b9ec63e34dde6b544c0208ebfb582715d12029535baf4": {
+      "title": "Meet the new tech laws of 2027",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "seen_at": "2027-01-02T10:53:44.234452+00:00"
+    },
+    "bd284e6c4ff1b3346e99e8c36c5c6b28f99132257709dfee38741bac8191af5c": {
+      "title": "What to expect at CES 2027",
+      "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+      "seen_at": "2027-01-02T10:53:44.234456+00:00"
     }
   },
   "repositories": {
@@ -5448,5 +5473,5 @@
       "seen_at": "2027-01-02T03:41:58.060997+00:00"
     }
   },
-  "last_updated": "2027-01-02T03:41:58.061102+00:00"
+  "last_updated": "2027-01-02T10:53:44.234544+00:00"
 }
